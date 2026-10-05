@@ -1,0 +1,1201 @@
+Order_ID,Customer_ID,Restaurant,City,Order_Date,Category,Order_Value,Delivery_Fee,Discount,Delivery_Time_Min,Order_Status,Rating,Net_Revenue,Month,Day,Delivery_Performance
+O70001,FC2276,Cafe Aroma,Bengaluru,2026-03-27,Indian,1397.13,24.99,103.28,52,Delivered,2.9,1318.84,Mar,Friday,Slow
+O70002,FC2069,Pizza Point,Ranchi,2026-01-31,Fast Food,525.92,58.96,91.61,69,Delivered,4.3,493.27,Jan,Saturday,Slow
+O70003,FC2019,South Kitchen,Kolkata,2026-04-01,Pizza,707.32,49.76,14.91,19,Delivered,2.5,742.17,Apr,Wednesday,Fast
+O70004,FC2234,Cafe Aroma,Bengaluru,2026-05-28,Pizza,1209.61,66.1,146.85,55,Delivered,4.1,1128.86,May,Thursday,Slow
+O70005,FC2363,Pizza Point,Patna,2026-05-12,Pizza,509.88,43.3,47.22,21,Refunded,2.9,505.96,May,Tuesday,Fast
+O70006,FC2216,Pizza Point,Kolkata,2026-05-28,Indian,696.69,23.42,97.47,49,Delivered,3.0,622.64,May,Thursday,Slow
+O70007,FC2253,Spice Garden,Pune,2026-04-26,Indian,971.95,54.79,115.03,34,Cancelled,3.9,911.71,Apr,Sunday,Standard
+O70008,FC2360,Biryani Hub,Delhi,2026-06-07,Biryani,287.0,15.62,173.21,58,Delivered,3.4,129.41,Jun,Sunday,Slow
+O70009,FC2233,Cafe Aroma,Ranchi,2026-02-14,Pizza,660.61,50.92,88.89,24,Delivered,3.7,622.64,Feb,Saturday,Fast
+O70010,FC2409,Green Bowl,Delhi,2026-01-09,Indian,516.04,24.89,165.12,64,Delivered,3.3,375.81,Jan,Friday,Slow
+O70011,FC2288,Urban Tadka,Bengaluru,2026-01-21,Pizza,986.27,57.95,63.87,42,Delivered,4.9,980.35,Jan,Wednesday,Standard
+O70012,FC2330,Pizza Point,Pune,2026-06-28,Pizza,294.04,67.96,154.34,45,Delivered,3.2,207.66,Jun,Sunday,Standard
+O70013,FC2352,Green Bowl,Patna,2026-04-26,Healthy,417.9,17.67,42.45,47,Delivered,3.9,393.12,Apr,Sunday,Slow
+O70014,FC2283,Wrap Street,Pune,2026-02-14,Fast Food,1030.56,38.02,127.35,19,Delivered,4.6,941.23,Feb,Saturday,Fast
+O70015,FC2023,Spice Garden,Patna,2026-06-03,Pizza,319.97,61.35,15.95,34,Delivered,4.2,365.37,Jun,Wednesday,Standard
+O70016,FC2193,Pizza Point,Patna,2026-02-25,Cafe,660.18,21.46,177.49,54,Delivered,3.3,504.15,Feb,Wednesday,Slow
+O70017,FC2064,South Kitchen,Delhi,2026-04-18,Cafe,1032.49,49.66,171.71,67,Delivered,3.9,910.44,Apr,Saturday,Slow
+O70018,FC2230,Urban Tadka,Ranchi,2026-02-14,Indian,1099.8,57.03,79.6,69,Delivered,2.7,1077.23,Feb,Saturday,Slow
+O70019,FC2065,Wrap Street,Delhi,2026-01-18,Biryani,241.45,34.84,94.31,45,Delivered,3.9,181.98,Jan,Sunday,Standard
+O70020,FC2230,Wrap Street,Delhi,2026-02-18,Healthy,1210.55,68.24,107.6,31,Delivered,3.6,1171.19,Feb,Wednesday,Standard
+O70021,FC2155,Green Bowl,Patna,2026-02-11,Biryani,1046.68,45.75,49.51,42,Delivered,4.4,1042.92,Feb,Wednesday,Standard
+O70022,FC2010,South Kitchen,Pune,2026-04-10,Pizza,554.3,53.89,121.4,42,Delivered,4.6,486.79,Apr,Friday,Standard
+O70023,FC2057,Cafe Aroma,Patna,2026-01-04,Healthy,1097.67,19.86,125.74,38,Delivered,3.0,991.79,Jan,Sunday,Standard
+O70024,FC2227,South Kitchen,Pune,2026-02-13,Indian,1052.22,11.62,94.51,36,Delivered,2.7,969.33,Feb,Friday,Standard
+O70025,FC2036,Urban Tadka,Pune,2026-04-13,Fast Food,889.14,13.55,26.59,63,Refunded,3.5,876.1,Apr,Monday,Slow
+O70026,FC2386,Spice Garden,Bengaluru,2026-03-12,Biryani,834.86,73.27,165.45,38,Delivered,3.8,742.68,Mar,Thursday,Standard
+O70027,FC2342,Pizza Point,Patna,2026-04-25,Indian,1060.42,71.78,20.71,19,Delivered,3.4,1111.49,Apr,Saturday,Fast
+O70028,FC2320,Urban Tadka,Pune,2026-04-29,Biryani,1399.05,66.53,113.25,55,Delivered,4.1,1352.33,Apr,Wednesday,Slow
+O70029,FC2078,Pizza Point,Patna,2026-06-23,Fast Food,860.55,23.97,18.56,52,Delivered,3.8,865.96,Jun,Tuesday,Slow
+O70030,FC2359,South Kitchen,Patna,2026-05-31,Cafe,1155.16,46.78,26.3,37,Delivered,4.8,1175.64,May,Sunday,Standard
+O70031,FC2286,Biryani Hub,Kolkata,2026-02-11,Pizza,1072.67,65.73,3.7,50,Delivered,3.5,1134.7,Feb,Wednesday,Slow
+O70032,FC2176,Urban Tadka,Delhi,2026-05-05,Fast Food,1215.43,57.23,65.41,66,Delivered,2.7,1207.25,May,Tuesday,Slow
+O70033,FC2001,Spice Garden,Pune,2026-04-23,Pizza,1341.79,18.09,115.12,66,Cancelled,3.3,1244.76,Apr,Thursday,Slow
+O70034,FC2239,Urban Tadka,Ranchi,2026-04-17,Pizza,367.15,72.69,93.88,59,Delivered,4.0,345.96,Apr,Friday,Slow
+O70035,FC2359,Green Bowl,Bengaluru,2026-05-24,Indian,331.79,21.25,121.42,48,Delivered,3.1,231.62,May,Sunday,Slow
+O70036,FC2016,Cafe Aroma,Kolkata,2026-01-27,Fast Food,870.53,22.03,121.5,19,Delivered,3.2,771.06,Jan,Tuesday,Fast
+O70037,FC2024,Pizza Point,Pune,2026-03-09,Cafe,695.1,73.07,25.23,44,Delivered,3.3,742.94,Mar,Monday,Standard
+O70038,FC2173,Pizza Point,Bengaluru,2026-05-27,Biryani,850.53,43.92,10.32,60,Cancelled,4.4,884.13,May,Wednesday,Slow
+O70039,FC2231,Biryani Hub,Kolkata,2026-06-10,Cafe,1141.49,36.1,112.56,61,Delivered,4.9,1065.03,Jun,Wednesday,Slow
+O70040,FC2214,Spice Garden,Patna,2026-01-07,Pizza,1312.59,48.76,117.58,58,Delivered,3.4,1243.77,Jan,Wednesday,Slow
+O70041,FC2192,Urban Tadka,Delhi,2026-03-26,Indian,654.29,78.7,100.21,69,Cancelled,3.0,632.78,Mar,Thursday,Slow
+O70042,FC2115,Spice Garden,Ranchi,2026-02-17,Fast Food,1038.95,18.37,44.24,44,Delivered,3.6,1013.08,Feb,Tuesday,Standard
+O70043,FC2027,Biryani Hub,Pune,2026-01-31,Fast Food,371.9,62.99,145.94,23,Delivered,3.4,288.95,Jan,Saturday,Fast
+O70044,FC2015,Green Bowl,Pune,2026-01-11,Indian,804.23,33.4,13.62,43,Delivered,5.0,824.01,Jan,Sunday,Standard
+O70045,FC2045,Biryani Hub,Pune,2026-04-07,Indian,147.91,18.19,113.82,34,Delivered,3.7,52.28,Apr,Tuesday,Standard
+O70046,FC2311,Biryani Hub,Pune,2026-05-01,Biryani,764.8,39.54,21.67,61,Delivered,4.2,782.67,May,Friday,Slow
+O70047,FC2354,Green Bowl,Ranchi,2026-04-06,Indian,818.03,48.41,117.8,58,Delivered,4.8,748.64,Apr,Monday,Slow
+O70048,FC2196,Cafe Aroma,Bengaluru,2026-03-08,Cafe,1061.37,24.42,75.19,40,Delivered,4.1,1010.6,Mar,Sunday,Standard
+O70049,FC2035,Wrap Street,Pune,2026-05-19,Fast Food,951.34,38.37,129.26,38,Refunded,3.1,860.45,May,Tuesday,Standard
+O70050,FC2188,Spice Garden,Patna,2026-04-28,Pizza,578.75,54.5,9.39,26,Delivered,4.0,623.86,Apr,Tuesday,Fast
+O70051,FC2444,Wrap Street,Delhi,2026-06-13,Pizza,127.34,50.35,99.91,20,Delivered,3.5,77.78,Jun,Saturday,Fast
+O70052,FC2113,Urban Tadka,Kolkata,2026-03-04,Fast Food,267.82,60.62,26.08,34,Cancelled,3.6,302.36,Mar,Wednesday,Standard
+O70053,FC2222,Urban Tadka,Delhi,2026-02-13,Healthy,1365.52,68.55,122.83,30,Delivered,4.9,1311.24,Feb,Friday,Fast
+O70054,FC2243,Biryani Hub,Pune,2026-03-24,Pizza,1300.59,38.64,21.59,31,Delivered,3.2,1317.64,Mar,Tuesday,Standard
+O70055,FC2149,Spice Garden,Bengaluru,2026-04-02,Indian,536.12,39.61,13.24,69,Delivered,3.7,562.49,Apr,Thursday,Slow
+O70056,FC2198,Pizza Point,Bengaluru,2026-03-24,Fast Food,451.33,44.77,128.36,53,Delivered,2.9,367.74,Mar,Tuesday,Slow
+O70057,FC2213,Urban Tadka,Bengaluru,2026-05-30,Fast Food,678.61,49.64,11.44,46,Delivered,2.9,716.81,May,Saturday,Slow
+O70058,FC2214,Green Bowl,Bengaluru,2026-01-09,Indian,1003.12,17.58,40.42,27,Delivered,4.0,980.28,Jan,Friday,Fast
+O70059,FC2323,Cafe Aroma,Pune,2026-04-05,Cafe,576.74,31.88,148.45,61,Delivered,4.4,460.17,Apr,Sunday,Slow
+O70060,FC2262,Wrap Street,Kolkata,2026-03-19,Indian,206.14,22.03,145.74,51,Delivered,4.1,82.43,Mar,Thursday,Slow
+O70061,FC2025,Urban Tadka,Patna,2026-02-07,Indian,635.58,37.01,153.74,44,Delivered,3.3,518.85,Feb,Saturday,Standard
+O70062,FC2003,Biryani Hub,Kolkata,2026-04-26,Healthy,453.55,78.13,58.7,42,Delivered,2.6,472.98,Apr,Sunday,Standard
+O70063,FC2185,Green Bowl,Bengaluru,2026-05-25,Healthy,535.91,50.79,95.05,46,Delivered,3.7,491.65,May,Monday,Slow
+O70064,FC2409,Green Bowl,Bengaluru,2026-04-09,Fast Food,328.59,40.06,139.2,61,Delivered,3.8,229.45,Apr,Thursday,Slow
+O70065,FC2017,South Kitchen,Patna,2026-01-16,Cafe,963.32,49.62,24.66,55,Delivered,4.4,988.28,Jan,Friday,Slow
+O70066,FC2032,Wrap Street,Delhi,2026-01-14,Indian,794.09,56.84,130.39,43,Delivered,4.1,720.54,Jan,Wednesday,Standard
+O70067,FC2306,Green Bowl,Bengaluru,2026-03-17,Biryani,466.7,40.45,17.55,52,Delivered,4.7,489.6,Mar,Tuesday,Slow
+O70068,FC2203,Spice Garden,Delhi,2026-05-01,Fast Food,828.94,41.34,164.39,66,Delivered,4.5,705.89,May,Friday,Slow
+O70069,FC2104,Wrap Street,Patna,2026-02-26,Biryani,750.67,59.1,114.72,34,Delivered,3.4,695.05,Feb,Thursday,Standard
+O70070,FC2094,Wrap Street,Pune,2026-02-25,Pizza,1138.85,14.26,88.79,64,Delivered,4.1,1064.32,Feb,Wednesday,Slow
+O70071,FC2300,Pizza Point,Delhi,2026-06-04,Indian,1343.66,47.81,87.25,49,Delivered,4.4,1304.22,Jun,Thursday,Slow
+O70072,FC2236,Biryani Hub,Bengaluru,2026-01-03,Healthy,287.26,48.31,32.65,27,Delivered,4.9,302.92,Jan,Saturday,Fast
+O70073,FC2288,Cafe Aroma,Ranchi,2026-01-15,Healthy,1251.41,62.97,62.27,68,Delivered,3.6,1252.11,Jan,Thursday,Slow
+O70074,FC2127,Biryani Hub,Ranchi,2026-01-29,Healthy,1022.14,78.79,130.88,53,Delivered,4.1,970.05,Jan,Thursday,Slow
+O70075,FC2237,Green Bowl,Kolkata,2026-06-27,Indian,1006.47,65.7,97.37,38,Refunded,3.5,974.8,Jun,Saturday,Standard
+O70076,FC2388,Wrap Street,Ranchi,2026-03-31,Indian,599.11,45.27,95.28,29,Delivered,4.3,549.1,Mar,Tuesday,Fast
+O70077,FC2143,Cafe Aroma,Pune,2026-01-29,Biryani,560.2,21.86,35.14,65,Delivered,4.8,546.92,Jan,Thursday,Slow
+O70078,FC2179,Biryani Hub,Kolkata,2026-02-25,Fast Food,127.22,51.18,124.27,60,Delivered,4.8,54.13,Feb,Wednesday,Slow
+O70079,FC2074,Urban Tadka,Delhi,2026-06-24,Biryani,1377.22,68.4,70.57,20,Delivered,2.9,1375.05,Jun,Wednesday,Fast
+O70080,FC2288,Green Bowl,Kolkata,2026-05-05,Healthy,896.33,75.27,32.9,51,Delivered,3.0,938.7,May,Tuesday,Slow
+O70081,FC2015,South Kitchen,Delhi,2026-02-10,Fast Food,634.98,67.77,169.88,23,Delivered,4.4,532.87,Feb,Tuesday,Fast
+O70082,FC2112,Pizza Point,Kolkata,2026-02-13,Cafe,816.02,23.23,91.22,33,Delivered,4.1,748.03,Feb,Friday,Standard
+O70083,FC2321,Biryani Hub,Patna,2026-01-14,Cafe,171.87,59.88,95.05,47,Delivered,4.8,136.7,Jan,Wednesday,Slow
+O70084,FC2009,South Kitchen,Delhi,2026-05-20,Biryani,342.27,71.61,176.65,30,Delivered,3.3,237.23,May,Wednesday,Fast
+O70085,FC2446,Spice Garden,Delhi,2026-01-25,Cafe,917.9,57.67,65.95,44,Delivered,4.6,909.62,Jan,Sunday,Standard
+O70086,FC2182,Biryani Hub,Pune,2026-02-21,Biryani,778.26,58.0,169.74,40,Delivered,4.2,666.52,Feb,Saturday,Standard
+O70087,FC2180,South Kitchen,Ranchi,2026-03-04,Biryani,1127.46,45.01,125.09,48,Delivered,3.0,1047.38,Mar,Wednesday,Slow
+O70088,FC2242,Urban Tadka,Pune,2026-04-22,Biryani,963.19,54.59,113.96,59,Delivered,2.8,903.82,Apr,Wednesday,Slow
+O70089,FC2288,Biryani Hub,Ranchi,2026-04-20,Cafe,889.84,30.61,42.2,26,Delivered,4.3,878.25,Apr,Monday,Fast
+O70090,FC2207,South Kitchen,Patna,2026-05-24,Fast Food,1163.54,16.22,9.32,59,Cancelled,2.9,1170.44,May,Sunday,Slow
+O70091,FC2398,Spice Garden,Bengaluru,2026-02-23,Pizza,207.38,67.94,78.8,29,Delivered,4.5,196.52,Feb,Monday,Fast
+O70092,FC2433,South Kitchen,Ranchi,2026-03-11,Cafe,1004.34,76.02,1.83,19,Delivered,3.9,1078.53,Mar,Wednesday,Fast
+O70093,FC2091,Pizza Point,Delhi,2026-03-11,Indian,1035.96,69.98,12.78,41,Delivered,3.7,1093.16,Mar,Wednesday,Standard
+O70094,FC2319,Green Bowl,Kolkata,2026-01-09,Biryani,472.21,33.37,107.16,33,Delivered,3.2,398.42,Jan,Friday,Standard
+O70095,FC2136,South Kitchen,Pune,2026-05-13,Fast Food,370.43,16.55,130.4,27,Cancelled,5.0,256.58,May,Wednesday,Fast
+O70096,FC2449,Spice Garden,Ranchi,2026-04-07,Biryani,393.73,29.61,30.23,39,Delivered,4.3,393.11,Apr,Tuesday,Standard
+O70097,FC2114,Spice Garden,Bengaluru,2026-03-27,Pizza,373.62,69.0,131.85,63,Delivered,4.4,310.77,Mar,Friday,Slow
+O70098,FC2133,Green Bowl,Bengaluru,2026-06-29,Biryani,790.44,55.91,170.95,48,Delivered,4.4,675.4,Jun,Monday,Slow
+O70099,FC2322,Wrap Street,Ranchi,2026-02-02,Healthy,293.6,77.67,133.77,55,Delivered,4.0,237.5,Feb,Monday,Slow
+O70100,FC2356,Spice Garden,Bengaluru,2026-06-24,Healthy,963.89,33.99,141.25,25,Delivered,4.8,856.63,Jun,Wednesday,Fast
+O70101,FC2058,Cafe Aroma,Bengaluru,2026-05-03,Pizza,254.5,48.6,126.13,21,Delivered,4.0,176.97,May,Sunday,Fast
+O70102,FC2251,Spice Garden,Pune,2026-02-09,Biryani,154.42,65.3,40.45,35,Delivered,3.8,179.27,Feb,Monday,Standard
+O70103,FC2156,Green Bowl,Patna,2026-05-03,Pizza,528.69,26.38,64.96,58,Delivered,3.2,490.11,May,Sunday,Slow
+O70104,FC2276,Green Bowl,Patna,2026-05-17,Healthy,365.58,77.49,170.87,64,Delivered,3.2,272.2,May,Sunday,Slow
+O70105,FC2251,Green Bowl,Pune,2026-03-07,Fast Food,1385.49,51.47,119.02,23,Cancelled,4.3,1317.94,Mar,Saturday,Fast
+O70106,FC2444,Spice Garden,Pune,2026-03-04,Cafe,507.84,10.55,142.02,42,Delivered,3.3,376.37,Mar,Wednesday,Standard
+O70107,FC2421,Cafe Aroma,Ranchi,2026-05-31,Healthy,404.24,11.76,174.37,38,Delivered,4.3,241.63,May,Sunday,Standard
+O70108,FC2295,Pizza Point,Patna,2026-01-29,Fast Food,371.87,71.76,41.66,56,Delivered,4.9,401.97,Jan,Thursday,Slow
+O70109,FC2306,Cafe Aroma,Bengaluru,2026-01-03,Indian,598.53,55.17,57.9,28,Delivered,3.6,595.8,Jan,Saturday,Fast
+O70110,FC2405,South Kitchen,Pune,2026-04-30,Fast Food,895.49,63.42,116.06,43,Delivered,2.7,842.85,Apr,Thursday,Standard
+O70111,FC2083,Biryani Hub,Patna,2026-06-13,Healthy,1120.89,64.88,4.38,62,Delivered,4.2,1181.39,Jun,Saturday,Slow
+O70112,FC2327,Pizza Point,Patna,2026-04-01,Cafe,586.66,39.43,102.82,42,Delivered,2.5,523.27,Apr,Wednesday,Standard
+O70113,FC2348,South Kitchen,Pune,2026-01-25,Fast Food,921.24,65.9,145.56,58,Delivered,4.5,841.58,Jan,Sunday,Slow
+O70114,FC2058,Wrap Street,Pune,2026-04-08,Biryani,737.04,75.63,109.88,50,Delivered,3.8,702.79,Apr,Wednesday,Slow
+O70115,FC2397,Wrap Street,Kolkata,2026-02-15,Biryani,1203.51,22.05,53.17,49,Delivered,3.7,1172.39,Feb,Sunday,Slow
+O70116,FC2315,Wrap Street,Pune,2026-05-29,Cafe,848.37,63.49,130.34,31,Delivered,3.9,781.52,May,Friday,Standard
+O70117,FC2157,Urban Tadka,Kolkata,2026-04-21,Pizza,491.06,31.55,26.29,69,Delivered,3.8,496.32,Apr,Tuesday,Slow
+O70118,FC2218,Biryani Hub,Patna,2026-03-02,Pizza,1020.59,32.5,161.06,30,Delivered,3.3,892.03,Mar,Monday,Fast
+O70119,FC2221,Green Bowl,Patna,2026-04-23,Healthy,1169.68,38.89,18.16,66,Delivered,3.2,1190.41,Apr,Thursday,Slow
+O70120,FC2414,Wrap Street,Patna,2026-05-01,Healthy,715.76,70.46,155.43,69,Delivered,3.5,630.79,May,Friday,Slow
+O70121,FC2437,Wrap Street,Ranchi,2026-05-03,Cafe,1383.61,11.54,89.61,44,Delivered,4.7,1305.54,May,Sunday,Standard
+O70122,FC2364,Cafe Aroma,Pune,2026-03-07,Pizza,1245.24,40.37,77.16,63,Delivered,2.8,1208.45,Mar,Saturday,Slow
+O70123,FC2294,Urban Tadka,Bengaluru,2026-04-13,Biryani,372.1,57.6,90.12,55,Delivered,3.3,339.58,Apr,Monday,Slow
+O70124,FC2047,Pizza Point,Ranchi,2026-01-08,Indian,1127.05,17.73,36.04,56,Delivered,3.0,1108.74,Jan,Thursday,Slow
+O70125,FC2412,South Kitchen,Patna,2026-03-14,Indian,889.22,65.46,82.38,21,Delivered,3.6,872.3,Mar,Saturday,Fast
+O70126,FC2061,South Kitchen,Patna,2026-03-10,Fast Food,804.56,75.93,152.95,25,Delivered,2.8,727.54,Mar,Tuesday,Fast
+O70127,FC2076,Pizza Point,Delhi,2026-04-07,Fast Food,777.84,16.37,144.17,21,Refunded,4.4,650.04,Apr,Tuesday,Fast
+O70128,FC2032,Urban Tadka,Delhi,2026-06-21,Fast Food,1212.37,20.71,29.35,19,Delivered,2.8,1203.73,Jun,Sunday,Fast
+O70129,FC2427,Urban Tadka,Patna,2026-06-21,Pizza,901.92,78.19,121.22,61,Delivered,4.2,858.89,Jun,Sunday,Slow
+O70130,FC2222,South Kitchen,Kolkata,2026-03-28,Biryani,808.26,23.85,154.23,27,Delivered,3.2,677.88,Mar,Saturday,Fast
+O70131,FC2107,Green Bowl,Patna,2026-04-27,Cafe,182.54,15.53,147.56,18,Delivered,3.7,50.51,Apr,Monday,Fast
+O70132,FC2037,Green Bowl,Bengaluru,2026-01-20,Pizza,693.83,76.65,76.61,66,Delivered,3.0,693.87,Jan,Tuesday,Slow
+O70133,FC2186,Cafe Aroma,Delhi,2026-03-28,Cafe,1282.29,72.48,8.66,32,Delivered,4.3,1346.11,Mar,Saturday,Standard
+O70134,FC2326,Spice Garden,Delhi,2026-05-04,Cafe,1031.02,55.9,167.61,60,Cancelled,4.9,919.31,May,Monday,Slow
+O70135,FC2448,Cafe Aroma,Pune,2026-05-03,Healthy,185.22,48.6,71.26,67,Delivered,3.1,162.56,May,Sunday,Slow
+O70136,FC2249,Pizza Point,Kolkata,2026-06-23,Healthy,1251.51,74.35,64.98,45,Delivered,4.9,1260.88,Jun,Tuesday,Standard
+O70137,FC2274,Wrap Street,Ranchi,2026-03-25,Pizza,1178.13,55.89,136.71,66,Delivered,3.3,1097.31,Mar,Wednesday,Slow
+O70138,FC2377,Wrap Street,Delhi,2026-06-13,Cafe,819.76,56.09,47.51,68,Delivered,3.9,828.34,Jun,Saturday,Slow
+O70139,FC2406,Biryani Hub,Ranchi,2026-06-26,Fast Food,148.68,69.06,150.25,25,Delivered,4.3,67.49,Jun,Friday,Fast
+O70140,FC2126,Pizza Point,Delhi,2026-04-13,Fast Food,839.91,55.73,13.69,25,Delivered,3.0,881.95,Apr,Monday,Fast
+O70141,FC2447,Urban Tadka,Bengaluru,2026-01-17,Cafe,189.87,45.26,133.33,37,Delivered,3.6,101.8,Jan,Saturday,Standard
+O70142,FC2234,Urban Tadka,Delhi,2026-03-09,Healthy,530.09,37.28,173.84,47,Delivered,2.7,393.53,Mar,Monday,Slow
+O70143,FC2419,Wrap Street,Patna,2026-05-18,Cafe,925.0,45.22,179.24,58,Delivered,4.2,790.98,May,Monday,Slow
+O70144,FC2053,Urban Tadka,Patna,2026-04-15,Pizza,1288.53,46.57,166.28,27,Delivered,3.5,1168.82,Apr,Wednesday,Fast
+O70145,FC2044,Green Bowl,Patna,2026-06-18,Fast Food,577.98,35.26,156.74,28,Delivered,4.7,456.5,Jun,Thursday,Fast
+O70146,FC2399,Green Bowl,Patna,2026-05-27,Pizza,1220.83,41.37,50.2,33,Delivered,3.2,1212.0,May,Wednesday,Standard
+O70147,FC2303,South Kitchen,Delhi,2026-01-12,Healthy,1295.5,66.13,174.0,32,Delivered,4.8,1187.63,Jan,Monday,Standard
+O70148,FC2079,Cafe Aroma,Pune,2026-06-05,Indian,146.94,39.16,167.02,66,Delivered,2.9,19.08,Jun,Friday,Slow
+O70149,FC2403,Biryani Hub,Ranchi,2026-03-06,Indian,426.47,11.79,96.19,38,Delivered,4.0,342.07,Mar,Friday,Standard
+O70150,FC2047,Cafe Aroma,Ranchi,2026-05-28,Healthy,1028.62,29.81,72.37,63,Delivered,3.3,986.06,May,Thursday,Slow
+O70151,FC2308,Biryani Hub,Bengaluru,2026-04-02,Biryani,1088.76,26.22,19.67,20,Delivered,3.0,1095.31,Apr,Thursday,Fast
+O70152,FC2093,Green Bowl,Pune,2026-03-23,Indian,622.29,65.55,106.31,23,Delivered,2.7,581.53,Mar,Monday,Fast
+O70153,FC2032,Urban Tadka,Patna,2026-01-14,Fast Food,960.65,41.45,126.1,59,Delivered,4.1,876.0,Jan,Wednesday,Slow
+O70154,FC2363,Urban Tadka,Patna,2026-01-22,Indian,903.56,29.62,72.72,30,Delivered,3.1,860.46,Jan,Thursday,Fast
+O70155,FC2382,Green Bowl,Bengaluru,2026-04-18,Fast Food,1066.91,66.75,73.09,22,Delivered,3.9,1060.57,Apr,Saturday,Fast
+O70156,FC2048,Spice Garden,Delhi,2026-04-13,Pizza,1039.88,11.35,103.2,48,Delivered,4.9,948.03,Apr,Monday,Slow
+O70157,FC2042,Pizza Point,Pune,2026-04-10,Healthy,229.91,22.2,5.0,25,Delivered,3.3,247.11,Apr,Friday,Fast
+O70158,FC2277,Green Bowl,Ranchi,2026-01-29,Indian,322.56,67.89,172.42,21,Delivered,2.6,218.03,Jan,Thursday,Fast
+O70159,FC2013,Green Bowl,Ranchi,2026-04-02,Cafe,289.89,48.55,52.18,39,Delivered,2.9,286.26,Apr,Thursday,Standard
+O70160,FC2336,Cafe Aroma,Bengaluru,2026-01-11,Cafe,1313.57,64.16,25.36,46,Delivered,2.8,1352.37,Jan,Sunday,Slow
+O70161,FC2413,Wrap Street,Delhi,2026-01-26,Indian,1289.33,68.67,0.99,45,Delivered,3.7,1357.01,Jan,Monday,Standard
+O70162,FC2338,South Kitchen,Pune,2026-03-31,Indian,1140.69,75.94,154.24,48,Cancelled,4.4,1062.39,Mar,Tuesday,Slow
+O70163,FC2104,Spice Garden,Bengaluru,2026-04-22,Biryani,269.4,14.44,155.38,19,Delivered,3.2,128.46,Apr,Wednesday,Fast
+O70164,FC2086,Green Bowl,Delhi,2026-04-28,Fast Food,855.07,65.95,17.16,33,Delivered,2.9,903.86,Apr,Tuesday,Standard
+O70165,FC2307,South Kitchen,Ranchi,2026-06-26,Indian,359.66,59.61,27.4,35,Delivered,4.1,391.87,Jun,Friday,Standard
+O70166,FC2028,Biryani Hub,Ranchi,2026-06-03,Pizza,591.53,24.49,80.62,33,Delivered,3.3,535.4,Jun,Wednesday,Standard
+O70167,FC2242,Green Bowl,Pune,2026-03-10,Biryani,461.88,75.22,33.43,47,Delivered,3.9,503.67,Mar,Tuesday,Slow
+O70168,FC2202,Green Bowl,Patna,2026-05-21,Indian,1181.03,38.29,132.45,29,Delivered,4.8,1086.87,May,Thursday,Fast
+O70169,FC2336,Green Bowl,Bengaluru,2026-01-18,Pizza,304.9,72.13,10.45,50,Delivered,3.2,366.58,Jan,Sunday,Slow
+O70170,FC2092,Biryani Hub,Pune,2026-06-04,Indian,947.11,52.36,98.95,66,Delivered,3.8,900.52,Jun,Thursday,Slow
+O70171,FC2344,Urban Tadka,Kolkata,2026-03-11,Healthy,1379.39,46.87,68.9,52,Delivered,4.5,1357.36,Mar,Wednesday,Slow
+O70172,FC2315,Biryani Hub,Patna,2026-05-17,Cafe,999.43,21.17,83.69,38,Delivered,4.2,936.91,May,Sunday,Standard
+O70173,FC2108,Urban Tadka,Ranchi,2026-06-24,Healthy,221.42,74.0,76.46,40,Refunded,4.4,218.96,Jun,Wednesday,Standard
+O70174,FC2161,South Kitchen,Pune,2026-05-07,Pizza,1282.05,48.97,27.57,48,Delivered,4.4,1303.45,May,Thursday,Slow
+O70175,FC2030,Cafe Aroma,Pune,2026-06-15,Healthy,943.14,10.43,39.65,55,Delivered,3.8,913.92,Jun,Monday,Slow
+O70176,FC2203,Biryani Hub,Patna,2026-01-02,Biryani,704.08,11.28,11.67,33,Delivered,3.8,703.69,Jan,Friday,Standard
+O70177,FC2118,Green Bowl,Bengaluru,2026-01-31,Indian,964.41,64.43,20.75,19,Delivered,4.3,1008.09,Jan,Saturday,Fast
+O70178,FC2052,Wrap Street,Patna,2026-04-23,Indian,1245.18,21.34,176.02,54,Delivered,4.2,1090.5,Apr,Thursday,Slow
+O70179,FC2252,South Kitchen,Pune,2026-04-08,Pizza,730.72,51.91,50.36,52,Delivered,4.2,732.27,Apr,Wednesday,Slow
+O70180,FC2256,Green Bowl,Pune,2026-01-22,Fast Food,800.09,57.68,55.26,23,Cancelled,3.5,802.51,Jan,Thursday,Fast
+O70181,FC2039,Spice Garden,Patna,2026-05-10,Cafe,699.13,29.56,22.88,50,Delivered,4.6,705.81,May,Sunday,Slow
+O70182,FC2084,Spice Garden,Delhi,2026-01-11,Indian,212.92,49.85,135.93,21,Delivered,3.1,126.84,Jan,Sunday,Fast
+O70183,FC2038,Urban Tadka,Delhi,2026-06-28,Pizza,1127.45,26.82,166.35,51,Delivered,2.9,987.92,Jun,Sunday,Slow
+O70184,FC2306,Urban Tadka,Ranchi,2026-01-29,Healthy,281.81,76.24,142.16,56,Delivered,3.4,215.89,Jan,Thursday,Slow
+O70185,FC2153,South Kitchen,Ranchi,2026-03-22,Pizza,625.05,70.21,110.27,18,Delivered,3.1,584.99,Mar,Sunday,Fast
+O70186,FC2033,Biryani Hub,Kolkata,2026-05-29,Fast Food,615.13,30.16,146.38,55,Delivered,4.2,498.91,May,Friday,Slow
+O70187,FC2087,Wrap Street,Delhi,2026-04-03,Fast Food,478.45,47.02,72.76,24,Refunded,3.1,452.71,Apr,Friday,Fast
+O70188,FC2440,Biryani Hub,Ranchi,2026-05-14,Pizza,635.21,45.04,154.71,31,Delivered,4.1,525.54,May,Thursday,Standard
+O70189,FC2116,Wrap Street,Ranchi,2026-05-07,Indian,911.05,77.2,143.73,54,Delivered,3.8,844.52,May,Thursday,Slow
+O70190,FC2309,Biryani Hub,Delhi,2026-06-20,Pizza,518.58,37.58,0.31,36,Delivered,2.9,555.85,Jun,Saturday,Standard
+O70191,FC2211,Pizza Point,Kolkata,2026-03-25,Biryani,340.82,49.36,87.8,68,Delivered,3.1,302.38,Mar,Wednesday,Slow
+O70192,FC2082,South Kitchen,Delhi,2026-06-26,Cafe,1232.79,75.01,47.63,67,Refunded,3.8,1260.17,Jun,Friday,Slow
+O70193,FC2139,Green Bowl,Kolkata,2026-04-04,Healthy,1362.67,21.4,15.52,69,Delivered,4.3,1368.55,Apr,Saturday,Slow
+O70194,FC2007,Pizza Point,Delhi,2026-06-10,Pizza,706.99,48.53,152.32,23,Delivered,3.5,603.2,Jun,Wednesday,Fast
+O70195,FC2337,Green Bowl,Pune,2026-05-12,Pizza,538.59,17.4,1.43,27,Delivered,3.1,554.56,May,Tuesday,Fast
+O70196,FC2151,South Kitchen,Pune,2026-01-24,Indian,180.78,53.22,131.43,27,Delivered,3.2,102.57,Jan,Saturday,Fast
+O70197,FC2225,Green Bowl,Ranchi,2026-04-26,Indian,167.17,35.6,177.87,48,Delivered,2.7,24.9,Apr,Sunday,Slow
+O70198,FC2069,South Kitchen,Ranchi,2026-06-08,Healthy,622.89,77.73,86.76,40,Delivered,2.6,613.86,Jun,Monday,Standard
+O70199,FC2371,Wrap Street,Kolkata,2026-01-24,Biryani,1310.71,39.08,66.82,56,Delivered,4.9,1282.97,Jan,Saturday,Slow
+O70200,FC2099,Green Bowl,Kolkata,2026-05-31,Indian,1055.31,19.53,109.05,32,Cancelled,2.7,965.79,May,Sunday,Standard
+O70201,FC2255,Pizza Point,Ranchi,2026-01-19,Pizza,567.06,68.38,144.85,28,Delivered,2.8,490.59,Jan,Monday,Fast
+O70202,FC2393,Green Bowl,Bengaluru,2026-06-06,Fast Food,1359.1,67.46,43.25,51,Delivered,4.7,1383.31,Jun,Saturday,Slow
+O70203,FC2321,Cafe Aroma,Kolkata,2026-05-23,Fast Food,668.81,58.64,45.13,50,Delivered,4.2,682.32,May,Saturday,Slow
+O70204,FC2272,Urban Tadka,Kolkata,2026-01-28,Biryani,474.29,62.42,109.29,53,Delivered,3.6,427.42,Jan,Wednesday,Slow
+O70205,FC2400,Wrap Street,Patna,2026-05-11,Biryani,665.73,28.53,169.18,34,Delivered,4.1,525.08,May,Monday,Standard
+O70206,FC2080,Green Bowl,Pune,2026-01-22,Biryani,390.78,54.94,53.72,45,Delivered,4.8,392.0,Jan,Thursday,Standard
+O70207,FC2434,Cafe Aroma,Bengaluru,2026-04-13,Healthy,1253.62,12.66,67.82,66,Delivered,2.7,1198.46,Apr,Monday,Slow
+O70208,FC2251,Cafe Aroma,Kolkata,2026-06-16,Pizza,582.3,23.78,178.8,49,Delivered,3.1,427.28,Jun,Tuesday,Slow
+O70209,FC2185,Cafe Aroma,Ranchi,2026-02-07,Healthy,962.2,75.26,31.72,66,Delivered,4.7,1005.74,Feb,Saturday,Slow
+O70210,FC2116,Wrap Street,Bengaluru,2026-02-01,Cafe,617.98,61.75,13.85,40,Delivered,4.5,665.88,Feb,Sunday,Standard
+O70211,FC2336,Urban Tadka,Ranchi,2026-03-18,Biryani,1274.22,26.15,106.16,20,Delivered,5.0,1194.21,Mar,Wednesday,Fast
+O70212,FC2440,Biryani Hub,Delhi,2026-03-08,Cafe,942.25,17.8,4.37,57,Delivered,3.3,955.68,Mar,Sunday,Slow
+O70213,FC2311,Spice Garden,Ranchi,2026-01-09,Biryani,744.96,76.42,32.48,41,Delivered,4.9,788.9,Jan,Friday,Standard
+O70214,FC2015,Pizza Point,Delhi,2026-03-24,Indian,289.14,17.85,112.0,20,Delivered,3.4,194.99,Mar,Tuesday,Fast
+O70215,FC2212,Spice Garden,Pune,2026-02-16,Biryani,1274.45,27.99,118.71,25,Delivered,4.3,1183.73,Feb,Monday,Fast
+O70216,FC2330,South Kitchen,Bengaluru,2026-01-23,Fast Food,819.93,22.78,91.88,34,Delivered,4.7,750.83,Jan,Friday,Standard
+O70217,FC2179,Biryani Hub,Patna,2026-02-19,Biryani,484.87,10.52,69.07,27,Delivered,2.9,426.32,Feb,Thursday,Fast
+O70218,FC2348,South Kitchen,Delhi,2026-01-04,Biryani,1243.75,31.99,103.72,53,Delivered,3.0,1172.02,Jan,Sunday,Slow
+O70219,FC2319,Urban Tadka,Delhi,2026-06-14,Pizza,189.68,78.19,115.81,49,Delivered,4.0,152.06,Jun,Sunday,Slow
+O70220,FC2031,Pizza Point,Pune,2026-06-28,Cafe,522.02,33.93,144.63,35,Delivered,4.6,411.32,Jun,Sunday,Standard
+O70221,FC2252,South Kitchen,Patna,2026-03-08,Healthy,807.14,45.3,142.7,22,Delivered,2.7,709.74,Mar,Sunday,Fast
+O70222,FC2078,Cafe Aroma,Ranchi,2026-06-07,Pizza,554.96,62.22,119.66,22,Delivered,4.6,497.52,Jun,Sunday,Fast
+O70223,FC2219,Wrap Street,Bengaluru,2026-03-25,Healthy,730.22,48.58,160.96,67,Delivered,3.4,617.84,Mar,Wednesday,Slow
+O70224,FC2173,Spice Garden,Pune,2026-06-14,Indian,458.32,62.05,150.84,35,Delivered,3.5,369.53,Jun,Sunday,Standard
+O70225,FC2364,Green Bowl,Delhi,2026-02-01,Fast Food,286.51,56.31,23.98,23,Delivered,3.3,318.84,Feb,Sunday,Fast
+O70226,FC2391,Spice Garden,Patna,2026-02-21,Cafe,167.17,52.6,172.2,54,Delivered,4.8,47.57,Feb,Saturday,Slow
+O70227,FC2208,Cafe Aroma,Ranchi,2026-05-14,Pizza,321.79,55.48,160.51,63,Delivered,2.8,216.76,May,Thursday,Slow
+O70228,FC2242,Spice Garden,Kolkata,2026-02-09,Cafe,1339.77,65.94,57.77,24,Delivered,3.9,1347.94,Feb,Monday,Fast
+O70229,FC2282,Cafe Aroma,Pune,2026-05-29,Indian,856.52,59.71,3.63,67,Delivered,2.9,912.6,May,Friday,Slow
+O70230,FC2295,Urban Tadka,Ranchi,2026-03-18,Healthy,745.87,65.42,108.72,55,Delivered,4.8,702.57,Mar,Wednesday,Slow
+O70231,FC2286,Spice Garden,Ranchi,2026-03-14,Biryani,611.93,20.19,78.92,31,Delivered,4.5,553.2,Mar,Saturday,Standard
+O70232,FC2353,Wrap Street,Ranchi,2026-03-23,Indian,1026.78,57.44,134.92,58,Delivered,3.1,949.3,Mar,Monday,Slow
+O70233,FC2442,Green Bowl,Delhi,2026-05-24,Cafe,300.81,61.59,94.43,39,Refunded,3.2,267.97,May,Sunday,Standard
+O70234,FC2373,Green Bowl,Pune,2026-01-02,Cafe,473.45,31.0,13.77,51,Delivered,3.5,490.68,Jan,Friday,Slow
+O70235,FC2061,South Kitchen,Ranchi,2026-05-16,Biryani,959.55,71.22,44.04,24,Delivered,3.5,986.73,May,Saturday,Fast
+O70236,FC2215,Pizza Point,Pune,2026-05-21,Pizza,733.2,31.33,158.85,30,Delivered,4.5,605.68,May,Thursday,Fast
+O70237,FC2208,South Kitchen,Ranchi,2026-05-28,Cafe,1105.72,27.07,6.78,58,Delivered,3.9,1126.01,May,Thursday,Slow
+O70238,FC2229,Green Bowl,Pune,2026-06-29,Healthy,1268.3,70.7,132.6,59,Delivered,3.6,1206.4,Jun,Monday,Slow
+O70239,FC2238,Pizza Point,Patna,2026-05-21,Cafe,1173.92,27.29,52.55,18,Delivered,4.3,1148.66,May,Thursday,Fast
+O70240,FC2324,Green Bowl,Kolkata,2026-04-06,Biryani,355.79,39.09,81.48,29,Delivered,3.6,313.4,Apr,Monday,Fast
+O70241,FC2190,Spice Garden,Delhi,2026-03-25,Indian,237.08,35.75,95.58,49,Delivered,2.8,177.25,Mar,Wednesday,Slow
+O70242,FC2119,Pizza Point,Patna,2026-03-11,Indian,336.88,72.86,45.01,65,Delivered,2.8,364.73,Mar,Wednesday,Slow
+O70243,FC2206,Biryani Hub,Patna,2026-05-29,Indian,1122.92,41.87,117.35,53,Delivered,3.3,1047.44,May,Friday,Slow
+O70244,FC2385,Urban Tadka,Pune,2026-03-12,Indian,1289.7,58.6,124.82,54,Delivered,4.0,1223.48,Mar,Thursday,Slow
+O70245,FC2141,Spice Garden,Delhi,2026-04-14,Pizza,1304.57,65.58,15.31,38,Delivered,2.8,1354.84,Apr,Tuesday,Standard
+O70246,FC2010,South Kitchen,Delhi,2026-01-18,Indian,501.72,53.95,67.31,20,Delivered,3.9,488.36,Jan,Sunday,Fast
+O70247,FC2440,Green Bowl,Pune,2026-02-27,Fast Food,1195.64,76.06,133.99,57,Refunded,3.2,1137.71,Feb,Friday,Slow
+O70248,FC2089,Urban Tadka,Bengaluru,2026-02-17,Fast Food,806.38,66.18,129.89,59,Delivered,4.2,742.67,Feb,Tuesday,Slow
+O70249,FC2272,South Kitchen,Bengaluru,2026-03-20,Pizza,1173.17,38.01,98.03,41,Cancelled,2.6,1113.15,Mar,Friday,Standard
+O70250,FC2361,Cafe Aroma,Delhi,2026-04-01,Pizza,821.91,76.56,139.98,44,Delivered,3.7,758.49,Apr,Wednesday,Standard
+O70251,FC2124,Spice Garden,Ranchi,2026-05-09,Cafe,306.74,46.72,19.38,30,Delivered,2.6,334.08,May,Saturday,Fast
+O70252,FC2154,Urban Tadka,Ranchi,2026-03-19,Biryani,221.4,11.58,21.28,41,Delivered,3.3,211.7,Mar,Thursday,Standard
+O70253,FC2127,Pizza Point,Ranchi,2026-01-28,Biryani,1345.24,28.2,118.35,30,Delivered,2.5,1255.09,Jan,Wednesday,Fast
+O70254,FC2068,South Kitchen,Bengaluru,2026-04-09,Fast Food,665.03,53.52,124.8,39,Delivered,3.7,593.75,Apr,Thursday,Standard
+O70255,FC2069,Spice Garden,Bengaluru,2026-01-10,Biryani,568.67,20.98,146.61,24,Delivered,4.4,443.04,Jan,Saturday,Fast
+O70256,FC2085,Cafe Aroma,Pune,2026-06-02,Cafe,576.07,50.88,32.59,49,Delivered,2.8,594.36,Jun,Tuesday,Slow
+O70257,FC2207,Pizza Point,Kolkata,2026-05-19,Biryani,605.04,35.31,93.02,30,Delivered,4.3,547.33,May,Tuesday,Fast
+O70258,FC2239,Urban Tadka,Patna,2026-02-10,Biryani,1329.6,47.41,118.95,55,Delivered,4.0,1258.06,Feb,Tuesday,Slow
+O70259,FC2008,Cafe Aroma,Kolkata,2026-02-17,Pizza,200.26,10.13,40.27,44,Delivered,3.8,170.12,Feb,Tuesday,Standard
+O70260,FC2381,Spice Garden,Kolkata,2026-01-05,Biryani,272.4,69.39,93.05,64,Delivered,4.0,248.74,Jan,Monday,Slow
+O70261,FC2305,Urban Tadka,Bengaluru,2026-03-07,Fast Food,1130.75,35.33,114.92,29,Refunded,3.3,1051.16,Mar,Saturday,Fast
+O70262,FC2032,Wrap Street,Bengaluru,2026-01-07,Healthy,823.24,19.81,38.6,32,Delivered,4.3,804.45,Jan,Wednesday,Standard
+O70263,FC2380,Biryani Hub,Patna,2026-06-18,Indian,284.53,40.65,67.6,30,Delivered,4.4,257.58,Jun,Thursday,Fast
+O70264,FC2014,Green Bowl,Patna,2026-01-25,Biryani,164.11,44.03,38.94,50,Delivered,4.4,169.2,Jan,Sunday,Slow
+O70265,FC2253,South Kitchen,Ranchi,2026-04-29,Cafe,407.02,54.62,162.53,23,Delivered,3.2,299.11,Apr,Wednesday,Fast
+O70266,FC2210,South Kitchen,Bengaluru,2026-04-13,Fast Food,453.84,46.72,42.62,53,Delivered,4.1,457.94,Apr,Monday,Slow
+O70267,FC2226,Biryani Hub,Delhi,2026-02-12,Biryani,138.19,13.05,21.75,60,Delivered,2.9,129.49,Feb,Thursday,Slow
+O70268,FC2431,Spice Garden,Patna,2026-05-26,Cafe,396.6,71.01,6.33,53,Cancelled,3.7,461.28,May,Tuesday,Slow
+O70269,FC2418,Biryani Hub,Ranchi,2026-01-20,Pizza,1065.05,41.96,8.09,25,Delivered,2.5,1098.92,Jan,Tuesday,Fast
+O70270,FC2126,Pizza Point,Ranchi,2026-06-09,Healthy,1214.96,15.39,34.49,43,Delivered,3.0,1195.86,Jun,Tuesday,Standard
+O70271,FC2261,Cafe Aroma,Bengaluru,2026-05-14,Healthy,1269.74,64.1,109.48,45,Delivered,4.1,1224.36,May,Thursday,Standard
+O70272,FC2432,Biryani Hub,Pune,2026-04-25,Pizza,619.09,56.21,3.18,38,Delivered,4.7,672.12,Apr,Saturday,Standard
+O70273,FC2328,Spice Garden,Bengaluru,2026-06-08,Cafe,528.85,55.46,51.61,42,Delivered,2.6,532.7,Jun,Monday,Standard
+O70274,FC2400,Wrap Street,Ranchi,2026-03-14,Fast Food,1399.82,39.88,10.47,57,Delivered,3.9,1429.23,Mar,Saturday,Slow
+O70275,FC2196,Pizza Point,Ranchi,2026-02-20,Pizza,1104.76,38.73,72.66,61,Delivered,4.1,1070.83,Feb,Friday,Slow
+O70276,FC2128,Pizza Point,Ranchi,2026-01-28,Indian,807.81,47.54,8.74,33,Delivered,4.8,846.61,Jan,Wednesday,Standard
+O70277,FC2230,Wrap Street,Pune,2026-06-16,Cafe,446.11,13.54,109.36,35,Delivered,4.1,350.29,Jun,Tuesday,Standard
+O70278,FC2368,Cafe Aroma,Pune,2026-03-14,Fast Food,531.27,30.93,123.92,28,Delivered,2.8,438.28,Mar,Saturday,Fast
+O70279,FC2418,Cafe Aroma,Patna,2026-05-30,Fast Food,779.67,79.15,131.64,38,Refunded,2.9,727.18,May,Saturday,Standard
+O70280,FC2309,South Kitchen,Ranchi,2026-03-01,Pizza,813.87,56.35,40.38,46,Delivered,4.1,829.84,Mar,Sunday,Slow
+O70281,FC2318,Wrap Street,Patna,2026-06-21,Cafe,137.51,39.33,156.33,55,Delivered,3.0,20.51,Jun,Sunday,Slow
+O70282,FC2231,Spice Garden,Pune,2026-06-06,Cafe,1348.03,25.57,124.25,31,Delivered,4.8,1249.35,Jun,Saturday,Standard
+O70283,FC2144,Biryani Hub,Ranchi,2026-02-25,Cafe,856.78,62.16,10.2,29,Delivered,4.8,908.74,Feb,Wednesday,Fast
+O70284,FC2191,Pizza Point,Pune,2026-03-29,Cafe,874.12,28.22,79.34,19,Delivered,4.9,823.0,Mar,Sunday,Fast
+O70285,FC2224,Green Bowl,Delhi,2026-05-23,Fast Food,390.68,21.37,138.2,22,Delivered,3.2,273.85,May,Saturday,Fast
+O70286,FC2367,Urban Tadka,Ranchi,2026-02-10,Healthy,1099.18,20.82,55.96,20,Delivered,4.3,1064.04,Feb,Tuesday,Fast
+O70287,FC2250,Urban Tadka,Kolkata,2026-01-05,Indian,1063.7,61.05,68.68,28,Delivered,4.2,1056.07,Jan,Monday,Fast
+O70288,FC2357,Green Bowl,Bengaluru,2026-02-21,Pizza,241.8,55.0,113.33,54,Delivered,2.6,183.47,Feb,Saturday,Slow
+O70289,FC2013,Wrap Street,Pune,2026-04-17,Fast Food,881.59,14.89,9.99,58,Delivered,3.2,886.49,Apr,Friday,Slow
+O70290,FC2341,South Kitchen,Ranchi,2026-01-25,Fast Food,962.49,18.05,174.05,68,Delivered,3.0,806.49,Jan,Sunday,Slow
+O70291,FC2229,Pizza Point,Delhi,2026-03-02,Indian,1189.53,54.37,31.41,46,Delivered,3.4,1212.49,Mar,Monday,Slow
+O70292,FC2450,Green Bowl,Bengaluru,2026-06-15,Healthy,383.8,49.98,4.8,41,Delivered,4.9,428.98,Jun,Monday,Standard
+O70293,FC2213,Biryani Hub,Bengaluru,2026-01-14,Pizza,1243.37,58.02,0.96,64,Delivered,4.6,1300.43,Jan,Wednesday,Slow
+O70294,FC2216,Urban Tadka,Ranchi,2026-01-10,Pizza,710.7,22.46,71.92,25,Delivered,3.2,661.24,Jan,Saturday,Fast
+O70295,FC2058,Biryani Hub,Bengaluru,2026-03-18,Biryani,243.55,60.86,159.17,50,Delivered,3.8,145.24,Mar,Wednesday,Slow
+O70296,FC2364,South Kitchen,Kolkata,2026-01-03,Biryani,255.2,75.53,147.56,60,Delivered,3.0,183.17,Jan,Saturday,Slow
+O70297,FC2316,Urban Tadka,Pune,2026-01-06,Healthy,373.19,52.07,164.17,44,Delivered,3.2,261.09,Jan,Tuesday,Standard
+O70298,FC2389,Biryani Hub,Patna,2026-02-02,Healthy,481.92,23.73,96.08,31,Delivered,2.7,409.57,Feb,Monday,Standard
+O70299,FC2042,South Kitchen,Kolkata,2026-01-19,Biryani,755.4,57.57,80.77,50,Delivered,4.1,732.2,Jan,Monday,Slow
+O70300,FC2096,Biryani Hub,Pune,2026-05-26,Cafe,1078.4,34.02,69.45,69,Delivered,4.1,1042.97,May,Tuesday,Slow
+O70301,FC2395,Pizza Point,Ranchi,2026-01-23,Indian,359.01,13.45,8.36,30,Delivered,4.6,364.1,Jan,Friday,Fast
+O70302,FC2019,Biryani Hub,Ranchi,2026-04-05,Indian,1390.59,31.16,163.71,47,Delivered,4.7,1258.04,Apr,Sunday,Slow
+O70303,FC2229,Cafe Aroma,Kolkata,2026-05-07,Healthy,326.75,73.39,89.31,20,Refunded,2.9,310.83,May,Thursday,Fast
+O70304,FC2183,Urban Tadka,Patna,2026-04-23,Healthy,887.2,38.78,81.91,30,Delivered,4.4,844.07,Apr,Thursday,Fast
+O70305,FC2423,Biryani Hub,Ranchi,2026-04-28,Fast Food,1309.04,70.53,92.73,57,Delivered,2.8,1286.84,Apr,Tuesday,Slow
+O70306,FC2386,South Kitchen,Delhi,2026-03-06,Fast Food,1185.61,45.61,142.95,43,Delivered,3.4,1088.27,Mar,Friday,Standard
+O70307,FC2404,Pizza Point,Bengaluru,2026-06-09,Biryani,949.3,46.19,40.4,28,Delivered,3.8,955.09,Jun,Tuesday,Fast
+O70308,FC2131,Green Bowl,Bengaluru,2026-01-13,Indian,1035.83,10.37,127.78,35,Delivered,2.6,918.42,Jan,Tuesday,Standard
+O70309,FC2265,Wrap Street,Bengaluru,2026-01-20,Indian,291.78,54.6,127.94,24,Delivered,2.9,218.44,Jan,Tuesday,Fast
+O70310,FC2316,Pizza Point,Kolkata,2026-06-04,Healthy,132.37,17.55,152.92,58,Delivered,3.2,-3.0,Jun,Thursday,Slow
+O70311,FC2436,Biryani Hub,Pune,2026-01-13,Biryani,675.71,43.51,1.56,67,Delivered,2.8,717.66,Jan,Tuesday,Slow
+O70312,FC2004,Urban Tadka,Ranchi,2026-02-04,Biryani,234.58,28.22,30.67,23,Delivered,4.8,232.13,Feb,Wednesday,Fast
+O70313,FC2440,Wrap Street,Ranchi,2026-02-01,Indian,577.92,37.47,84.79,30,Delivered,3.2,530.6,Feb,Sunday,Fast
+O70314,FC2160,Biryani Hub,Ranchi,2026-01-06,Fast Food,406.39,47.6,153.1,62,Cancelled,3.8,300.89,Jan,Tuesday,Slow
+O70315,FC2058,Cafe Aroma,Delhi,2026-01-22,Healthy,1292.92,11.01,173.72,63,Refunded,5.0,1130.21,Jan,Thursday,Slow
+O70316,FC2277,Biryani Hub,Delhi,2026-04-14,Biryani,1246.47,29.92,107.08,57,Delivered,3.9,1169.31,Apr,Tuesday,Slow
+O70317,FC2352,Pizza Point,Kolkata,2026-04-30,Indian,1168.25,79.27,38.18,55,Delivered,3.5,1209.34,Apr,Thursday,Slow
+O70318,FC2059,Pizza Point,Delhi,2026-01-15,Cafe,1033.85,14.02,33.23,62,Delivered,4.8,1014.64,Jan,Thursday,Slow
+O70319,FC2019,South Kitchen,Ranchi,2026-06-19,Biryani,317.21,32.36,115.1,37,Delivered,3.1,234.47,Jun,Friday,Standard
+O70320,FC2404,Cafe Aroma,Kolkata,2026-01-18,Pizza,181.91,32.5,37.81,64,Delivered,2.9,176.6,Jan,Sunday,Slow
+O70321,FC2421,Urban Tadka,Patna,2026-05-04,Pizza,956.98,36.56,99.56,64,Delivered,3.8,893.98,May,Monday,Slow
+O70322,FC2071,Cafe Aroma,Kolkata,2026-05-25,Healthy,942.09,57.93,150.27,29,Delivered,3.6,849.75,May,Monday,Fast
+O70323,FC2407,Cafe Aroma,Pune,2026-04-04,Indian,592.86,27.34,70.17,21,Delivered,4.5,550.03,Apr,Saturday,Fast
+O70324,FC2410,Spice Garden,Kolkata,2026-03-30,Fast Food,725.04,42.22,68.12,45,Delivered,2.6,699.14,Mar,Monday,Standard
+O70325,FC2449,Spice Garden,Pune,2026-01-20,Cafe,746.11,55.14,6.51,57,Delivered,4.0,794.74,Jan,Tuesday,Slow
+O70326,FC2098,South Kitchen,Ranchi,2026-02-13,Fast Food,427.11,32.56,45.74,62,Delivered,4.3,413.93,Feb,Friday,Slow
+O70327,FC2261,Cafe Aroma,Bengaluru,2026-06-03,Healthy,522.13,76.41,125.67,25,Delivered,4.9,472.87,Jun,Wednesday,Fast
+O70328,FC2448,Green Bowl,Delhi,2026-03-04,Biryani,655.54,78.58,64.87,37,Delivered,2.9,669.25,Mar,Wednesday,Standard
+O70329,FC2407,South Kitchen,Bengaluru,2026-01-07,Healthy,892.07,18.38,28.49,57,Delivered,3.1,881.96,Jan,Wednesday,Slow
+O70330,FC2273,Wrap Street,Pune,2026-05-12,Healthy,1343.45,34.07,19.04,21,Delivered,4.8,1358.48,May,Tuesday,Fast
+O70331,FC2089,Pizza Point,Bengaluru,2026-05-04,Biryani,809.26,24.56,17.11,55,Delivered,4.1,816.71,May,Monday,Slow
+O70332,FC2038,Urban Tadka,Patna,2026-01-12,Healthy,1055.89,23.08,118.64,33,Delivered,2.6,960.33,Jan,Monday,Standard
+O70333,FC2117,Wrap Street,Kolkata,2026-01-10,Cafe,1152.96,44.37,110.27,19,Delivered,2.7,1087.06,Jan,Saturday,Fast
+O70334,FC2030,Pizza Point,Bengaluru,2026-01-21,Indian,265.29,49.47,93.33,30,Delivered,4.5,221.43,Jan,Wednesday,Fast
+O70335,FC2088,Green Bowl,Kolkata,2026-01-10,Pizza,956.0,39.8,90.06,56,Refunded,3.9,905.74,Jan,Saturday,Slow
+O70336,FC2034,Green Bowl,Patna,2026-04-21,Fast Food,737.1,29.08,27.56,63,Delivered,3.9,738.62,Apr,Tuesday,Slow
+O70337,FC2344,Biryani Hub,Kolkata,2026-01-24,Fast Food,852.71,29.5,90.11,22,Delivered,4.7,792.1,Jan,Saturday,Fast
+O70338,FC2266,Pizza Point,Patna,2026-04-20,Cafe,169.17,79.45,10.79,42,Delivered,3.1,237.83,Apr,Monday,Standard
+O70339,FC2234,South Kitchen,Delhi,2026-02-01,Healthy,1279.96,74.66,166.65,28,Delivered,2.9,1187.97,Feb,Sunday,Fast
+O70340,FC2365,South Kitchen,Kolkata,2026-06-25,Healthy,1339.56,15.31,10.44,53,Delivered,4.0,1344.43,Jun,Thursday,Slow
+O70341,FC2185,Urban Tadka,Delhi,2026-05-11,Indian,124.46,55.96,76.24,58,Delivered,4.7,104.18,May,Monday,Slow
+O70342,FC2182,Green Bowl,Patna,2026-03-09,Pizza,392.37,41.98,0.1,68,Delivered,3.2,434.25,Mar,Monday,Slow
+O70343,FC2094,Spice Garden,Kolkata,2026-03-19,Cafe,350.65,58.22,141.51,36,Cancelled,4.2,267.36,Mar,Thursday,Standard
+O70344,FC2201,Urban Tadka,Kolkata,2026-01-12,Healthy,1120.07,51.79,29.91,33,Delivered,2.9,1141.95,Jan,Monday,Standard
+O70345,FC2079,Wrap Street,Patna,2026-01-10,Healthy,885.54,72.25,166.48,34,Delivered,2.9,791.31,Jan,Saturday,Standard
+O70346,FC2266,Biryani Hub,Patna,2026-04-07,Indian,346.99,14.69,7.92,57,Delivered,4.8,353.76,Apr,Tuesday,Slow
+O70347,FC2449,Biryani Hub,Patna,2026-01-05,Healthy,1161.88,34.47,147.74,41,Delivered,2.8,1048.61,Jan,Monday,Standard
+O70348,FC2240,Wrap Street,Ranchi,2026-04-25,Cafe,572.45,78.98,118.19,19,Delivered,2.6,533.24,Apr,Saturday,Fast
+O70349,FC2135,South Kitchen,Bengaluru,2026-03-10,Biryani,709.9,22.76,44.95,67,Delivered,4.4,687.71,Mar,Tuesday,Slow
+O70350,FC2310,Cafe Aroma,Patna,2026-01-26,Biryani,615.75,18.91,36.44,23,Delivered,3.4,598.22,Jan,Monday,Fast
+O70351,FC2370,South Kitchen,Kolkata,2026-04-07,Fast Food,787.37,61.03,64.38,66,Delivered,3.5,784.02,Apr,Tuesday,Slow
+O70352,FC2213,Green Bowl,Patna,2026-04-10,Pizza,734.58,64.42,149.11,26,Delivered,4.5,649.89,Apr,Friday,Fast
+O70353,FC2113,South Kitchen,Bengaluru,2026-05-15,Pizza,471.47,57.06,155.15,45,Cancelled,2.9,373.38,May,Friday,Standard
+O70354,FC2322,Pizza Point,Bengaluru,2026-02-05,Biryani,663.43,64.33,31.55,34,Delivered,4.1,696.21,Feb,Thursday,Standard
+O70355,FC2085,Wrap Street,Bengaluru,2026-04-09,Healthy,1282.67,58.56,63.62,53,Delivered,3.3,1277.61,Apr,Thursday,Slow
+O70356,FC2449,Urban Tadka,Ranchi,2026-06-02,Fast Food,763.7,19.5,42.75,38,Delivered,2.8,740.45,Jun,Tuesday,Standard
+O70357,FC2144,Wrap Street,Delhi,2026-02-18,Indian,1292.97,52.58,22.08,37,Delivered,4.2,1323.47,Feb,Wednesday,Standard
+O70358,FC2158,Wrap Street,Bengaluru,2026-05-31,Indian,824.16,64.38,116.36,42,Delivered,3.3,772.18,May,Sunday,Standard
+O70359,FC2328,Urban Tadka,Delhi,2026-05-11,Healthy,1104.09,70.59,62.26,68,Refunded,4.7,1112.42,May,Monday,Slow
+O70360,FC2006,South Kitchen,Kolkata,2026-03-19,Healthy,495.8,27.24,40.57,30,Delivered,4.8,482.47,Mar,Thursday,Fast
+O70361,FC2092,Wrap Street,Bengaluru,2026-06-08,Fast Food,1131.73,18.92,155.88,29,Delivered,4.6,994.77,Jun,Monday,Fast
+O70362,FC2057,Biryani Hub,Delhi,2026-06-24,Healthy,458.33,64.68,134.7,21,Delivered,3.3,388.31,Jun,Wednesday,Fast
+O70363,FC2176,Pizza Point,Ranchi,2026-02-12,Healthy,145.02,27.96,139.28,56,Delivered,3.1,33.7,Feb,Thursday,Slow
+O70364,FC2250,Wrap Street,Patna,2026-06-26,Pizza,325.73,12.24,7.06,53,Delivered,4.7,330.91,Jun,Friday,Slow
+O70365,FC2081,Biryani Hub,Delhi,2026-01-01,Healthy,147.72,67.76,164.72,49,Delivered,3.6,50.76,Jan,Thursday,Slow
+O70366,FC2155,Spice Garden,Delhi,2026-01-24,Biryani,1332.24,45.42,103.45,19,Delivered,4.3,1274.21,Jan,Saturday,Fast
+O70367,FC2348,Urban Tadka,Kolkata,2026-01-08,Biryani,1399.97,32.86,90.68,59,Delivered,4.6,1342.15,Jan,Thursday,Slow
+O70368,FC2423,South Kitchen,Pune,2026-03-08,Biryani,1095.65,10.8,1.91,60,Delivered,3.2,1104.54,Mar,Sunday,Slow
+O70369,FC2007,Green Bowl,Ranchi,2026-06-18,Healthy,258.4,12.47,161.58,67,Delivered,2.8,109.29,Jun,Thursday,Slow
+O70370,FC2283,Urban Tadka,Bengaluru,2026-04-19,Indian,1270.65,65.48,97.9,66,Delivered,4.1,1238.23,Apr,Sunday,Slow
+O70371,FC2012,Cafe Aroma,Delhi,2026-04-21,Indian,1072.03,44.28,148.53,31,Delivered,4.0,967.78,Apr,Tuesday,Standard
+O70372,FC2235,Spice Garden,Ranchi,2026-01-16,Indian,545.27,20.48,117.99,54,Delivered,3.2,447.76,Jan,Friday,Slow
+O70373,FC2396,Urban Tadka,Bengaluru,2026-04-03,Biryani,762.92,35.1,143.4,38,Delivered,4.0,654.62,Apr,Friday,Standard
+O70374,FC2360,Green Bowl,Bengaluru,2026-03-10,Fast Food,967.05,21.57,124.73,48,Delivered,4.5,863.89,Mar,Tuesday,Slow
+O70375,FC2105,Spice Garden,Ranchi,2026-03-28,Fast Food,150.78,17.9,165.77,35,Delivered,3.4,2.91,Mar,Saturday,Standard
+O70376,FC2117,Green Bowl,Delhi,2026-02-17,Pizza,761.97,29.34,40.59,52,Delivered,3.1,750.72,Feb,Tuesday,Slow
+O70377,FC2353,Wrap Street,Pune,2026-02-06,Indian,1057.47,48.47,36.38,67,Delivered,4.3,1069.56,Feb,Friday,Slow
+O70378,FC2369,Wrap Street,Patna,2026-06-21,Biryani,360.93,24.7,128.26,51,Delivered,4.5,257.37,Jun,Sunday,Slow
+O70379,FC2127,Cafe Aroma,Delhi,2026-04-11,Indian,688.05,34.06,90.25,65,Delivered,4.9,631.86,Apr,Saturday,Slow
+O70380,FC2002,Pizza Point,Ranchi,2026-03-16,Biryani,801.64,43.46,107.85,66,Delivered,2.9,737.25,Mar,Monday,Slow
+O70381,FC2201,Spice Garden,Patna,2026-01-14,Healthy,1061.52,39.4,127.54,24,Delivered,4.7,973.38,Jan,Wednesday,Fast
+O70382,FC2279,Cafe Aroma,Kolkata,2026-05-18,Fast Food,1354.5,19.0,98.54,68,Delivered,4.4,1274.96,May,Monday,Slow
+O70383,FC2200,Pizza Point,Bengaluru,2026-03-27,Biryani,1205.79,12.72,141.78,60,Delivered,4.3,1076.73,Mar,Friday,Slow
+O70384,FC2421,South Kitchen,Patna,2026-03-11,Cafe,915.54,12.48,57.4,40,Delivered,3.3,870.62,Mar,Wednesday,Standard
+O70385,FC2367,Spice Garden,Delhi,2026-05-01,Healthy,867.06,34.51,154.62,49,Delivered,2.6,746.95,May,Friday,Slow
+O70386,FC2355,South Kitchen,Patna,2026-01-24,Fast Food,892.08,60.32,19.38,50,Delivered,3.8,933.02,Jan,Saturday,Slow
+O70387,FC2010,Biryani Hub,Delhi,2026-04-06,Biryani,817.83,19.19,114.12,58,Delivered,3.2,722.9,Apr,Monday,Slow
+O70388,FC2385,Wrap Street,Ranchi,2026-06-05,Biryani,195.98,65.09,160.22,59,Delivered,3.2,100.85,Jun,Friday,Slow
+O70389,FC2340,Spice Garden,Bengaluru,2026-03-25,Healthy,1013.82,60.1,45.48,23,Delivered,4.8,1028.44,Mar,Wednesday,Fast
+O70390,FC2179,Green Bowl,Bengaluru,2026-01-01,Healthy,1036.91,10.28,58.83,18,Delivered,2.9,988.36,Jan,Thursday,Fast
+O70391,FC2266,Wrap Street,Bengaluru,2026-02-11,Fast Food,775.97,11.87,54.98,30,Delivered,4.8,732.86,Feb,Wednesday,Fast
+O70392,FC2371,Green Bowl,Delhi,2026-01-11,Healthy,1234.1,23.65,101.57,45,Delivered,3.8,1156.18,Jan,Sunday,Standard
+O70393,FC2408,South Kitchen,Patna,2026-04-01,Indian,980.72,13.93,74.32,62,Delivered,4.6,920.33,Apr,Wednesday,Slow
+O70394,FC2248,Urban Tadka,Patna,2026-03-07,Healthy,584.21,47.19,19.43,51,Delivered,3.2,611.97,Mar,Saturday,Slow
+O70395,FC2019,South Kitchen,Patna,2026-01-24,Healthy,145.21,12.77,160.43,25,Refunded,4.1,-2.45,Jan,Saturday,Fast
+O70396,FC2279,Pizza Point,Delhi,2026-05-04,Healthy,195.73,66.19,36.84,55,Delivered,3.9,225.08,May,Monday,Slow
+O70397,FC2307,Biryani Hub,Delhi,2026-02-01,Indian,570.3,44.51,96.13,42,Delivered,4.8,518.68,Feb,Sunday,Standard
+O70398,FC2027,Wrap Street,Pune,2026-03-03,Indian,711.49,60.96,107.06,37,Delivered,2.9,665.39,Mar,Tuesday,Standard
+O70399,FC2368,South Kitchen,Ranchi,2026-06-27,Pizza,333.6,62.55,7.34,58,Delivered,3.0,388.81,Jun,Saturday,Slow
+O70400,FC2091,Green Bowl,Patna,2026-01-12,Healthy,362.34,45.47,17.23,33,Delivered,4.9,390.58,Jan,Monday,Standard
+O70401,FC2401,Urban Tadka,Kolkata,2026-02-14,Indian,414.67,74.78,174.9,50,Delivered,2.7,314.55,Feb,Saturday,Slow
+O70402,FC2248,Pizza Point,Kolkata,2026-02-27,Healthy,1119.06,79.32,119.61,27,Delivered,4.1,1078.77,Feb,Friday,Fast
+O70403,FC2145,Cafe Aroma,Kolkata,2026-04-02,Pizza,1107.25,35.15,6.04,37,Delivered,2.7,1136.36,Apr,Thursday,Standard
+O70404,FC2027,Urban Tadka,Patna,2026-02-14,Indian,610.16,18.81,142.96,47,Delivered,2.7,486.01,Feb,Saturday,Slow
+O70405,FC2009,South Kitchen,Ranchi,2026-06-24,Pizza,340.63,35.43,91.54,50,Delivered,4.0,284.52,Jun,Wednesday,Slow
+O70406,FC2334,Green Bowl,Patna,2026-01-01,Pizza,261.96,25.63,13.54,65,Delivered,3.9,274.05,Jan,Thursday,Slow
+O70407,FC2170,Pizza Point,Ranchi,2026-06-20,Indian,231.53,47.17,122.54,33,Delivered,3.9,156.16,Jun,Saturday,Standard
+O70408,FC2379,South Kitchen,Kolkata,2026-04-07,Cafe,620.84,36.49,89.88,64,Refunded,3.7,567.45,Apr,Tuesday,Slow
+O70409,FC2104,Pizza Point,Kolkata,2026-01-07,Indian,178.29,43.63,36.89,60,Delivered,4.4,185.03,Jan,Wednesday,Slow
+O70410,FC2415,Pizza Point,Pune,2026-01-21,Biryani,547.05,63.42,157.99,36,Delivered,5.0,452.48,Jan,Wednesday,Standard
+O70411,FC2424,Biryani Hub,Pune,2026-01-19,Biryani,1350.76,29.18,52.45,25,Cancelled,3.2,1327.49,Jan,Monday,Fast
+O70412,FC2046,Cafe Aroma,Delhi,2026-02-21,Cafe,769.61,47.62,51.22,31,Delivered,3.3,766.01,Feb,Saturday,Standard
+O70413,FC2292,Cafe Aroma,Delhi,2026-03-01,Biryani,1172.99,33.46,49.1,52,Delivered,3.3,1157.35,Mar,Sunday,Slow
+O70414,FC2423,South Kitchen,Kolkata,2026-04-26,Biryani,285.46,64.95,138.14,59,Delivered,4.4,212.27,Apr,Sunday,Slow
+O70415,FC2146,South Kitchen,Pune,2026-02-26,Cafe,463.14,54.77,127.1,49,Delivered,3.4,390.81,Feb,Thursday,Slow
+O70416,FC2031,Cafe Aroma,Bengaluru,2026-05-11,Fast Food,1331.58,10.6,162.57,55,Delivered,4.2,1179.61,May,Monday,Slow
+O70417,FC2394,Pizza Point,Kolkata,2026-02-22,Pizza,610.95,56.2,41.28,23,Delivered,3.6,625.87,Feb,Sunday,Fast
+O70418,FC2214,Pizza Point,Delhi,2026-02-17,Cafe,949.96,21.91,141.55,44,Refunded,4.0,830.32,Feb,Tuesday,Standard
+O70419,FC2013,Green Bowl,Delhi,2026-02-19,Healthy,1369.44,60.71,103.15,63,Delivered,4.6,1327.0,Feb,Thursday,Slow
+O70420,FC2379,South Kitchen,Kolkata,2026-03-01,Indian,825.01,49.71,55.56,38,Delivered,3.8,819.16,Mar,Sunday,Standard
+O70421,FC2306,South Kitchen,Delhi,2026-05-31,Biryani,510.84,38.1,6.38,64,Cancelled,3.7,542.56,May,Sunday,Slow
+O70422,FC2032,Urban Tadka,Pune,2026-02-14,Fast Food,800.89,58.58,147.41,24,Delivered,3.2,712.06,Feb,Saturday,Fast
+O70423,FC2117,Cafe Aroma,Delhi,2026-02-19,Indian,189.94,69.96,43.39,68,Delivered,3.8,216.51,Feb,Thursday,Slow
+O70424,FC2009,Pizza Point,Patna,2026-06-22,Indian,263.83,64.51,113.71,58,Delivered,3.2,214.63,Jun,Monday,Slow
+O70425,FC2430,Wrap Street,Patna,2026-04-28,Fast Food,129.18,48.18,98.8,50,Delivered,4.6,78.56,Apr,Tuesday,Slow
+O70426,FC2012,South Kitchen,Bengaluru,2026-02-04,Biryani,1251.79,60.59,0.8,50,Delivered,3.5,1311.58,Feb,Wednesday,Slow
+O70427,FC2359,Wrap Street,Delhi,2026-06-06,Pizza,979.24,38.97,178.98,66,Delivered,2.8,839.23,Jun,Saturday,Slow
+O70428,FC2231,South Kitchen,Delhi,2026-02-02,Cafe,501.86,65.23,146.58,37,Delivered,3.1,420.51,Feb,Monday,Standard
+O70429,FC2263,Biryani Hub,Pune,2026-01-30,Healthy,403.09,68.03,87.56,26,Delivered,3.8,383.56,Jan,Friday,Fast
+O70430,FC2366,Urban Tadka,Ranchi,2026-03-22,Pizza,994.34,19.61,122.46,65,Delivered,4.8,891.49,Mar,Sunday,Slow
+O70431,FC2403,Green Bowl,Ranchi,2026-05-05,Pizza,1297.0,26.66,85.79,23,Delivered,3.3,1237.87,May,Tuesday,Fast
+O70432,FC2058,Cafe Aroma,Kolkata,2026-02-04,Biryani,502.9,28.9,134.03,52,Cancelled,3.2,397.77,Feb,Wednesday,Slow
+O70433,FC2009,Green Bowl,Bengaluru,2026-05-16,Indian,531.6,21.63,24.18,31,Delivered,3.5,529.05,May,Saturday,Standard
+O70434,FC2057,Spice Garden,Bengaluru,2026-01-29,Healthy,1213.43,37.48,80.34,66,Delivered,4.9,1170.57,Jan,Thursday,Slow
+O70435,FC2308,Urban Tadka,Ranchi,2026-05-21,Pizza,1263.52,23.51,60.4,68,Delivered,4.6,1226.63,May,Thursday,Slow
+O70436,FC2256,Biryani Hub,Bengaluru,2026-01-18,Indian,1289.97,51.69,82.74,42,Delivered,2.9,1258.92,Jan,Sunday,Standard
+O70437,FC2038,South Kitchen,Delhi,2026-03-25,Cafe,495.24,17.11,81.09,45,Delivered,4.0,431.26,Mar,Wednesday,Standard
+O70438,FC2106,Wrap Street,Bengaluru,2026-04-26,Indian,274.0,28.89,25.76,41,Delivered,4.5,277.13,Apr,Sunday,Standard
+O70439,FC2242,Wrap Street,Ranchi,2026-02-17,Fast Food,683.2,56.59,175.77,40,Delivered,4.4,564.02,Feb,Tuesday,Standard
+O70440,FC2329,Biryani Hub,Bengaluru,2026-04-21,Indian,498.58,37.9,2.79,66,Cancelled,3.7,533.69,Apr,Tuesday,Slow
+O70441,FC2155,Biryani Hub,Bengaluru,2026-05-04,Healthy,1251.35,39.5,1.81,32,Delivered,4.3,1289.04,May,Monday,Standard
+O70442,FC2428,Cafe Aroma,Patna,2026-04-28,Indian,166.89,65.85,67.22,67,Delivered,4.0,165.52,Apr,Tuesday,Slow
+O70443,FC2447,Spice Garden,Ranchi,2026-03-13,Healthy,931.37,78.92,111.67,51,Delivered,3.0,898.62,Mar,Friday,Slow
+O70444,FC2345,Biryani Hub,Kolkata,2026-05-20,Biryani,1279.91,49.55,32.34,67,Delivered,2.6,1297.12,May,Wednesday,Slow
+O70445,FC2205,Green Bowl,Pune,2026-05-12,Indian,1370.14,15.53,95.97,49,Delivered,3.4,1289.7,May,Tuesday,Slow
+O70446,FC2395,Cafe Aroma,Bengaluru,2026-02-28,Biryani,952.17,17.2,130.1,60,Delivered,2.7,839.27,Feb,Saturday,Slow
+O70447,FC2328,Cafe Aroma,Pune,2026-05-13,Cafe,1335.9,77.8,16.93,43,Delivered,3.5,1396.77,May,Wednesday,Standard
+O70448,FC2234,South Kitchen,Pune,2026-06-15,Healthy,216.84,57.55,177.2,42,Delivered,4.6,97.19,Jun,Monday,Standard
+O70449,FC2200,South Kitchen,Ranchi,2026-05-28,Indian,579.88,62.67,60.61,31,Delivered,4.6,581.94,May,Thursday,Standard
+O70450,FC2375,South Kitchen,Delhi,2026-05-12,Cafe,131.15,57.3,115.63,28,Delivered,2.6,72.82,May,Tuesday,Fast
+O70451,FC2251,Biryani Hub,Kolkata,2026-05-18,Pizza,1375.92,22.57,19.93,19,Delivered,2.7,1378.56,May,Monday,Fast
+O70452,FC2083,Urban Tadka,Patna,2026-05-25,Indian,1275.49,41.39,127.71,37,Delivered,4.2,1189.17,May,Monday,Standard
+O70453,FC2450,Pizza Point,Kolkata,2026-02-22,Healthy,155.91,65.87,151.28,69,Delivered,3.7,70.5,Feb,Sunday,Slow
+O70454,FC2031,South Kitchen,Ranchi,2026-05-10,Pizza,143.21,70.65,18.95,66,Delivered,2.9,194.91,May,Sunday,Slow
+O70455,FC2313,Biryani Hub,Patna,2026-02-05,Indian,589.72,26.61,22.66,53,Cancelled,4.5,593.67,Feb,Thursday,Slow
+O70456,FC2296,Urban Tadka,Delhi,2026-03-06,Cafe,450.93,51.72,50.59,36,Delivered,3.0,452.06,Mar,Friday,Standard
+O70457,FC2264,Wrap Street,Bengaluru,2026-06-18,Biryani,1204.07,21.0,2.15,45,Delivered,2.7,1222.92,Jun,Thursday,Standard
+O70458,FC2024,Wrap Street,Patna,2026-02-20,Fast Food,325.42,77.08,177.49,57,Delivered,4.4,225.01,Feb,Friday,Slow
+O70459,FC2222,South Kitchen,Patna,2026-06-01,Healthy,1132.03,27.65,107.71,18,Delivered,4.0,1051.97,Jun,Monday,Fast
+O70460,FC2402,Urban Tadka,Bengaluru,2026-03-18,Healthy,829.71,60.86,109.37,65,Delivered,3.5,781.2,Mar,Wednesday,Slow
+O70461,FC2108,Wrap Street,Patna,2026-02-07,Fast Food,603.06,26.18,172.61,63,Delivered,4.2,456.63,Feb,Saturday,Slow
+O70462,FC2312,Urban Tadka,Kolkata,2026-01-18,Indian,306.52,53.12,149.77,68,Delivered,4.8,209.87,Jan,Sunday,Slow
+O70463,FC2387,Green Bowl,Kolkata,2026-04-09,Healthy,1397.04,56.15,146.56,22,Delivered,2.6,1306.63,Apr,Thursday,Fast
+O70464,FC2429,Cafe Aroma,Patna,2026-03-23,Cafe,911.02,32.99,61.11,67,Delivered,4.1,882.9,Mar,Monday,Slow
+O70465,FC2233,Biryani Hub,Bengaluru,2026-04-03,Pizza,682.41,67.32,60.28,49,Delivered,3.0,689.45,Apr,Friday,Slow
+O70466,FC2142,Urban Tadka,Patna,2026-01-08,Fast Food,595.04,71.98,52.51,46,Delivered,3.7,614.51,Jan,Thursday,Slow
+O70467,FC2315,Spice Garden,Delhi,2026-02-18,Pizza,1279.33,69.85,62.41,27,Delivered,3.6,1286.77,Feb,Wednesday,Fast
+O70468,FC2219,Pizza Point,Pune,2026-01-01,Healthy,1171.13,33.16,66.51,43,Delivered,3.5,1137.78,Jan,Thursday,Standard
+O70469,FC2283,South Kitchen,Patna,2026-02-24,Fast Food,1158.32,62.1,25.2,36,Delivered,3.0,1195.22,Feb,Tuesday,Standard
+O70470,FC2334,South Kitchen,Ranchi,2026-06-17,Pizza,908.73,49.16,64.07,69,Delivered,4.5,893.82,Jun,Wednesday,Slow
+O70471,FC2320,Urban Tadka,Patna,2026-01-28,Fast Food,1256.58,51.48,80.41,35,Delivered,3.4,1227.65,Jan,Wednesday,Standard
+O70472,FC2110,Urban Tadka,Kolkata,2026-05-05,Indian,503.08,43.42,55.68,29,Delivered,4.7,490.82,May,Tuesday,Fast
+O70473,FC2341,South Kitchen,Patna,2026-01-02,Pizza,1020.74,52.02,29.76,67,Delivered,3.4,1043.0,Jan,Friday,Slow
+O70474,FC2244,Urban Tadka,Delhi,2026-04-12,Biryani,637.69,19.5,67.21,27,Delivered,4.6,589.98,Apr,Sunday,Fast
+O70475,FC2419,Spice Garden,Bengaluru,2026-06-15,Biryani,888.0,38.62,86.56,65,Delivered,3.9,840.06,Jun,Monday,Slow
+O70476,FC2297,Green Bowl,Ranchi,2026-03-03,Fast Food,1397.64,22.44,129.73,68,Delivered,3.5,1290.35,Mar,Tuesday,Slow
+O70477,FC2402,Biryani Hub,Patna,2026-02-05,Fast Food,1380.19,29.61,128.02,33,Delivered,4.3,1281.78,Feb,Thursday,Standard
+O70478,FC2441,Urban Tadka,Patna,2026-04-13,Cafe,776.15,18.95,36.49,53,Delivered,4.5,758.61,Apr,Monday,Slow
+O70479,FC2448,Urban Tadka,Kolkata,2026-02-20,Biryani,854.55,24.87,6.6,59,Delivered,3.7,872.82,Feb,Friday,Slow
+O70480,FC2336,Urban Tadka,Kolkata,2026-06-10,Pizza,1268.57,64.74,54.68,45,Delivered,3.6,1278.63,Jun,Wednesday,Standard
+O70481,FC2269,Pizza Point,Pune,2026-06-02,Cafe,1381.61,48.49,28.28,54,Delivered,3.9,1401.82,Jun,Tuesday,Slow
+O70482,FC2054,Spice Garden,Patna,2026-04-28,Biryani,1116.62,11.66,71.24,24,Delivered,4.0,1057.04,Apr,Tuesday,Fast
+O70483,FC2174,Spice Garden,Bengaluru,2026-04-26,Indian,203.44,65.2,176.28,44,Delivered,3.6,92.36,Apr,Sunday,Standard
+O70484,FC2214,Pizza Point,Bengaluru,2026-04-19,Cafe,532.98,73.66,32.59,44,Delivered,4.4,574.05,Apr,Sunday,Standard
+O70485,FC2352,Spice Garden,Kolkata,2026-05-13,Healthy,1267.6,71.63,57.4,47,Delivered,3.5,1281.83,May,Wednesday,Slow
+O70486,FC2265,Pizza Point,Ranchi,2026-03-24,Healthy,1103.49,67.61,130.52,67,Refunded,3.6,1040.58,Mar,Tuesday,Slow
+O70487,FC2198,Biryani Hub,Pune,2026-06-24,Healthy,1070.06,79.46,91.65,60,Delivered,4.0,1057.87,Jun,Wednesday,Slow
+O70488,FC2066,Spice Garden,Patna,2026-03-04,Cafe,974.94,51.05,7.91,49,Cancelled,5.0,1018.08,Mar,Wednesday,Slow
+O70489,FC2323,Biryani Hub,Bengaluru,2026-01-02,Pizza,651.54,77.38,29.1,38,Refunded,3.2,699.82,Jan,Friday,Standard
+O70490,FC2195,Biryani Hub,Kolkata,2026-05-06,Healthy,636.15,76.42,168.34,39,Delivered,3.1,544.23,May,Wednesday,Standard
+O70491,FC2017,Biryani Hub,Ranchi,2026-04-30,Indian,1155.43,31.93,18.57,19,Delivered,2.9,1168.79,Apr,Thursday,Fast
+O70492,FC2128,South Kitchen,Ranchi,2026-06-26,Healthy,496.04,70.44,114.32,46,Delivered,4.2,452.16,Jun,Friday,Slow
+O70493,FC2396,Cafe Aroma,Pune,2026-03-13,Indian,996.58,65.47,142.62,31,Delivered,3.6,919.43,Mar,Friday,Standard
+O70494,FC2054,Spice Garden,Ranchi,2026-03-18,Biryani,1049.55,64.31,47.78,64,Delivered,3.5,1066.08,Mar,Wednesday,Slow
+O70495,FC2183,Urban Tadka,Pune,2026-04-12,Fast Food,1201.03,72.74,130.51,58,Delivered,3.0,1143.26,Apr,Sunday,Slow
+O70496,FC2231,Pizza Point,Bengaluru,2026-03-12,Healthy,529.45,36.89,30.58,65,Delivered,4.7,535.76,Mar,Thursday,Slow
+O70497,FC2038,South Kitchen,Delhi,2026-05-22,Fast Food,1069.62,38.0,51.26,69,Delivered,3.6,1056.36,May,Friday,Slow
+O70498,FC2075,Cafe Aroma,Kolkata,2026-03-19,Fast Food,256.31,54.8,56.13,38,Delivered,4.0,254.98,Mar,Thursday,Standard
+O70499,FC2424,Wrap Street,Kolkata,2026-05-22,Indian,296.72,61.65,179.36,40,Delivered,2.8,179.01,May,Friday,Standard
+O70500,FC2266,Biryani Hub,Patna,2026-03-18,Biryani,654.19,71.58,38.62,49,Delivered,2.8,687.15,Mar,Wednesday,Slow
+O70501,FC2095,Green Bowl,Ranchi,2026-02-10,Biryani,190.69,71.31,23.26,40,Delivered,2.7,238.74,Feb,Tuesday,Standard
+O70502,FC2077,Green Bowl,Ranchi,2026-06-28,Healthy,1333.05,60.49,166.62,32,Delivered,3.4,1226.92,Jun,Sunday,Standard
+O70503,FC2192,Spice Garden,Ranchi,2026-04-05,Cafe,1274.43,76.98,29.15,54,Delivered,3.7,1322.26,Apr,Sunday,Slow
+O70504,FC2326,Green Bowl,Kolkata,2026-05-08,Healthy,182.64,22.5,158.27,41,Delivered,3.1,46.87,May,Friday,Standard
+O70505,FC2329,Biryani Hub,Bengaluru,2026-04-17,Indian,1193.04,76.52,117.08,66,Delivered,3.4,1152.48,Apr,Friday,Slow
+O70506,FC2088,Urban Tadka,Pune,2026-03-06,Biryani,771.36,14.49,103.84,29,Delivered,2.5,682.01,Mar,Friday,Fast
+O70507,FC2327,Cafe Aroma,Patna,2026-06-24,Pizza,1018.51,48.89,135.24,41,Delivered,3.4,932.16,Jun,Wednesday,Standard
+O70508,FC2404,Cafe Aroma,Kolkata,2026-03-08,Healthy,1255.27,16.31,130.68,45,Delivered,2.8,1140.9,Mar,Sunday,Standard
+O70509,FC2102,Pizza Point,Pune,2026-06-28,Biryani,858.53,49.76,19.89,65,Delivered,2.8,888.4,Jun,Sunday,Slow
+O70510,FC2012,Wrap Street,Pune,2026-03-19,Cafe,268.9,37.31,179.9,48,Delivered,2.5,126.31,Mar,Thursday,Slow
+O70511,FC2432,Spice Garden,Delhi,2026-01-05,Pizza,123.3,15.71,169.54,21,Delivered,4.2,-30.53,Jan,Monday,Fast
+O70512,FC2235,Wrap Street,Pune,2026-01-07,Healthy,756.06,55.37,161.39,35,Delivered,4.8,650.04,Jan,Wednesday,Standard
+O70513,FC2350,Cafe Aroma,Bengaluru,2026-06-25,Indian,1335.02,61.18,112.01,64,Cancelled,4.1,1284.19,Jun,Thursday,Slow
+O70514,FC2145,Urban Tadka,Delhi,2026-04-06,Healthy,852.96,22.19,94.1,32,Delivered,2.7,781.05,Apr,Monday,Standard
+O70515,FC2135,South Kitchen,Bengaluru,2026-03-11,Biryani,597.36,58.61,96.53,35,Delivered,5.0,559.44,Mar,Wednesday,Standard
+O70516,FC2102,Pizza Point,Patna,2026-05-27,Biryani,159.58,22.53,2.69,25,Cancelled,4.9,179.42,May,Wednesday,Fast
+O70517,FC2098,Cafe Aroma,Kolkata,2026-04-22,Pizza,1291.17,19.62,89.9,55,Delivered,3.7,1220.89,Apr,Wednesday,Slow
+O70518,FC2213,Urban Tadka,Pune,2026-04-29,Indian,538.76,20.32,112.28,25,Delivered,2.8,446.8,Apr,Wednesday,Fast
+O70519,FC2048,Urban Tadka,Pune,2026-05-04,Biryani,1022.12,51.94,118.57,37,Delivered,4.3,955.49,May,Monday,Standard
+O70520,FC2379,Pizza Point,Pune,2026-02-05,Biryani,1008.62,64.52,59.79,54,Delivered,4.9,1013.35,Feb,Thursday,Slow
+O70521,FC2231,Urban Tadka,Delhi,2026-01-16,Indian,444.97,51.78,84.83,64,Delivered,4.4,411.92,Jan,Friday,Slow
+O70522,FC2412,Pizza Point,Kolkata,2026-05-12,Biryani,201.64,66.65,114.54,29,Delivered,4.1,153.75,May,Tuesday,Fast
+O70523,FC2226,Biryani Hub,Patna,2026-01-04,Indian,612.8,51.4,77.09,35,Delivered,4.0,587.11,Jan,Sunday,Standard
+O70524,FC2137,South Kitchen,Bengaluru,2026-05-10,Healthy,525.93,65.81,173.18,24,Delivered,4.9,418.56,May,Sunday,Fast
+O70525,FC2232,Biryani Hub,Ranchi,2026-01-24,Biryani,1016.33,78.36,126.98,40,Delivered,2.7,967.71,Jan,Saturday,Standard
+O70526,FC2070,Urban Tadka,Patna,2026-02-17,Cafe,1169.32,37.37,0.23,69,Delivered,2.9,1206.46,Feb,Tuesday,Slow
+O70527,FC2371,Urban Tadka,Bengaluru,2026-05-08,Cafe,404.73,20.5,4.19,33,Delivered,4.6,421.04,May,Friday,Standard
+O70528,FC2325,Wrap Street,Delhi,2026-04-23,Cafe,796.14,19.48,124.25,31,Delivered,2.9,691.37,Apr,Thursday,Standard
+O70529,FC2067,Pizza Point,Kolkata,2026-05-21,Pizza,171.98,51.82,74.28,38,Cancelled,3.5,149.52,May,Thursday,Standard
+O70530,FC2262,Spice Garden,Bengaluru,2026-04-20,Fast Food,394.25,48.3,151.1,64,Delivered,3.2,291.45,Apr,Monday,Slow
+O70531,FC2243,Green Bowl,Delhi,2026-01-09,Healthy,1095.05,22.9,31.14,46,Delivered,3.1,1086.81,Jan,Friday,Slow
+O70532,FC2091,Spice Garden,Delhi,2026-06-01,Healthy,1135.55,71.75,2.49,49,Delivered,2.6,1204.81,Jun,Monday,Slow
+O70533,FC2055,Pizza Point,Bengaluru,2026-02-08,Cafe,1113.8,76.97,69.85,58,Delivered,3.9,1120.92,Feb,Sunday,Slow
+O70534,FC2343,Cafe Aroma,Pune,2026-01-25,Pizza,302.26,27.73,132.49,55,Delivered,3.5,197.5,Jan,Sunday,Slow
+O70535,FC2119,Pizza Point,Patna,2026-06-08,Indian,825.32,24.48,174.91,49,Delivered,3.9,674.89,Jun,Monday,Slow
+O70536,FC2234,South Kitchen,Bengaluru,2026-02-05,Cafe,661.07,24.97,159.06,47,Cancelled,3.3,526.98,Feb,Thursday,Slow
+O70537,FC2112,Green Bowl,Bengaluru,2026-04-07,Biryani,1389.1,37.12,87.13,45,Refunded,4.9,1339.09,Apr,Tuesday,Standard
+O70538,FC2295,Pizza Point,Ranchi,2026-03-29,Biryani,957.21,69.73,146.31,27,Delivered,4.0,880.63,Mar,Sunday,Fast
+O70539,FC2023,South Kitchen,Kolkata,2026-05-19,Indian,1317.06,51.72,12.66,39,Delivered,4.9,1356.12,May,Tuesday,Standard
+O70540,FC2162,Biryani Hub,Bengaluru,2026-01-08,Biryani,306.05,14.73,103.01,62,Delivered,3.4,217.77,Jan,Thursday,Slow
+O70541,FC2247,Pizza Point,Patna,2026-01-20,Pizza,697.12,43.11,166.37,20,Delivered,2.5,573.86,Jan,Tuesday,Fast
+O70542,FC2198,Urban Tadka,Bengaluru,2026-03-16,Biryani,1107.66,16.32,71.35,61,Delivered,4.5,1052.63,Mar,Monday,Slow
+O70543,FC2276,Wrap Street,Pune,2026-03-27,Biryani,590.86,38.43,172.82,47,Delivered,4.6,456.47,Mar,Friday,Slow
+O70544,FC2082,Urban Tadka,Kolkata,2026-05-22,Cafe,929.61,38.25,39.72,36,Delivered,2.6,928.14,May,Friday,Standard
+O70545,FC2199,Wrap Street,Ranchi,2026-04-20,Fast Food,774.98,55.38,19.01,23,Delivered,4.1,811.35,Apr,Monday,Fast
+O70546,FC2341,Green Bowl,Delhi,2026-01-27,Pizza,1389.67,48.46,94.46,57,Delivered,4.2,1343.67,Jan,Tuesday,Slow
+O70547,FC2151,Wrap Street,Patna,2026-06-26,Indian,342.56,71.23,163.3,18,Delivered,2.9,250.49,Jun,Friday,Fast
+O70548,FC2071,Pizza Point,Bengaluru,2026-03-24,Biryani,1317.25,11.14,56.03,46,Delivered,3.9,1272.36,Mar,Tuesday,Slow
+O70549,FC2382,Biryani Hub,Bengaluru,2026-06-23,Fast Food,634.01,64.18,144.03,26,Delivered,3.1,554.16,Jun,Tuesday,Fast
+O70550,FC2351,Biryani Hub,Delhi,2026-06-28,Indian,719.03,11.59,30.46,65,Delivered,2.5,700.16,Jun,Sunday,Slow
+O70551,FC2307,Pizza Point,Kolkata,2026-01-10,Healthy,796.61,31.3,134.2,27,Delivered,4.7,693.71,Jan,Saturday,Fast
+O70552,FC2360,Urban Tadka,Bengaluru,2026-04-02,Healthy,459.67,71.58,100.26,59,Delivered,3.7,430.99,Apr,Thursday,Slow
+O70553,FC2351,Biryani Hub,Delhi,2026-03-17,Pizza,1353.48,58.33,31.5,47,Delivered,4.5,1380.31,Mar,Tuesday,Slow
+O70554,FC2336,South Kitchen,Ranchi,2026-03-31,Biryani,1286.7,22.04,129.26,20,Delivered,4.3,1179.48,Mar,Tuesday,Fast
+O70555,FC2230,Pizza Point,Patna,2026-02-25,Pizza,1365.32,44.35,128.48,55,Delivered,5.0,1281.19,Feb,Wednesday,Slow
+O70556,FC2009,Cafe Aroma,Kolkata,2026-04-11,Healthy,1396.06,60.53,92.78,63,Delivered,3.6,1363.81,Apr,Saturday,Slow
+O70557,FC2269,South Kitchen,Delhi,2026-03-30,Fast Food,977.34,75.61,40.58,29,Delivered,3.6,1012.37,Mar,Monday,Fast
+O70558,FC2123,Urban Tadka,Kolkata,2026-02-03,Healthy,698.16,54.4,23.81,68,Delivered,3.2,728.75,Feb,Tuesday,Slow
+O70559,FC2348,Wrap Street,Bengaluru,2026-02-21,Indian,1208.94,11.73,172.31,59,Cancelled,4.1,1048.36,Feb,Saturday,Slow
+O70560,FC2211,Spice Garden,Bengaluru,2026-01-27,Fast Food,150.47,44.98,118.05,56,Delivered,3.7,77.4,Jan,Tuesday,Slow
+O70561,FC2408,South Kitchen,Delhi,2026-06-01,Pizza,1188.04,20.71,145.66,35,Delivered,4.3,1063.09,Jun,Monday,Standard
+O70562,FC2268,Green Bowl,Bengaluru,2026-05-02,Cafe,756.53,13.34,125.45,24,Refunded,3.4,644.42,May,Saturday,Fast
+O70563,FC2248,South Kitchen,Ranchi,2026-03-11,Cafe,981.72,51.9,149.31,40,Delivered,2.8,884.31,Mar,Wednesday,Standard
+O70564,FC2414,Cafe Aroma,Ranchi,2026-03-13,Biryani,598.78,64.38,29.25,59,Delivered,4.7,633.91,Mar,Friday,Slow
+O70565,FC2214,South Kitchen,Delhi,2026-01-15,Indian,591.84,12.52,89.45,48,Delivered,4.6,514.91,Jan,Thursday,Slow
+O70566,FC2170,South Kitchen,Bengaluru,2026-02-22,Fast Food,160.6,64.85,120.08,51,Delivered,3.4,105.37,Feb,Sunday,Slow
+O70567,FC2168,Cafe Aroma,Bengaluru,2026-06-16,Cafe,662.45,59.45,18.61,58,Delivered,4.2,703.29,Jun,Tuesday,Slow
+O70568,FC2394,South Kitchen,Delhi,2026-01-06,Healthy,642.69,62.64,26.99,35,Delivered,3.7,678.34,Jan,Tuesday,Standard
+O70569,FC2341,Cafe Aroma,Patna,2026-01-27,Fast Food,407.73,27.13,114.12,19,Delivered,4.4,320.74,Jan,Tuesday,Fast
+O70570,FC2074,Green Bowl,Pune,2026-06-02,Cafe,436.57,37.55,156.37,63,Delivered,3.5,317.75,Jun,Tuesday,Slow
+O70571,FC2222,Urban Tadka,Bengaluru,2026-04-04,Cafe,867.7,18.38,118.87,49,Delivered,3.8,767.21,Apr,Saturday,Slow
+O70572,FC2168,Urban Tadka,Ranchi,2026-01-06,Pizza,526.75,26.72,6.52,47,Delivered,2.6,546.95,Jan,Tuesday,Slow
+O70573,FC2292,Biryani Hub,Delhi,2026-03-30,Biryani,1182.72,31.2,174.68,47,Delivered,2.9,1039.24,Mar,Monday,Slow
+O70574,FC2024,Biryani Hub,Pune,2026-05-15,Pizza,262.57,32.36,25.11,62,Delivered,4.5,269.82,May,Friday,Slow
+O70575,FC2322,Spice Garden,Pune,2026-03-04,Indian,859.39,22.25,41.86,58,Cancelled,3.5,839.78,Mar,Wednesday,Slow
+O70576,FC2335,Urban Tadka,Patna,2026-03-10,Healthy,324.86,23.21,175.49,52,Delivered,2.6,172.58,Mar,Tuesday,Slow
+O70577,FC2102,Wrap Street,Kolkata,2026-04-24,Indian,796.15,73.1,138.79,58,Delivered,2.9,730.46,Apr,Friday,Slow
+O70578,FC2068,South Kitchen,Bengaluru,2026-04-18,Indian,827.26,64.87,168.58,33,Delivered,3.5,723.55,Apr,Saturday,Standard
+O70579,FC2283,Cafe Aroma,Delhi,2026-06-12,Cafe,942.14,34.11,145.19,55,Delivered,4.3,831.06,Jun,Friday,Slow
+O70580,FC2116,Urban Tadka,Bengaluru,2026-02-14,Biryani,667.1,76.34,117.31,68,Delivered,3.4,626.13,Feb,Saturday,Slow
+O70581,FC2424,Spice Garden,Kolkata,2026-02-19,Healthy,772.13,26.72,51.22,30,Delivered,4.4,747.63,Feb,Thursday,Fast
+O70582,FC2349,Pizza Point,Patna,2026-01-28,Pizza,351.62,38.48,58.84,47,Delivered,4.6,331.26,Jan,Wednesday,Slow
+O70583,FC2430,Cafe Aroma,Ranchi,2026-04-30,Cafe,712.66,66.95,170.51,53,Delivered,3.4,609.1,Apr,Thursday,Slow
+O70584,FC2241,Biryani Hub,Delhi,2026-04-07,Biryani,597.48,41.0,154.91,44,Delivered,4.5,483.57,Apr,Tuesday,Standard
+O70585,FC2423,Cafe Aroma,Ranchi,2026-03-04,Biryani,972.65,26.42,64.71,68,Delivered,2.8,934.36,Mar,Wednesday,Slow
+O70586,FC2007,Green Bowl,Kolkata,2026-05-06,Pizza,676.57,35.8,67.19,38,Cancelled,3.5,645.18,May,Wednesday,Standard
+O70587,FC2131,Green Bowl,Kolkata,2026-03-09,Indian,1117.56,45.05,53.58,29,Delivered,2.7,1109.03,Mar,Monday,Fast
+O70588,FC2002,Biryani Hub,Bengaluru,2026-02-05,Indian,665.27,53.45,58.7,25,Cancelled,2.6,660.02,Feb,Thursday,Fast
+O70589,FC2305,Wrap Street,Kolkata,2026-04-08,Indian,421.79,38.39,154.92,62,Delivered,2.7,305.26,Apr,Wednesday,Slow
+O70590,FC2230,Green Bowl,Ranchi,2026-03-20,Fast Food,470.32,40.19,1.89,53,Refunded,2.8,508.62,Mar,Friday,Slow
+O70591,FC2130,Biryani Hub,Bengaluru,2026-03-14,Healthy,177.97,28.48,78.49,48,Delivered,4.6,127.96,Mar,Saturday,Slow
+O70592,FC2138,Wrap Street,Delhi,2026-03-22,Biryani,811.1,47.47,169.71,40,Delivered,3.9,688.86,Mar,Sunday,Standard
+O70593,FC2290,Pizza Point,Patna,2026-06-14,Fast Food,1183.53,25.36,97.67,39,Delivered,4.9,1111.22,Jun,Sunday,Standard
+O70594,FC2082,Cafe Aroma,Patna,2026-02-08,Fast Food,1104.46,70.73,81.08,66,Refunded,3.8,1094.11,Feb,Sunday,Slow
+O70595,FC2232,Biryani Hub,Bengaluru,2026-02-19,Pizza,680.37,62.32,56.23,53,Delivered,4.1,686.46,Feb,Thursday,Slow
+O70596,FC2277,Wrap Street,Bengaluru,2026-04-12,Healthy,371.03,38.72,13.3,68,Delivered,3.0,396.45,Apr,Sunday,Slow
+O70597,FC2108,Green Bowl,Ranchi,2026-01-09,Healthy,1225.26,62.31,40.41,59,Delivered,3.9,1247.16,Jan,Friday,Slow
+O70598,FC2103,South Kitchen,Bengaluru,2026-01-27,Indian,192.68,10.49,16.28,57,Delivered,3.5,186.89,Jan,Tuesday,Slow
+O70599,FC2160,Pizza Point,Kolkata,2026-04-12,Cafe,631.01,34.11,22.81,46,Delivered,4.8,642.31,Apr,Sunday,Slow
+O70600,FC2267,South Kitchen,Ranchi,2026-04-02,Biryani,1216.47,40.82,29.43,30,Delivered,4.8,1227.86,Apr,Thursday,Fast
+O70601,FC2115,Pizza Point,Kolkata,2026-04-28,Healthy,623.27,42.89,54.37,51,Delivered,3.0,611.79,Apr,Tuesday,Slow
+O70602,FC2171,Biryani Hub,Bengaluru,2026-01-21,Biryani,270.88,62.41,1.98,55,Delivered,4.1,331.31,Jan,Wednesday,Slow
+O70603,FC2245,Cafe Aroma,Delhi,2026-06-03,Cafe,460.42,77.4,171.03,45,Delivered,4.1,366.79,Jun,Wednesday,Standard
+O70604,FC2085,Green Bowl,Pune,2026-03-29,Indian,888.04,36.6,22.29,19,Delivered,3.9,902.35,Mar,Sunday,Fast
+O70605,FC2257,Green Bowl,Bengaluru,2026-01-28,Biryani,314.61,34.54,68.97,67,Delivered,2.8,280.18,Jan,Wednesday,Slow
+O70606,FC2063,Pizza Point,Pune,2026-02-26,Fast Food,958.32,52.74,158.31,60,Delivered,4.1,852.75,Feb,Thursday,Slow
+O70607,FC2065,South Kitchen,Ranchi,2026-02-10,Cafe,680.85,29.69,19.18,36,Delivered,4.5,691.36,Feb,Tuesday,Standard
+O70608,FC2107,Biryani Hub,Ranchi,2026-03-23,Biryani,548.02,19.89,87.05,43,Delivered,3.4,480.86,Mar,Monday,Standard
+O70609,FC2129,Biryani Hub,Bengaluru,2026-03-26,Indian,428.38,77.31,152.06,24,Delivered,3.8,353.63,Mar,Thursday,Fast
+O70610,FC2014,Spice Garden,Patna,2026-03-20,Cafe,1173.86,66.67,100.25,66,Cancelled,2.8,1140.28,Mar,Friday,Slow
+O70611,FC2433,Spice Garden,Patna,2026-03-24,Cafe,627.74,77.09,37.86,29,Delivered,4.8,666.97,Mar,Tuesday,Fast
+O70612,FC2139,Spice Garden,Delhi,2026-06-13,Healthy,1065.25,25.25,132.39,37,Cancelled,2.8,958.11,Jun,Saturday,Standard
+O70613,FC2363,Cafe Aroma,Pune,2026-06-22,Biryani,683.65,11.25,122.64,40,Refunded,3.0,572.26,Jun,Monday,Standard
+O70614,FC2406,Cafe Aroma,Patna,2026-03-30,Biryani,237.59,40.61,65.19,31,Delivered,3.2,213.01,Mar,Monday,Standard
+O70615,FC2361,Spice Garden,Kolkata,2026-06-23,Indian,683.85,75.35,8.33,51,Delivered,4.6,750.87,Jun,Tuesday,Slow
+O70616,FC2375,Spice Garden,Delhi,2026-05-28,Pizza,769.84,19.68,1.42,69,Delivered,4.3,788.1,May,Thursday,Slow
+O70617,FC2046,Cafe Aroma,Ranchi,2026-05-28,Cafe,706.04,18.2,148.57,62,Delivered,2.5,575.67,May,Thursday,Slow
+O70618,FC2168,Biryani Hub,Ranchi,2026-02-10,Fast Food,1164.79,14.83,57.88,45,Delivered,3.0,1121.74,Feb,Tuesday,Standard
+O70619,FC2336,Pizza Point,Kolkata,2026-03-20,Pizza,1285.89,63.55,24.8,24,Delivered,4.4,1324.64,Mar,Friday,Fast
+O70620,FC2260,Biryani Hub,Ranchi,2026-03-05,Healthy,1127.08,65.01,93.34,62,Delivered,3.5,1098.75,Mar,Thursday,Slow
+O70621,FC2003,Urban Tadka,Delhi,2026-01-18,Fast Food,865.96,58.68,165.75,31,Delivered,2.6,758.89,Jan,Sunday,Standard
+O70622,FC2256,Urban Tadka,Pune,2026-01-14,Indian,813.06,13.73,1.53,65,Delivered,4.9,825.26,Jan,Wednesday,Slow
+O70623,FC2363,Pizza Point,Bengaluru,2026-04-23,Pizza,945.11,60.63,10.11,38,Delivered,2.9,995.63,Apr,Thursday,Standard
+O70624,FC2373,Wrap Street,Patna,2026-03-17,Indian,488.42,41.4,75.07,44,Delivered,3.8,454.75,Mar,Tuesday,Standard
+O70625,FC2173,Cafe Aroma,Ranchi,2026-05-29,Pizza,1159.16,21.05,121.67,40,Delivered,3.1,1058.54,May,Friday,Standard
+O70626,FC2107,Urban Tadka,Pune,2026-05-01,Biryani,1216.77,30.66,85.7,41,Delivered,4.3,1161.73,May,Friday,Standard
+O70627,FC2140,Biryani Hub,Delhi,2026-01-16,Healthy,462.04,45.08,161.56,26,Delivered,4.4,345.56,Jan,Friday,Fast
+O70628,FC2134,Wrap Street,Ranchi,2026-05-31,Fast Food,1275.61,33.08,7.94,46,Delivered,3.5,1300.75,May,Sunday,Slow
+O70629,FC2156,Wrap Street,Patna,2026-03-31,Fast Food,1206.38,77.88,61.23,38,Refunded,4.1,1223.03,Mar,Tuesday,Standard
+O70630,FC2136,Cafe Aroma,Bengaluru,2026-04-12,Fast Food,663.34,43.23,63.24,62,Delivered,4.8,643.33,Apr,Sunday,Slow
+O70631,FC2206,Urban Tadka,Patna,2026-06-23,Cafe,1283.52,36.05,61.22,42,Delivered,4.5,1258.35,Jun,Tuesday,Standard
+O70632,FC2019,Urban Tadka,Delhi,2026-04-26,Cafe,274.16,57.12,87.78,68,Delivered,3.5,243.5,Apr,Sunday,Slow
+O70633,FC2124,Urban Tadka,Ranchi,2026-01-05,Biryani,155.82,55.54,142.3,33,Delivered,3.6,69.06,Jan,Monday,Standard
+O70634,FC2142,Urban Tadka,Pune,2026-02-01,Fast Food,565.27,10.17,57.22,35,Delivered,4.7,518.22,Feb,Sunday,Standard
+O70635,FC2070,Urban Tadka,Bengaluru,2026-03-18,Indian,843.76,53.29,134.01,19,Delivered,2.6,763.04,Mar,Wednesday,Fast
+O70636,FC2396,Pizza Point,Pune,2026-01-07,Cafe,569.85,27.06,26.36,56,Delivered,2.6,570.55,Jan,Wednesday,Slow
+O70637,FC2304,Biryani Hub,Ranchi,2026-01-31,Indian,1325.85,36.27,100.93,21,Delivered,3.0,1261.19,Jan,Saturday,Fast
+O70638,FC2411,Green Bowl,Delhi,2026-05-23,Healthy,446.03,59.44,67.52,32,Delivered,4.6,437.95,May,Saturday,Standard
+O70639,FC2253,Green Bowl,Patna,2026-01-26,Pizza,479.95,49.02,97.06,65,Delivered,2.9,431.91,Jan,Monday,Slow
+O70640,FC2050,Urban Tadka,Bengaluru,2026-01-31,Biryani,932.58,35.81,19.39,49,Delivered,3.2,949.0,Jan,Saturday,Slow
+O70641,FC2408,Urban Tadka,Pune,2026-04-01,Cafe,124.95,21.72,171.62,47,Delivered,4.1,-24.95,Apr,Wednesday,Slow
+O70642,FC2207,Wrap Street,Patna,2026-01-17,Indian,1051.27,45.38,163.12,59,Delivered,3.0,933.53,Jan,Saturday,Slow
+O70643,FC2308,Biryani Hub,Pune,2026-02-16,Biryani,603.16,32.36,148.75,58,Delivered,3.3,486.77,Feb,Monday,Slow
+O70644,FC2172,Urban Tadka,Bengaluru,2026-06-18,Pizza,1371.52,73.9,160.7,64,Delivered,3.7,1284.72,Jun,Thursday,Slow
+O70645,FC2223,Cafe Aroma,Pune,2026-04-24,Indian,1005.01,47.4,26.4,52,Delivered,3.1,1026.01,Apr,Friday,Slow
+O70646,FC2221,Cafe Aroma,Ranchi,2026-06-23,Healthy,186.84,70.62,90.67,41,Delivered,5.0,166.79,Jun,Tuesday,Standard
+O70647,FC2129,Wrap Street,Kolkata,2026-03-05,Biryani,238.56,37.31,57.22,24,Delivered,2.9,218.65,Mar,Thursday,Fast
+O70648,FC2250,Urban Tadka,Delhi,2026-04-21,Pizza,232.86,67.92,159.73,37,Cancelled,4.6,141.05,Apr,Tuesday,Standard
+O70649,FC2331,South Kitchen,Patna,2026-02-12,Healthy,1339.36,13.96,34.1,54,Delivered,3.7,1319.22,Feb,Thursday,Slow
+O70650,FC2010,Wrap Street,Patna,2026-03-10,Fast Food,995.59,30.87,39.59,31,Delivered,2.8,986.87,Mar,Tuesday,Standard
+O70651,FC2059,Cafe Aroma,Kolkata,2026-02-01,Healthy,667.34,15.47,123.61,52,Delivered,2.8,559.2,Feb,Sunday,Slow
+O70652,FC2380,Urban Tadka,Kolkata,2026-05-30,Fast Food,376.62,12.22,16.0,24,Delivered,3.8,372.84,May,Saturday,Fast
+O70653,FC2257,Wrap Street,Ranchi,2026-02-03,Fast Food,1238.26,74.32,131.83,21,Delivered,3.4,1180.75,Feb,Tuesday,Fast
+O70654,FC2439,Green Bowl,Delhi,2026-02-06,Healthy,377.99,60.18,48.26,36,Delivered,3.1,389.91,Feb,Friday,Standard
+O70655,FC2273,Green Bowl,Pune,2026-03-25,Biryani,1024.55,53.76,118.97,29,Cancelled,4.9,959.34,Mar,Wednesday,Fast
+O70656,FC2295,Biryani Hub,Bengaluru,2026-03-19,Cafe,1097.06,47.27,157.15,63,Delivered,3.7,987.18,Mar,Thursday,Slow
+O70657,FC2405,Cafe Aroma,Patna,2026-02-26,Healthy,497.16,49.87,109.73,37,Delivered,4.8,437.3,Feb,Thursday,Standard
+O70658,FC2298,Spice Garden,Delhi,2026-03-06,Healthy,766.29,54.71,38.28,39,Delivered,2.9,782.72,Mar,Friday,Standard
+O70659,FC2149,Biryani Hub,Delhi,2026-02-23,Pizza,405.43,67.86,8.85,38,Delivered,3.0,464.44,Feb,Monday,Standard
+O70660,FC2238,Cafe Aroma,Patna,2026-06-14,Indian,605.03,51.78,8.03,34,Delivered,4.0,648.78,Jun,Sunday,Standard
+O70661,FC2107,Biryani Hub,Kolkata,2026-04-15,Indian,1355.37,62.4,15.99,65,Delivered,3.2,1401.78,Apr,Wednesday,Slow
+O70662,FC2151,Pizza Point,Patna,2026-06-15,Healthy,1007.22,29.67,104.37,56,Delivered,3.0,932.52,Jun,Monday,Slow
+O70663,FC2307,Spice Garden,Pune,2026-06-27,Cafe,1203.67,78.37,62.68,26,Delivered,2.7,1219.36,Jun,Saturday,Fast
+O70664,FC2068,Biryani Hub,Kolkata,2026-04-28,Pizza,811.97,12.23,43.76,29,Cancelled,2.7,780.44,Apr,Tuesday,Fast
+O70665,FC2303,South Kitchen,Pune,2026-05-29,Pizza,425.97,37.06,39.48,22,Delivered,4.4,423.55,May,Friday,Fast
+O70666,FC2263,Biryani Hub,Pune,2026-01-20,Pizza,1032.49,71.74,170.74,31,Cancelled,3.2,933.49,Jan,Tuesday,Standard
+O70667,FC2139,Wrap Street,Ranchi,2026-06-20,Biryani,760.73,22.64,21.39,52,Delivered,4.9,761.98,Jun,Saturday,Slow
+O70668,FC2021,Biryani Hub,Ranchi,2026-03-28,Pizza,346.37,19.89,54.87,66,Delivered,3.0,311.39,Mar,Saturday,Slow
+O70669,FC2318,Biryani Hub,Pune,2026-05-09,Pizza,647.91,35.58,84.87,43,Delivered,3.4,598.62,May,Saturday,Standard
+O70670,FC2372,Spice Garden,Pune,2026-02-14,Indian,932.6,39.97,0.08,22,Delivered,3.4,972.49,Feb,Saturday,Fast
+O70671,FC2329,Biryani Hub,Pune,2026-01-18,Pizza,1061.22,75.34,165.77,20,Delivered,3.8,970.79,Jan,Sunday,Fast
+O70672,FC2190,Urban Tadka,Delhi,2026-06-09,Pizza,431.32,68.53,17.84,39,Delivered,4.7,482.01,Jun,Tuesday,Standard
+O70673,FC2295,South Kitchen,Bengaluru,2026-03-22,Cafe,1241.28,42.49,122.84,31,Delivered,4.6,1160.93,Mar,Sunday,Standard
+O70674,FC2187,Urban Tadka,Ranchi,2026-01-25,Fast Food,605.83,78.11,113.2,47,Delivered,2.5,570.74,Jan,Sunday,Slow
+O70675,FC2162,Wrap Street,Patna,2026-04-29,Healthy,467.05,54.96,145.63,24,Delivered,3.5,376.38,Apr,Wednesday,Fast
+O70676,FC2148,Pizza Point,Bengaluru,2026-01-10,Indian,369.75,71.16,117.25,29,Delivered,4.6,323.66,Jan,Saturday,Fast
+O70677,FC2095,Green Bowl,Ranchi,2026-03-23,Indian,1149.34,27.22,138.49,46,Delivered,2.5,1038.07,Mar,Monday,Slow
+O70678,FC2437,Urban Tadka,Ranchi,2026-05-07,Pizza,573.33,44.23,75.82,32,Delivered,3.8,541.74,May,Thursday,Standard
+O70679,FC2300,Urban Tadka,Ranchi,2026-05-10,Healthy,738.75,12.08,87.97,36,Refunded,3.1,662.86,May,Sunday,Standard
+O70680,FC2079,Wrap Street,Patna,2026-03-23,Biryani,405.21,10.62,126.3,29,Delivered,3.5,289.53,Mar,Monday,Fast
+O70681,FC2390,Pizza Point,Kolkata,2026-03-08,Pizza,998.2,59.38,102.32,20,Delivered,3.6,955.26,Mar,Sunday,Fast
+O70682,FC2069,Biryani Hub,Pune,2026-05-31,Healthy,1119.72,18.28,92.08,35,Delivered,3.5,1045.92,May,Sunday,Standard
+O70683,FC2268,Wrap Street,Kolkata,2026-02-03,Pizza,554.46,48.35,37.0,35,Cancelled,4.7,565.81,Feb,Tuesday,Standard
+O70684,FC2075,Biryani Hub,Patna,2026-01-14,Biryani,1329.7,58.72,46.46,64,Delivered,3.8,1341.96,Jan,Wednesday,Slow
+O70685,FC2163,Spice Garden,Bengaluru,2026-01-29,Cafe,159.18,12.26,64.53,64,Delivered,4.8,106.91,Jan,Thursday,Slow
+O70686,FC2297,Pizza Point,Kolkata,2026-05-25,Indian,290.17,41.41,1.67,40,Cancelled,4.3,329.91,May,Monday,Standard
+O70687,FC2450,Green Bowl,Delhi,2026-03-26,Healthy,873.65,57.89,75.13,32,Delivered,3.4,856.41,Mar,Thursday,Standard
+O70688,FC2447,Pizza Point,Bengaluru,2026-01-07,Biryani,1017.8,72.28,0.5,39,Cancelled,3.7,1089.58,Jan,Wednesday,Standard
+O70689,FC2404,Urban Tadka,Pune,2026-01-31,Cafe,440.87,30.95,101.7,49,Delivered,3.5,370.12,Jan,Saturday,Slow
+O70690,FC2106,Biryani Hub,Pune,2026-01-06,Biryani,829.21,78.2,126.73,38,Delivered,4.6,780.68,Jan,Tuesday,Standard
+O70691,FC2043,Green Bowl,Kolkata,2026-05-27,Biryani,527.53,69.12,101.19,57,Delivered,3.0,495.46,May,Wednesday,Slow
+O70692,FC2408,Pizza Point,Bengaluru,2026-03-25,Cafe,829.23,55.54,124.83,68,Refunded,4.8,759.94,Mar,Wednesday,Slow
+O70693,FC2416,Green Bowl,Bengaluru,2026-01-13,Healthy,963.94,37.43,0.0,38,Cancelled,4.0,1001.37,Jan,Tuesday,Standard
+O70694,FC2126,Pizza Point,Kolkata,2026-02-09,Biryani,1365.19,59.78,10.7,24,Delivered,4.0,1414.27,Feb,Monday,Fast
+O70695,FC2009,Urban Tadka,Pune,2026-04-21,Pizza,703.29,67.13,125.72,24,Delivered,3.8,644.7,Apr,Tuesday,Fast
+O70696,FC2292,Green Bowl,Delhi,2026-04-17,Healthy,949.72,31.23,144.52,63,Delivered,3.9,836.43,Apr,Friday,Slow
+O70697,FC2035,Wrap Street,Bengaluru,2026-05-28,Indian,859.89,79.5,129.19,39,Delivered,4.2,810.2,May,Thursday,Standard
+O70698,FC2019,Biryani Hub,Bengaluru,2026-01-05,Healthy,526.47,73.6,119.34,35,Delivered,4.1,480.73,Jan,Monday,Standard
+O70699,FC2422,Biryani Hub,Patna,2026-01-13,Indian,443.92,43.99,127.33,50,Delivered,3.0,360.58,Jan,Tuesday,Slow
+O70700,FC2224,Wrap Street,Bengaluru,2026-01-07,Pizza,1384.47,60.6,133.13,67,Delivered,4.0,1311.94,Jan,Wednesday,Slow
+O70701,FC2051,Biryani Hub,Bengaluru,2026-03-12,Healthy,384.77,46.68,130.39,40,Delivered,3.4,301.06,Mar,Thursday,Standard
+O70702,FC2295,Urban Tadka,Kolkata,2026-05-11,Biryani,1131.55,63.27,132.84,34,Cancelled,4.1,1061.98,May,Monday,Standard
+O70703,FC2167,Green Bowl,Bengaluru,2026-04-30,Fast Food,307.63,67.89,13.32,62,Delivered,3.9,362.2,Apr,Thursday,Slow
+O70704,FC2242,Green Bowl,Ranchi,2026-02-07,Indian,1149.57,11.63,11.39,22,Delivered,2.9,1149.81,Feb,Saturday,Fast
+O70705,FC2405,Green Bowl,Kolkata,2026-04-29,Fast Food,357.73,15.54,65.0,61,Delivered,4.3,308.27,Apr,Wednesday,Slow
+O70706,FC2108,Urban Tadka,Bengaluru,2026-04-29,Pizza,1357.96,33.55,94.97,45,Delivered,3.6,1296.54,Apr,Wednesday,Standard
+O70707,FC2291,Spice Garden,Patna,2026-02-04,Cafe,998.06,74.23,137.27,19,Delivered,3.9,935.02,Feb,Wednesday,Fast
+O70708,FC2373,Pizza Point,Pune,2026-05-15,Cafe,235.35,37.88,60.25,29,Delivered,4.2,212.98,May,Friday,Fast
+O70709,FC2191,Wrap Street,Delhi,2026-03-18,Fast Food,1007.27,72.13,49.52,53,Delivered,4.1,1029.88,Mar,Wednesday,Slow
+O70710,FC2437,South Kitchen,Delhi,2026-01-11,Indian,892.63,42.37,140.66,57,Delivered,4.4,794.34,Jan,Sunday,Slow
+O70711,FC2202,Cafe Aroma,Kolkata,2026-03-12,Fast Food,552.06,30.22,44.88,28,Delivered,3.0,537.4,Mar,Thursday,Fast
+O70712,FC2207,Urban Tadka,Kolkata,2026-05-19,Indian,453.74,73.05,147.75,52,Delivered,2.8,379.04,May,Tuesday,Slow
+O70713,FC2398,Green Bowl,Bengaluru,2026-05-06,Fast Food,1040.01,49.25,31.88,69,Delivered,4.2,1057.38,May,Wednesday,Slow
+O70714,FC2287,Biryani Hub,Delhi,2026-02-18,Biryani,1068.94,35.23,64.71,53,Delivered,3.1,1039.46,Feb,Wednesday,Slow
+O70715,FC2391,Green Bowl,Kolkata,2026-05-17,Healthy,538.82,13.11,72.19,54,Delivered,2.8,479.74,May,Sunday,Slow
+O70716,FC2356,Green Bowl,Patna,2026-03-12,Healthy,1241.57,17.77,53.91,28,Delivered,2.8,1205.43,Mar,Thursday,Fast
+O70717,FC2321,Pizza Point,Pune,2026-03-24,Indian,464.1,19.75,0.6,51,Delivered,3.3,483.25,Mar,Tuesday,Slow
+O70718,FC2109,Spice Garden,Bengaluru,2026-01-16,Cafe,209.43,35.54,42.39,54,Cancelled,5.0,202.58,Jan,Friday,Slow
+O70719,FC2180,Cafe Aroma,Kolkata,2026-06-29,Cafe,887.83,52.51,60.78,23,Delivered,2.9,879.56,Jun,Monday,Fast
+O70720,FC2390,Wrap Street,Delhi,2026-05-31,Fast Food,257.05,31.53,56.45,34,Delivered,3.2,232.13,May,Sunday,Standard
+O70721,FC2278,Spice Garden,Pune,2026-02-05,Cafe,474.13,14.59,141.4,63,Delivered,4.8,347.32,Feb,Thursday,Slow
+O70722,FC2127,Green Bowl,Ranchi,2026-04-11,Fast Food,769.2,28.54,8.53,69,Delivered,4.9,789.21,Apr,Saturday,Slow
+O70723,FC2148,Biryani Hub,Pune,2026-05-21,Fast Food,486.54,38.61,70.01,27,Delivered,3.1,455.14,May,Thursday,Fast
+O70724,FC2350,Cafe Aroma,Ranchi,2026-04-01,Healthy,395.2,79.46,6.75,56,Delivered,4.7,467.91,Apr,Wednesday,Slow
+O70725,FC2081,Wrap Street,Bengaluru,2026-02-07,Cafe,1020.08,37.51,167.52,44,Delivered,2.8,890.07,Feb,Saturday,Standard
+O70726,FC2051,Green Bowl,Patna,2026-06-24,Pizza,820.16,16.24,142.24,48,Delivered,4.4,694.16,Jun,Wednesday,Slow
+O70727,FC2345,South Kitchen,Kolkata,2026-02-18,Cafe,1194.89,50.68,176.79,44,Delivered,2.5,1068.78,Feb,Wednesday,Standard
+O70728,FC2130,Wrap Street,Pune,2026-03-02,Biryani,863.99,74.37,163.83,63,Delivered,3.5,774.53,Mar,Monday,Slow
+O70729,FC2345,Cafe Aroma,Ranchi,2026-03-08,Healthy,738.81,65.07,56.85,41,Delivered,3.1,747.03,Mar,Sunday,Standard
+O70730,FC2241,Pizza Point,Kolkata,2026-06-10,Biryani,454.41,68.54,124.49,48,Cancelled,4.3,398.46,Jun,Wednesday,Slow
+O70731,FC2450,Cafe Aroma,Patna,2026-04-01,Pizza,1133.84,74.98,55.18,52,Delivered,2.5,1153.64,Apr,Wednesday,Slow
+O70732,FC2237,Green Bowl,Bengaluru,2026-05-10,Biryani,371.99,54.56,159.88,46,Delivered,3.7,266.67,May,Sunday,Slow
+O70733,FC2391,Spice Garden,Ranchi,2026-06-12,Healthy,430.05,79.64,73.94,63,Cancelled,4.2,435.75,Jun,Friday,Slow
+O70734,FC2383,Cafe Aroma,Ranchi,2026-06-17,Pizza,1197.23,12.33,67.66,30,Delivered,2.6,1141.9,Jun,Wednesday,Fast
+O70735,FC2096,Cafe Aroma,Patna,2026-06-04,Fast Food,1068.73,68.44,164.53,67,Delivered,4.7,972.64,Jun,Thursday,Slow
+O70736,FC2449,Pizza Point,Bengaluru,2026-06-13,Indian,904.48,69.99,150.61,53,Delivered,3.4,823.86,Jun,Saturday,Slow
+O70737,FC2336,Green Bowl,Bengaluru,2026-06-20,Cafe,169.82,74.17,173.95,67,Delivered,2.9,70.04,Jun,Saturday,Slow
+O70738,FC2049,Pizza Point,Kolkata,2026-06-28,Pizza,282.89,43.47,11.97,37,Delivered,3.1,314.39,Jun,Sunday,Standard
+O70739,FC2003,Spice Garden,Ranchi,2026-04-26,Pizza,759.95,65.14,43.8,42,Delivered,3.3,781.29,Apr,Sunday,Standard
+O70740,FC2123,Wrap Street,Pune,2026-01-24,Indian,1075.31,23.66,54.15,20,Delivered,3.0,1044.82,Jan,Saturday,Fast
+O70741,FC2008,Spice Garden,Ranchi,2026-01-21,Indian,714.05,52.22,76.38,66,Delivered,3.8,689.89,Jan,Wednesday,Slow
+O70742,FC2161,Biryani Hub,Patna,2026-05-24,Indian,142.14,35.11,85.16,60,Delivered,4.1,92.09,May,Sunday,Slow
+O70743,FC2449,Spice Garden,Patna,2026-02-26,Cafe,355.87,51.73,52.47,33,Refunded,3.6,355.13,Feb,Thursday,Standard
+O70744,FC2216,South Kitchen,Ranchi,2026-05-25,Fast Food,873.62,57.29,142.28,20,Delivered,3.6,788.63,May,Monday,Fast
+O70745,FC2011,Wrap Street,Bengaluru,2026-06-18,Biryani,1008.6,34.29,40.18,54,Delivered,4.5,1002.71,Jun,Thursday,Slow
+O70746,FC2223,South Kitchen,Kolkata,2026-04-26,Indian,162.79,25.14,125.37,52,Delivered,3.3,62.56,Apr,Sunday,Slow
+O70747,FC2099,Biryani Hub,Pune,2026-05-18,Fast Food,175.46,32.52,153.32,45,Delivered,4.1,54.66,May,Monday,Standard
+O70748,FC2386,Cafe Aroma,Kolkata,2026-02-20,Biryani,454.48,56.48,108.67,26,Delivered,4.7,402.29,Feb,Friday,Fast
+O70749,FC2041,Wrap Street,Bengaluru,2026-03-20,Biryani,226.88,57.38,63.75,65,Delivered,3.1,220.51,Mar,Friday,Slow
+O70750,FC2347,Cafe Aroma,Ranchi,2026-06-23,Fast Food,813.69,61.89,33.82,40,Delivered,4.0,841.76,Jun,Tuesday,Standard
+O70751,FC2201,Urban Tadka,Delhi,2026-05-28,Healthy,278.34,18.86,24.18,55,Refunded,4.9,273.02,May,Thursday,Slow
+O70752,FC2009,Biryani Hub,Pune,2026-02-06,Healthy,949.72,67.3,133.95,62,Delivered,3.8,883.07,Feb,Friday,Slow
+O70753,FC2303,Cafe Aroma,Ranchi,2026-06-18,Cafe,1114.85,58.17,84.44,46,Refunded,4.9,1088.58,Jun,Thursday,Slow
+O70754,FC2205,Pizza Point,Ranchi,2026-03-31,Biryani,1362.26,12.14,8.34,22,Delivered,3.3,1366.06,Mar,Tuesday,Fast
+O70755,FC2348,South Kitchen,Kolkata,2026-06-01,Cafe,1333.96,33.49,177.09,64,Delivered,3.9,1190.36,Jun,Monday,Slow
+O70756,FC2279,Spice Garden,Ranchi,2026-04-04,Cafe,469.91,42.67,120.83,52,Cancelled,3.3,391.75,Apr,Saturday,Slow
+O70757,FC2355,Wrap Street,Kolkata,2026-04-19,Fast Food,157.64,35.24,151.95,64,Delivered,2.5,40.93,Apr,Sunday,Slow
+O70758,FC2208,Biryani Hub,Pune,2026-01-30,Pizza,541.65,18.22,78.87,49,Delivered,5.0,481.0,Jan,Friday,Slow
+O70759,FC2004,South Kitchen,Bengaluru,2026-03-02,Indian,1026.85,24.51,171.98,65,Delivered,3.1,879.38,Mar,Monday,Slow
+O70760,FC2059,Cafe Aroma,Bengaluru,2026-05-11,Healthy,196.55,11.72,35.91,63,Cancelled,4.9,172.36,May,Monday,Slow
+O70761,FC2207,Urban Tadka,Ranchi,2026-06-01,Biryani,580.43,16.52,33.32,29,Delivered,4.1,563.63,Jun,Monday,Fast
+O70762,FC2179,Green Bowl,Delhi,2026-01-16,Cafe,501.48,28.64,160.26,26,Delivered,4.8,369.86,Jan,Friday,Fast
+O70763,FC2358,Cafe Aroma,Pune,2026-01-14,Pizza,400.76,67.4,160.51,26,Delivered,4.9,307.65,Jan,Wednesday,Fast
+O70764,FC2186,Urban Tadka,Kolkata,2026-05-05,Cafe,1023.85,46.86,89.82,59,Delivered,3.9,980.89,May,Tuesday,Slow
+O70765,FC2388,Cafe Aroma,Delhi,2026-03-22,Cafe,963.64,39.71,22.64,30,Delivered,5.0,980.71,Mar,Sunday,Fast
+O70766,FC2085,Pizza Point,Kolkata,2026-06-02,Cafe,805.43,56.35,54.94,41,Delivered,4.4,806.84,Jun,Tuesday,Standard
+O70767,FC2174,Biryani Hub,Pune,2026-01-13,Cafe,1285.79,47.91,135.75,58,Delivered,3.8,1197.95,Jan,Tuesday,Slow
+O70768,FC2341,Biryani Hub,Ranchi,2026-03-04,Fast Food,252.02,19.21,152.28,40,Delivered,4.1,118.95,Mar,Wednesday,Standard
+O70769,FC2056,South Kitchen,Bengaluru,2026-01-07,Biryani,311.6,25.58,62.58,21,Delivered,3.0,274.6,Jan,Wednesday,Fast
+O70770,FC2145,Cafe Aroma,Bengaluru,2026-05-08,Healthy,610.82,25.58,11.02,36,Delivered,2.5,625.38,May,Friday,Standard
+O70771,FC2339,Pizza Point,Bengaluru,2026-06-04,Healthy,959.53,52.0,119.83,22,Delivered,3.1,891.7,Jun,Thursday,Fast
+O70772,FC2266,Urban Tadka,Pune,2026-01-29,Cafe,867.62,42.31,133.11,38,Delivered,3.6,776.82,Jan,Thursday,Standard
+O70773,FC2351,Green Bowl,Kolkata,2026-02-28,Pizza,214.77,37.13,76.32,56,Delivered,3.1,175.58,Feb,Saturday,Slow
+O70774,FC2233,Biryani Hub,Bengaluru,2026-06-02,Biryani,1346.78,48.96,104.96,45,Delivered,3.8,1290.78,Jun,Tuesday,Standard
+O70775,FC2387,Cafe Aroma,Patna,2026-01-08,Biryani,510.48,77.91,177.73,53,Delivered,4.1,410.66,Jan,Thursday,Slow
+O70776,FC2395,Cafe Aroma,Kolkata,2026-06-21,Biryani,579.48,31.99,44.1,23,Delivered,4.1,567.37,Jun,Sunday,Fast
+O70777,FC2439,Pizza Point,Kolkata,2026-06-09,Healthy,918.25,46.41,103.14,57,Delivered,4.7,861.52,Jun,Tuesday,Slow
+O70778,FC2055,Wrap Street,Pune,2026-01-28,Cafe,1329.81,43.63,109.97,40,Delivered,4.9,1263.47,Jan,Wednesday,Standard
+O70779,FC2267,Spice Garden,Bengaluru,2026-01-26,Indian,968.24,60.17,98.84,32,Delivered,4.7,929.57,Jan,Monday,Standard
+O70780,FC2052,Spice Garden,Ranchi,2026-05-05,Cafe,1342.11,61.12,156.44,51,Delivered,4.1,1246.79,May,Tuesday,Slow
+O70781,FC2104,Spice Garden,Delhi,2026-01-02,Cafe,360.12,61.03,108.9,25,Delivered,3.0,312.25,Jan,Friday,Fast
+O70782,FC2136,Wrap Street,Patna,2026-04-02,Fast Food,912.08,24.11,91.42,43,Delivered,4.9,844.77,Apr,Thursday,Standard
+O70783,FC2291,Urban Tadka,Bengaluru,2026-01-12,Fast Food,1180.96,41.44,22.14,39,Delivered,2.9,1200.26,Jan,Monday,Standard
+O70784,FC2195,Biryani Hub,Pune,2026-04-06,Healthy,771.55,66.78,126.58,26,Delivered,2.9,711.75,Apr,Monday,Fast
+O70785,FC2390,Cafe Aroma,Patna,2026-03-05,Indian,583.58,36.71,23.78,67,Delivered,3.3,596.51,Mar,Thursday,Slow
+O70786,FC2135,Cafe Aroma,Kolkata,2026-05-08,Biryani,1380.49,78.9,4.78,36,Delivered,3.9,1454.61,May,Friday,Standard
+O70787,FC2278,Wrap Street,Ranchi,2026-06-08,Indian,300.46,35.54,87.94,20,Delivered,4.2,248.06,Jun,Monday,Fast
+O70788,FC2344,Spice Garden,Ranchi,2026-03-29,Pizza,645.99,44.84,103.04,41,Delivered,2.5,587.79,Mar,Sunday,Standard
+O70789,FC2442,Green Bowl,Kolkata,2026-04-26,Cafe,1237.92,43.22,179.83,68,Delivered,4.4,1101.31,Apr,Sunday,Slow
+O70790,FC2111,Biryani Hub,Ranchi,2026-04-19,Biryani,1272.62,40.36,128.22,52,Delivered,2.9,1184.76,Apr,Sunday,Slow
+O70791,FC2331,South Kitchen,Pune,2026-06-27,Biryani,1374.89,69.19,152.75,51,Delivered,3.2,1291.33,Jun,Saturday,Slow
+O70792,FC2039,Biryani Hub,Pune,2026-02-11,Cafe,1252.6,20.87,62.35,64,Delivered,3.3,1211.12,Feb,Wednesday,Slow
+O70793,FC2245,Biryani Hub,Patna,2026-02-13,Indian,185.22,49.74,91.6,22,Delivered,3.3,143.36,Feb,Friday,Fast
+O70794,FC2187,Pizza Point,Ranchi,2026-03-10,Cafe,1310.1,53.3,175.37,46,Delivered,4.4,1188.03,Mar,Tuesday,Slow
+O70795,FC2432,Spice Garden,Patna,2026-05-13,Biryani,668.05,69.59,75.13,34,Delivered,2.6,662.51,May,Wednesday,Standard
+O70796,FC2349,Green Bowl,Ranchi,2026-06-05,Healthy,954.07,52.64,145.31,53,Delivered,3.0,861.4,Jun,Friday,Slow
+O70797,FC2418,Pizza Point,Pune,2026-02-20,Healthy,624.67,77.2,94.68,62,Delivered,2.6,607.19,Feb,Friday,Slow
+O70798,FC2383,Biryani Hub,Kolkata,2026-01-20,Biryani,1161.5,71.05,40.31,22,Delivered,4.4,1192.24,Jan,Tuesday,Fast
+O70799,FC2185,Cafe Aroma,Kolkata,2026-04-20,Biryani,857.18,34.41,104.48,26,Cancelled,5.0,787.11,Apr,Monday,Fast
+O70800,FC2331,Biryani Hub,Pune,2026-04-18,Healthy,1202.3,70.19,39.25,67,Refunded,4.1,1233.24,Apr,Saturday,Slow
+O70801,FC2014,Biryani Hub,Pune,2026-03-09,Pizza,368.03,77.09,0.54,43,Delivered,4.0,444.58,Mar,Monday,Standard
+O70802,FC2252,Spice Garden,Kolkata,2026-02-03,Pizza,356.78,28.0,42.46,34,Delivered,4.8,342.32,Feb,Tuesday,Standard
+O70803,FC2022,South Kitchen,Pune,2026-06-02,Healthy,683.68,52.71,34.77,25,Delivered,3.1,701.62,Jun,Tuesday,Fast
+O70804,FC2326,Green Bowl,Bengaluru,2026-06-02,Pizza,126.08,29.73,66.77,36,Delivered,2.7,89.04,Jun,Tuesday,Standard
+O70805,FC2436,Spice Garden,Kolkata,2026-05-15,Biryani,1006.85,55.47,159.95,18,Delivered,3.8,902.37,May,Friday,Fast
+O70806,FC2307,Urban Tadka,Patna,2026-04-15,Fast Food,498.95,16.55,69.81,29,Delivered,3.2,445.69,Apr,Wednesday,Fast
+O70807,FC2378,Cafe Aroma,Delhi,2026-02-17,Indian,833.34,61.39,152.13,27,Delivered,3.6,742.6,Feb,Tuesday,Fast
+O70808,FC2106,Wrap Street,Kolkata,2026-03-14,Pizza,209.6,39.39,100.01,22,Delivered,3.6,148.98,Mar,Saturday,Fast
+O70809,FC2448,Biryani Hub,Patna,2026-01-13,Indian,338.42,51.11,1.37,68,Delivered,3.3,388.16,Jan,Tuesday,Slow
+O70810,FC2248,Wrap Street,Patna,2026-02-14,Fast Food,917.26,11.81,33.97,59,Delivered,3.7,895.1,Feb,Saturday,Slow
+O70811,FC2304,Urban Tadka,Ranchi,2026-03-23,Cafe,511.25,58.68,167.63,66,Delivered,3.5,402.3,Mar,Monday,Slow
+O70812,FC2347,Pizza Point,Patna,2026-03-20,Pizza,394.84,44.72,108.75,30,Delivered,2.8,330.81,Mar,Friday,Fast
+O70813,FC2288,Wrap Street,Bengaluru,2026-01-15,Healthy,412.92,53.77,167.32,32,Delivered,4.7,299.37,Jan,Thursday,Standard
+O70814,FC2143,Urban Tadka,Kolkata,2026-06-22,Cafe,394.97,32.1,55.82,32,Delivered,4.3,371.25,Jun,Monday,Standard
+O70815,FC2276,South Kitchen,Ranchi,2026-02-18,Fast Food,917.25,20.21,128.98,47,Delivered,2.6,808.48,Feb,Wednesday,Slow
+O70816,FC2295,Urban Tadka,Pune,2026-04-02,Biryani,334.64,40.48,138.96,27,Delivered,2.8,236.16,Apr,Thursday,Fast
+O70817,FC2386,Pizza Point,Pune,2026-03-25,Pizza,584.26,76.08,175.63,30,Delivered,2.7,484.71,Mar,Wednesday,Fast
+O70818,FC2217,Green Bowl,Kolkata,2026-03-26,Cafe,1000.5,25.95,3.27,68,Delivered,2.7,1023.18,Mar,Thursday,Slow
+O70819,FC2226,Pizza Point,Pune,2026-06-02,Cafe,777.5,57.31,171.4,36,Delivered,2.6,663.41,Jun,Tuesday,Standard
+O70820,FC2227,Cafe Aroma,Ranchi,2026-05-15,Biryani,884.52,13.49,70.49,58,Delivered,2.9,827.52,May,Friday,Slow
+O70821,FC2052,Wrap Street,Delhi,2026-06-06,Indian,441.16,60.27,150.84,29,Delivered,4.6,350.59,Jun,Saturday,Fast
+O70822,FC2041,Biryani Hub,Kolkata,2026-03-10,Cafe,1313.88,26.69,98.05,66,Delivered,4.6,1242.52,Mar,Tuesday,Slow
+O70823,FC2010,Biryani Hub,Kolkata,2026-02-17,Indian,649.77,41.61,101.64,54,Delivered,4.5,589.74,Feb,Tuesday,Slow
+O70824,FC2300,Spice Garden,Bengaluru,2026-03-18,Fast Food,487.31,35.74,64.69,62,Delivered,4.0,458.36,Mar,Wednesday,Slow
+O70825,FC2189,Urban Tadka,Kolkata,2026-04-12,Fast Food,1277.54,17.9,149.13,44,Delivered,4.3,1146.31,Apr,Sunday,Standard
+O70826,FC2390,Spice Garden,Pune,2026-03-02,Biryani,958.77,34.19,47.52,65,Delivered,4.3,945.44,Mar,Monday,Slow
+O70827,FC2317,Cafe Aroma,Ranchi,2026-03-24,Biryani,905.85,34.51,88.6,36,Cancelled,4.7,851.76,Mar,Tuesday,Standard
+O70828,FC2064,Urban Tadka,Kolkata,2026-01-28,Indian,1255.02,46.55,100.83,42,Delivered,4.3,1200.74,Jan,Wednesday,Standard
+O70829,FC2046,Pizza Point,Patna,2026-04-16,Fast Food,194.93,78.06,133.65,21,Delivered,4.3,139.34,Apr,Thursday,Fast
+O70830,FC2165,Cafe Aroma,Delhi,2026-05-09,Pizza,1192.23,42.9,84.89,26,Delivered,4.5,1150.24,May,Saturday,Fast
+O70831,FC2415,South Kitchen,Patna,2026-04-05,Pizza,987.67,74.01,122.45,58,Delivered,3.9,939.23,Apr,Sunday,Slow
+O70832,FC2022,Biryani Hub,Pune,2026-06-07,Cafe,580.79,42.31,87.35,34,Delivered,3.0,535.75,Jun,Sunday,Standard
+O70833,FC2085,Spice Garden,Ranchi,2026-06-29,Fast Food,448.13,17.53,118.68,23,Delivered,2.7,346.98,Jun,Monday,Fast
+O70834,FC2014,Biryani Hub,Bengaluru,2026-06-13,Healthy,254.15,26.11,121.35,33,Delivered,3.5,158.91,Jun,Saturday,Standard
+O70835,FC2187,Biryani Hub,Kolkata,2026-01-17,Biryani,1324.57,38.53,127.7,36,Refunded,2.7,1235.4,Jan,Saturday,Standard
+O70836,FC2446,Pizza Point,Pune,2026-06-08,Biryani,301.65,32.78,148.19,55,Delivered,2.9,186.24,Jun,Monday,Slow
+O70837,FC2308,South Kitchen,Patna,2026-03-02,Pizza,452.08,70.61,97.33,22,Delivered,2.6,425.36,Mar,Monday,Fast
+O70838,FC2223,Wrap Street,Kolkata,2026-03-23,Biryani,1004.62,57.51,34.79,19,Delivered,3.3,1027.34,Mar,Monday,Fast
+O70839,FC2065,Pizza Point,Delhi,2026-03-16,Fast Food,1029.0,50.48,122.34,55,Delivered,4.9,957.14,Mar,Monday,Slow
+O70840,FC2160,Pizza Point,Pune,2026-02-21,Healthy,325.78,44.39,13.88,25,Delivered,3.4,356.29,Feb,Saturday,Fast
+O70841,FC2237,Pizza Point,Bengaluru,2026-06-07,Cafe,1162.09,37.81,39.41,39,Delivered,3.1,1160.49,Jun,Sunday,Standard
+O70842,FC2124,Cafe Aroma,Ranchi,2026-04-25,Cafe,773.17,52.85,142.59,53,Delivered,3.5,683.43,Apr,Saturday,Slow
+O70843,FC2318,Spice Garden,Ranchi,2026-06-24,Fast Food,1206.02,18.72,78.31,44,Refunded,3.3,1146.43,Jun,Wednesday,Standard
+O70844,FC2442,Wrap Street,Patna,2026-06-21,Cafe,231.73,21.38,89.65,24,Delivered,4.2,163.46,Jun,Sunday,Fast
+O70845,FC2093,Cafe Aroma,Kolkata,2026-03-17,Fast Food,174.82,31.22,177.73,55,Delivered,4.1,28.31,Mar,Tuesday,Slow
+O70846,FC2114,Green Bowl,Kolkata,2026-05-11,Cafe,935.35,21.98,42.33,20,Delivered,2.6,915.0,May,Monday,Fast
+O70847,FC2057,Biryani Hub,Delhi,2026-04-01,Fast Food,312.03,57.4,3.52,30,Delivered,3.8,365.91,Apr,Wednesday,Fast
+O70848,FC2327,Wrap Street,Kolkata,2026-03-31,Cafe,791.93,11.73,20.05,23,Delivered,2.6,783.61,Mar,Tuesday,Fast
+O70849,FC2208,Cafe Aroma,Ranchi,2026-05-14,Fast Food,138.06,21.21,44.01,44,Delivered,4.2,115.26,May,Thursday,Standard
+O70850,FC2128,Pizza Point,Kolkata,2026-05-04,Fast Food,1118.31,73.18,130.67,53,Cancelled,4.8,1060.82,May,Monday,Slow
+O70851,FC2099,Spice Garden,Patna,2026-06-14,Fast Food,1271.4,79.83,139.65,51,Delivered,4.8,1211.58,Jun,Sunday,Slow
+O70852,FC2032,South Kitchen,Ranchi,2026-05-20,Biryani,1193.77,44.13,101.79,25,Delivered,3.0,1136.11,May,Wednesday,Fast
+O70853,FC2215,Urban Tadka,Pune,2026-04-22,Cafe,1346.69,44.68,45.91,35,Cancelled,4.4,1345.46,Apr,Wednesday,Standard
+O70854,FC2308,Spice Garden,Delhi,2026-06-15,Fast Food,1275.96,64.14,93.91,25,Delivered,4.5,1246.19,Jun,Monday,Fast
+O70855,FC2106,Wrap Street,Patna,2026-01-19,Healthy,688.34,12.53,2.69,35,Delivered,4.7,698.18,Jan,Monday,Standard
+O70856,FC2001,Green Bowl,Pune,2026-05-18,Indian,629.89,39.89,122.72,29,Delivered,3.1,547.06,May,Monday,Fast
+O70857,FC2213,South Kitchen,Patna,2026-03-12,Fast Food,1267.12,16.99,110.57,56,Delivered,3.6,1173.54,Mar,Thursday,Slow
+O70858,FC2305,Urban Tadka,Pune,2026-03-19,Biryani,1306.48,38.06,3.92,57,Cancelled,3.1,1340.62,Mar,Thursday,Slow
+O70859,FC2156,Spice Garden,Patna,2026-05-21,Healthy,1365.23,78.87,147.06,60,Delivered,2.6,1297.04,May,Thursday,Slow
+O70860,FC2113,Spice Garden,Ranchi,2026-02-19,Cafe,1103.45,62.75,137.42,28,Delivered,4.1,1028.78,Feb,Thursday,Fast
+O70861,FC2070,Pizza Point,Patna,2026-06-09,Indian,378.55,78.95,55.48,18,Delivered,3.6,402.02,Jun,Tuesday,Fast
+O70862,FC2336,Spice Garden,Bengaluru,2026-03-31,Healthy,1329.54,62.22,114.37,19,Delivered,3.1,1277.39,Mar,Tuesday,Fast
+O70863,FC2388,Green Bowl,Patna,2026-03-04,Pizza,1332.34,52.57,108.27,61,Delivered,4.6,1276.64,Mar,Wednesday,Slow
+O70864,FC2347,Pizza Point,Ranchi,2026-03-01,Pizza,972.65,62.8,25.77,65,Delivered,3.7,1009.68,Mar,Sunday,Slow
+O70865,FC2234,Biryani Hub,Pune,2026-03-17,Fast Food,1217.32,56.14,34.79,29,Delivered,5.0,1238.67,Mar,Tuesday,Fast
+O70866,FC2326,Biryani Hub,Delhi,2026-06-19,Biryani,838.31,42.48,122.98,63,Delivered,4.5,757.81,Jun,Friday,Slow
+O70867,FC2179,Pizza Point,Delhi,2026-01-19,Indian,1328.48,30.48,168.04,45,Delivered,4.7,1190.92,Jan,Monday,Standard
+O70868,FC2012,Green Bowl,Patna,2026-04-02,Healthy,240.24,46.41,103.73,27,Delivered,4.4,182.92,Apr,Thursday,Fast
+O70869,FC2166,Spice Garden,Ranchi,2026-05-31,Pizza,1225.87,28.09,102.21,34,Delivered,2.8,1151.75,May,Sunday,Standard
+O70870,FC2317,Pizza Point,Ranchi,2026-03-26,Fast Food,191.04,44.07,116.4,31,Delivered,2.7,118.71,Mar,Thursday,Standard
+O70871,FC2292,Wrap Street,Pune,2026-04-12,Pizza,554.06,20.23,79.3,57,Delivered,4.8,494.99,Apr,Sunday,Slow
+O70872,FC2446,Wrap Street,Ranchi,2026-03-04,Healthy,293.22,49.58,9.75,27,Delivered,2.8,333.05,Mar,Wednesday,Fast
+O70873,FC2449,Green Bowl,Patna,2026-01-25,Healthy,733.29,27.17,71.37,27,Delivered,3.5,689.09,Jan,Sunday,Fast
+O70874,FC2110,Wrap Street,Kolkata,2026-04-26,Pizza,417.28,30.55,162.05,55,Delivered,4.0,285.78,Apr,Sunday,Slow
+O70875,FC2005,Biryani Hub,Delhi,2026-06-15,Cafe,1338.65,44.93,144.89,33,Delivered,3.0,1238.69,Jun,Monday,Standard
+O70876,FC2124,Urban Tadka,Pune,2026-04-04,Biryani,835.93,21.38,166.94,31,Delivered,3.1,690.37,Apr,Saturday,Standard
+O70877,FC2395,Cafe Aroma,Delhi,2026-03-19,Healthy,1269.1,77.37,27.51,60,Delivered,3.7,1318.96,Mar,Thursday,Slow
+O70878,FC2367,Green Bowl,Kolkata,2026-01-24,Healthy,475.91,41.29,91.07,66,Delivered,3.4,426.13,Jan,Saturday,Slow
+O70879,FC2045,Biryani Hub,Pune,2026-06-20,Cafe,153.25,34.66,105.25,46,Cancelled,4.2,82.66,Jun,Saturday,Slow
+O70880,FC2073,South Kitchen,Delhi,2026-06-06,Indian,1112.84,12.04,37.79,61,Delivered,2.7,1087.09,Jun,Saturday,Slow
+O70881,FC2254,Pizza Point,Pune,2026-06-12,Fast Food,1019.04,69.03,36.17,61,Delivered,3.7,1051.9,Jun,Friday,Slow
+O70882,FC2298,South Kitchen,Delhi,2026-03-06,Biryani,818.23,53.81,140.77,48,Delivered,2.9,731.27,Mar,Friday,Slow
+O70883,FC2443,Biryani Hub,Kolkata,2026-04-23,Pizza,1163.64,39.15,120.93,61,Delivered,4.0,1081.86,Apr,Thursday,Slow
+O70884,FC2340,Pizza Point,Delhi,2026-03-19,Biryani,1195.31,27.19,116.49,18,Delivered,2.8,1106.01,Mar,Thursday,Fast
+O70885,FC2096,Pizza Point,Kolkata,2026-02-12,Fast Food,872.52,62.16,48.06,19,Delivered,3.0,886.62,Feb,Thursday,Fast
+O70886,FC2017,South Kitchen,Bengaluru,2026-02-07,Pizza,1356.39,76.18,91.22,63,Delivered,4.5,1341.35,Feb,Saturday,Slow
+O70887,FC2286,Urban Tadka,Bengaluru,2026-03-11,Biryani,1041.23,36.66,4.15,25,Delivered,3.1,1073.74,Mar,Wednesday,Fast
+O70888,FC2250,Spice Garden,Delhi,2026-04-10,Biryani,986.4,19.44,23.39,55,Delivered,4.3,982.45,Apr,Friday,Slow
+O70889,FC2415,Wrap Street,Pune,2026-01-22,Cafe,582.62,17.64,93.29,39,Delivered,3.2,506.97,Jan,Thursday,Standard
+O70890,FC2260,Pizza Point,Pune,2026-05-07,Biryani,122.89,10.45,55.74,58,Delivered,3.1,77.6,May,Thursday,Slow
+O70891,FC2226,South Kitchen,Pune,2026-03-24,Cafe,428.41,62.08,173.82,52,Delivered,3.2,316.67,Mar,Tuesday,Slow
+O70892,FC2137,South Kitchen,Pune,2026-06-08,Cafe,1097.82,78.7,84.87,21,Delivered,4.7,1091.65,Jun,Monday,Fast
+O70893,FC2039,Cafe Aroma,Ranchi,2026-02-20,Fast Food,1028.64,79.5,15.04,35,Delivered,3.5,1093.1,Feb,Friday,Standard
+O70894,FC2395,South Kitchen,Kolkata,2026-01-10,Healthy,543.71,64.89,3.21,54,Refunded,3.1,605.39,Jan,Saturday,Slow
+O70895,FC2372,South Kitchen,Kolkata,2026-02-26,Cafe,920.75,21.35,130.55,65,Delivered,3.8,811.55,Feb,Thursday,Slow
+O70896,FC2074,Cafe Aroma,Patna,2026-06-25,Pizza,369.97,78.44,30.87,59,Delivered,3.5,417.54,Jun,Thursday,Slow
+O70897,FC2317,Wrap Street,Kolkata,2026-02-27,Fast Food,457.44,32.95,33.81,64,Delivered,4.5,456.58,Feb,Friday,Slow
+O70898,FC2164,Spice Garden,Bengaluru,2026-05-07,Fast Food,1332.68,33.35,76.29,67,Delivered,5.0,1289.74,May,Thursday,Slow
+O70899,FC2197,South Kitchen,Patna,2026-06-01,Pizza,648.87,58.11,47.53,64,Delivered,3.8,659.45,Jun,Monday,Slow
+O70900,FC2382,Urban Tadka,Patna,2026-02-21,Biryani,433.58,13.43,110.98,48,Delivered,3.6,336.03,Feb,Saturday,Slow
+O70901,FC2379,Wrap Street,Delhi,2026-04-26,Cafe,743.5,67.8,87.42,35,Delivered,3.4,723.88,Apr,Sunday,Standard
+O70902,FC2086,Spice Garden,Ranchi,2026-02-06,Indian,615.38,79.81,20.06,44,Delivered,4.9,675.13,Feb,Friday,Standard
+O70903,FC2139,Urban Tadka,Pune,2026-03-07,Cafe,1053.8,64.25,141.25,59,Delivered,3.7,976.8,Mar,Saturday,Slow
+O70904,FC2370,Urban Tadka,Pune,2026-02-23,Cafe,1351.51,64.72,76.65,40,Delivered,2.9,1339.58,Feb,Monday,Standard
+O70905,FC2413,Biryani Hub,Pune,2026-05-02,Fast Food,877.42,37.32,109.95,61,Delivered,4.9,804.79,May,Saturday,Slow
+O70906,FC2036,Spice Garden,Bengaluru,2026-06-07,Pizza,876.67,14.61,0.71,54,Delivered,4.9,890.57,Jun,Sunday,Slow
+O70907,FC2376,Spice Garden,Delhi,2026-02-15,Cafe,586.99,65.49,112.75,28,Cancelled,3.6,539.73,Feb,Sunday,Fast
+O70908,FC2221,Biryani Hub,Pune,2026-02-22,Cafe,842.73,51.8,50.91,65,Delivered,3.4,843.62,Feb,Sunday,Slow
+O70909,FC2266,Wrap Street,Kolkata,2026-05-28,Indian,528.74,73.65,88.99,62,Delivered,4.2,513.4,May,Thursday,Slow
+O70910,FC2034,Biryani Hub,Ranchi,2026-03-25,Cafe,121.4,18.12,53.59,49,Cancelled,4.6,85.93,Mar,Wednesday,Slow
+O70911,FC2307,Green Bowl,Delhi,2026-04-03,Biryani,1228.6,31.36,179.33,28,Cancelled,3.7,1080.63,Apr,Friday,Fast
+O70912,FC2306,South Kitchen,Kolkata,2026-05-08,Fast Food,669.69,35.25,41.55,29,Delivered,3.3,663.39,May,Friday,Fast
+O70913,FC2299,Biryani Hub,Kolkata,2026-01-25,Indian,749.87,57.83,164.31,61,Delivered,3.3,643.39,Jan,Sunday,Slow
+O70914,FC2356,Green Bowl,Kolkata,2026-06-06,Fast Food,226.88,65.14,165.23,18,Refunded,3.3,126.79,Jun,Saturday,Fast
+O70915,FC2426,Biryani Hub,Patna,2026-03-07,Biryani,1191.5,77.27,75.78,43,Delivered,2.8,1192.99,Mar,Saturday,Standard
+O70916,FC2383,Spice Garden,Delhi,2026-04-29,Pizza,338.03,30.68,54.72,50,Delivered,4.4,313.99,Apr,Wednesday,Slow
+O70917,FC2336,Urban Tadka,Ranchi,2026-03-19,Healthy,645.6,44.55,68.59,30,Delivered,2.8,621.56,Mar,Thursday,Fast
+O70918,FC2442,South Kitchen,Kolkata,2026-05-16,Cafe,1195.54,12.03,178.08,62,Delivered,3.5,1029.49,May,Saturday,Slow
+O70919,FC2304,Pizza Point,Bengaluru,2026-04-21,Fast Food,705.96,27.71,111.38,45,Delivered,4.6,622.29,Apr,Tuesday,Standard
+O70920,FC2303,Spice Garden,Patna,2026-02-01,Pizza,1311.87,36.18,98.06,21,Delivered,3.5,1249.99,Feb,Sunday,Fast
+O70921,FC2244,Spice Garden,Ranchi,2026-02-03,Fast Food,387.92,51.57,6.47,34,Delivered,3.2,433.02,Feb,Tuesday,Standard
+O70922,FC2347,Cafe Aroma,Pune,2026-06-07,Biryani,1035.5,42.96,152.61,38,Delivered,4.9,925.85,Jun,Sunday,Standard
+O70923,FC2033,Pizza Point,Pune,2026-04-04,Pizza,1371.84,35.51,15.08,29,Delivered,2.8,1392.27,Apr,Saturday,Fast
+O70924,FC2228,Spice Garden,Kolkata,2026-02-19,Biryani,823.51,53.69,8.46,66,Delivered,4.7,868.74,Feb,Thursday,Slow
+O70925,FC2192,South Kitchen,Kolkata,2026-01-26,Cafe,1006.0,68.0,49.47,36,Delivered,2.7,1024.53,Jan,Monday,Standard
+O70926,FC2411,Biryani Hub,Pune,2026-01-24,Indian,623.33,26.92,85.64,44,Delivered,3.5,564.61,Jan,Saturday,Standard
+O70927,FC2033,Green Bowl,Pune,2026-06-15,Indian,1081.71,34.0,161.15,45,Delivered,4.1,954.56,Jun,Monday,Standard
+O70928,FC2290,Wrap Street,Pune,2026-06-25,Indian,1283.36,59.34,142.21,29,Delivered,3.4,1200.49,Jun,Thursday,Fast
+O70929,FC2083,Pizza Point,Kolkata,2026-03-12,Biryani,1019.91,64.46,35.57,47,Delivered,3.8,1048.8,Mar,Thursday,Slow
+O70930,FC2398,Biryani Hub,Delhi,2026-02-06,Indian,1317.99,67.78,66.97,36,Delivered,3.0,1318.8,Feb,Friday,Standard
+O70931,FC2384,South Kitchen,Pune,2026-03-17,Fast Food,873.48,24.65,140.44,18,Cancelled,3.9,757.69,Mar,Tuesday,Fast
+O70932,FC2106,Biryani Hub,Pune,2026-01-25,Indian,858.74,47.75,94.88,39,Delivered,2.8,811.61,Jan,Sunday,Standard
+O70933,FC2393,Urban Tadka,Ranchi,2026-04-09,Indian,509.92,73.0,31.41,48,Delivered,4.5,551.51,Apr,Thursday,Slow
+O70934,FC2224,South Kitchen,Pune,2026-04-23,Pizza,1028.32,37.44,71.29,24,Delivered,4.0,994.47,Apr,Thursday,Fast
+O70935,FC2437,South Kitchen,Delhi,2026-06-27,Cafe,1248.9,40.09,112.67,58,Delivered,3.7,1176.32,Jun,Saturday,Slow
+O70936,FC2329,Spice Garden,Ranchi,2026-02-27,Fast Food,947.28,78.94,175.18,52,Delivered,2.6,851.04,Feb,Friday,Slow
+O70937,FC2016,Urban Tadka,Patna,2026-02-05,Pizza,418.29,17.91,119.13,34,Delivered,3.7,317.07,Feb,Thursday,Standard
+O70938,FC2092,South Kitchen,Ranchi,2026-01-25,Biryani,816.46,59.39,2.92,48,Delivered,3.9,872.93,Jan,Sunday,Slow
+O70939,FC2182,Spice Garden,Kolkata,2026-03-09,Cafe,1087.6,69.51,126.9,33,Delivered,3.2,1030.21,Mar,Monday,Standard
+O70940,FC2096,Wrap Street,Pune,2026-04-19,Cafe,1322.39,20.56,45.16,51,Delivered,4.2,1297.79,Apr,Sunday,Slow
+O70941,FC2060,Spice Garden,Ranchi,2026-01-12,Indian,320.44,60.01,155.19,26,Delivered,2.7,225.26,Jan,Monday,Fast
+O70942,FC2441,Wrap Street,Bengaluru,2026-05-17,Fast Food,283.2,42.88,69.1,49,Delivered,3.0,256.98,May,Sunday,Slow
+O70943,FC2392,South Kitchen,Bengaluru,2026-03-24,Fast Food,648.57,69.7,35.93,20,Delivered,4.3,682.34,Mar,Tuesday,Fast
+O70944,FC2196,Green Bowl,Bengaluru,2026-05-23,Cafe,280.78,73.52,84.23,18,Delivered,2.9,270.07,May,Saturday,Fast
+O70945,FC2097,Pizza Point,Bengaluru,2026-03-25,Biryani,1374.95,71.07,45.94,31,Delivered,3.1,1400.08,Mar,Wednesday,Standard
+O70946,FC2082,Pizza Point,Kolkata,2026-01-28,Healthy,663.11,14.51,42.45,27,Delivered,4.1,635.17,Jan,Wednesday,Fast
+O70947,FC2413,South Kitchen,Bengaluru,2026-01-04,Fast Food,803.02,62.98,103.19,43,Delivered,4.3,762.81,Jan,Sunday,Standard
+O70948,FC2150,Cafe Aroma,Bengaluru,2026-04-11,Fast Food,410.67,74.51,138.12,26,Delivered,2.6,347.06,Apr,Saturday,Fast
+O70949,FC2006,Urban Tadka,Bengaluru,2026-04-08,Biryani,694.88,53.49,150.29,30,Delivered,2.8,598.08,Apr,Wednesday,Fast
+O70950,FC2179,Biryani Hub,Delhi,2026-05-27,Cafe,1380.41,52.06,71.58,23,Delivered,3.6,1360.89,May,Wednesday,Fast
+O70951,FC2205,Wrap Street,Kolkata,2026-06-07,Healthy,745.52,13.15,12.02,64,Delivered,4.0,746.65,Jun,Sunday,Slow
+O70952,FC2281,Pizza Point,Delhi,2026-01-29,Cafe,131.29,69.92,87.12,56,Cancelled,3.6,114.09,Jan,Thursday,Slow
+O70953,FC2153,South Kitchen,Pune,2026-02-26,Indian,430.44,13.25,78.08,29,Delivered,4.1,365.61,Feb,Thursday,Fast
+O70954,FC2416,Urban Tadka,Bengaluru,2026-02-07,Fast Food,1372.42,31.95,35.46,24,Delivered,4.4,1368.91,Feb,Saturday,Fast
+O70955,FC2290,Cafe Aroma,Pune,2026-01-20,Biryani,1386.01,74.81,161.31,62,Delivered,4.9,1299.51,Jan,Tuesday,Slow
+O70956,FC2444,Urban Tadka,Pune,2026-01-01,Biryani,389.43,76.48,175.35,52,Delivered,3.4,290.56,Jan,Thursday,Slow
+O70957,FC2166,Pizza Point,Pune,2026-01-15,Pizza,907.54,79.43,9.31,64,Cancelled,2.9,977.66,Jan,Thursday,Slow
+O70958,FC2294,Green Bowl,Bengaluru,2026-04-05,Biryani,218.44,43.35,143.23,27,Cancelled,3.2,118.56,Apr,Sunday,Fast
+O70959,FC2165,Pizza Point,Bengaluru,2026-01-28,Indian,859.13,22.42,116.23,36,Delivered,2.9,765.32,Jan,Wednesday,Standard
+O70960,FC2315,Urban Tadka,Bengaluru,2026-02-05,Fast Food,281.18,44.16,47.06,24,Delivered,3.5,278.28,Feb,Thursday,Fast
+O70961,FC2336,South Kitchen,Delhi,2026-01-22,Cafe,1167.89,17.16,114.33,40,Delivered,4.7,1070.72,Jan,Thursday,Standard
+O70962,FC2145,Spice Garden,Pune,2026-05-11,Healthy,1322.66,71.08,23.16,26,Delivered,3.4,1370.58,May,Monday,Fast
+O70963,FC2422,Wrap Street,Kolkata,2026-04-25,Fast Food,341.42,49.24,12.49,18,Delivered,2.9,378.17,Apr,Saturday,Fast
+O70964,FC2386,Spice Garden,Pune,2026-06-23,Cafe,712.27,38.32,178.83,44,Cancelled,3.8,571.76,Jun,Tuesday,Standard
+O70965,FC2403,Pizza Point,Pune,2026-01-21,Indian,250.62,15.57,114.55,68,Delivered,5.0,151.64,Jan,Wednesday,Slow
+O70966,FC2099,Wrap Street,Pune,2026-02-07,Indian,554.1,38.37,45.58,51,Delivered,3.0,546.89,Feb,Saturday,Slow
+O70967,FC2324,Urban Tadka,Delhi,2026-03-24,Pizza,203.33,70.63,81.01,57,Delivered,4.4,192.95,Mar,Tuesday,Slow
+O70968,FC2048,Spice Garden,Ranchi,2026-04-27,Indian,458.62,59.24,171.02,60,Delivered,4.6,346.84,Apr,Monday,Slow
+O70969,FC2048,South Kitchen,Delhi,2026-01-24,Biryani,1387.49,15.77,78.97,68,Delivered,3.5,1324.29,Jan,Saturday,Slow
+O70970,FC2438,Spice Garden,Pune,2026-02-08,Biryani,177.09,21.19,162.08,24,Delivered,4.0,36.2,Feb,Sunday,Fast
+O70971,FC2069,Wrap Street,Pune,2026-03-17,Biryani,1219.48,37.46,156.39,31,Delivered,3.6,1100.55,Mar,Tuesday,Standard
+O70972,FC2389,Green Bowl,Bengaluru,2026-01-04,Indian,219.14,17.1,61.95,50,Refunded,3.2,174.29,Jan,Sunday,Slow
+O70973,FC2194,Cafe Aroma,Pune,2026-03-13,Fast Food,797.12,75.38,125.28,60,Delivered,3.6,747.22,Mar,Friday,Slow
+O70974,FC2137,Urban Tadka,Ranchi,2026-05-17,Fast Food,698.71,55.66,118.89,58,Delivered,2.7,635.48,May,Sunday,Slow
+O70975,FC2034,Urban Tadka,Bengaluru,2026-04-05,Biryani,1312.39,16.64,138.82,55,Delivered,4.3,1190.21,Apr,Sunday,Slow
+O70976,FC2304,Wrap Street,Pune,2026-03-20,Indian,374.78,65.16,65.87,34,Delivered,4.6,374.07,Mar,Friday,Standard
+O70977,FC2325,Cafe Aroma,Bengaluru,2026-03-29,Healthy,349.99,35.79,9.4,36,Delivered,3.3,376.38,Mar,Sunday,Standard
+O70978,FC2211,Wrap Street,Pune,2026-06-20,Cafe,1078.35,27.14,30.79,22,Delivered,3.9,1074.7,Jun,Saturday,Fast
+O70979,FC2365,Pizza Point,Delhi,2026-04-04,Cafe,1048.92,49.9,110.98,34,Delivered,3.1,987.84,Apr,Saturday,Standard
+O70980,FC2146,Green Bowl,Bengaluru,2026-04-07,Pizza,1014.95,10.94,139.52,26,Delivered,2.8,886.37,Apr,Tuesday,Fast
+O70981,FC2249,Biryani Hub,Bengaluru,2026-06-17,Cafe,153.44,42.58,136.09,66,Delivered,4.2,59.93,Jun,Wednesday,Slow
+O70982,FC2130,Green Bowl,Pune,2026-01-29,Fast Food,452.75,69.07,105.06,22,Delivered,2.8,416.76,Jan,Thursday,Fast
+O70983,FC2263,Urban Tadka,Patna,2026-01-18,Biryani,1195.07,74.96,15.26,36,Delivered,4.5,1254.77,Jan,Sunday,Standard
+O70984,FC2062,Green Bowl,Patna,2026-03-22,Healthy,889.1,33.98,3.11,64,Delivered,3.2,919.97,Mar,Sunday,Slow
+O70985,FC2215,Biryani Hub,Delhi,2026-02-27,Biryani,890.81,54.97,140.79,67,Delivered,4.5,804.99,Feb,Friday,Slow
+O70986,FC2248,Spice Garden,Patna,2026-02-06,Indian,498.77,25.88,98.89,37,Cancelled,3.4,425.76,Feb,Friday,Standard
+O70987,FC2251,Pizza Point,Delhi,2026-01-22,Biryani,453.02,49.21,140.89,42,Delivered,3.4,361.34,Jan,Thursday,Standard
+O70988,FC2201,Pizza Point,Delhi,2026-06-08,Indian,1331.59,27.78,29.3,45,Delivered,4.4,1330.07,Jun,Monday,Standard
+O70989,FC2290,Spice Garden,Patna,2026-04-21,Indian,1051.53,49.99,73.34,60,Delivered,3.8,1028.18,Apr,Tuesday,Slow
+O70990,FC2231,Spice Garden,Delhi,2026-05-05,Biryani,282.39,22.02,165.45,57,Delivered,3.0,138.96,May,Tuesday,Slow
+O70991,FC2128,Green Bowl,Bengaluru,2026-01-22,Biryani,1320.26,75.89,30.89,45,Delivered,4.6,1365.26,Jan,Thursday,Standard
+O70992,FC2097,Spice Garden,Pune,2026-03-03,Fast Food,865.43,72.08,11.07,37,Delivered,3.4,926.44,Mar,Tuesday,Standard
+O70993,FC2292,Pizza Point,Patna,2026-04-22,Biryani,546.7,33.58,117.62,37,Delivered,2.8,462.66,Apr,Wednesday,Standard
+O70994,FC2423,Biryani Hub,Kolkata,2026-04-06,Fast Food,628.34,64.37,107.02,51,Delivered,3.5,585.69,Apr,Monday,Slow
+O70995,FC2339,Cafe Aroma,Delhi,2026-05-06,Cafe,1048.52,16.69,171.37,61,Delivered,3.9,893.84,May,Wednesday,Slow
+O70996,FC2288,Spice Garden,Pune,2026-05-01,Healthy,601.63,61.83,163.16,21,Delivered,4.0,500.3,May,Friday,Fast
+O70997,FC2415,Green Bowl,Ranchi,2026-03-16,Fast Food,860.79,29.77,134.9,57,Delivered,4.6,755.66,Mar,Monday,Slow
+O70998,FC2405,Spice Garden,Patna,2026-05-21,Healthy,1029.44,19.49,3.45,43,Delivered,3.9,1045.48,May,Thursday,Standard
+O70999,FC2228,Green Bowl,Delhi,2026-02-16,Biryani,370.08,57.47,86.47,25,Delivered,3.1,341.08,Feb,Monday,Fast
+O71000,FC2050,Green Bowl,Delhi,2026-01-15,Indian,1328.63,42.89,161.3,23,Delivered,3.2,1210.22,Jan,Thursday,Fast
+O71001,FC2286,Cafe Aroma,Delhi,2026-06-14,Pizza,575.9,47.11,78.06,35,Delivered,2.8,544.95,Jun,Sunday,Standard
+O71002,FC2281,Green Bowl,Ranchi,2026-01-05,Biryani,656.8,46.44,173.19,30,Delivered,4.3,530.05,Jan,Monday,Fast
+O71003,FC2125,Wrap Street,Delhi,2026-02-21,Pizza,1014.1,14.16,117.45,23,Delivered,2.8,910.81,Feb,Saturday,Fast
+O71004,FC2383,Urban Tadka,Pune,2026-01-21,Biryani,899.24,13.6,19.7,33,Delivered,4.0,893.14,Jan,Wednesday,Standard
+O71005,FC2392,Spice Garden,Pune,2026-02-11,Indian,683.35,52.08,91.67,61,Delivered,4.0,643.76,Feb,Wednesday,Slow
+O71006,FC2149,Spice Garden,Patna,2026-03-13,Pizza,951.67,53.67,125.21,55,Delivered,4.5,880.13,Mar,Friday,Slow
+O71007,FC2215,Pizza Point,Delhi,2026-01-24,Biryani,1275.62,13.3,11.77,28,Delivered,2.7,1277.15,Jan,Saturday,Fast
+O71008,FC2088,Urban Tadka,Bengaluru,2026-03-26,Biryani,1144.36,36.49,62.04,53,Delivered,3.0,1118.81,Mar,Thursday,Slow
+O71009,FC2081,Spice Garden,Bengaluru,2026-06-16,Fast Food,1175.05,52.9,129.07,41,Delivered,4.8,1098.88,Jun,Tuesday,Standard
+O71010,FC2120,Urban Tadka,Pune,2026-01-25,Fast Food,450.76,55.97,28.27,56,Delivered,3.9,478.46,Jan,Sunday,Slow
+O71011,FC2165,Wrap Street,Delhi,2026-06-16,Cafe,656.84,67.98,62.7,30,Delivered,3.6,662.12,Jun,Tuesday,Fast
+O71012,FC2123,Cafe Aroma,Pune,2026-03-16,Indian,828.89,39.45,124.18,21,Delivered,4.4,744.16,Mar,Monday,Fast
+O71013,FC2069,Spice Garden,Kolkata,2026-04-17,Biryani,176.56,48.38,139.6,34,Delivered,4.8,85.34,Apr,Friday,Standard
+O71014,FC2202,Wrap Street,Patna,2026-03-21,Pizza,1105.33,50.5,93.33,69,Delivered,3.2,1062.5,Mar,Saturday,Slow
+O71015,FC2281,Urban Tadka,Pune,2026-02-26,Pizza,534.03,31.84,172.23,46,Delivered,4.8,393.64,Feb,Thursday,Slow
+O71016,FC2147,Green Bowl,Patna,2026-01-20,Pizza,481.72,13.77,166.56,20,Delivered,2.8,328.93,Jan,Tuesday,Fast
+O71017,FC2241,Pizza Point,Delhi,2026-04-17,Healthy,451.89,10.3,85.22,68,Cancelled,4.9,376.97,Apr,Friday,Slow
+O71018,FC2123,Green Bowl,Bengaluru,2026-06-14,Indian,482.73,68.53,28.85,60,Delivered,2.9,522.41,Jun,Sunday,Slow
+O71019,FC2317,Cafe Aroma,Bengaluru,2026-04-04,Biryani,552.66,24.02,139.13,46,Cancelled,3.2,437.55,Apr,Saturday,Slow
+O71020,FC2292,South Kitchen,Bengaluru,2026-04-18,Indian,894.18,54.12,43.77,56,Delivered,2.7,904.53,Apr,Saturday,Slow
+O71021,FC2433,Biryani Hub,Patna,2026-04-26,Biryani,866.96,50.39,151.71,27,Delivered,4.5,765.64,Apr,Sunday,Fast
+O71022,FC2024,South Kitchen,Ranchi,2026-03-11,Biryani,447.31,37.97,105.69,48,Delivered,5.0,379.59,Mar,Wednesday,Slow
+O71023,FC2384,South Kitchen,Kolkata,2026-01-22,Pizza,384.22,68.34,70.94,65,Delivered,3.2,381.62,Jan,Thursday,Slow
+O71024,FC2154,Urban Tadka,Kolkata,2026-04-02,Indian,1177.74,58.89,100.15,40,Cancelled,3.3,1136.48,Apr,Thursday,Standard
+O71025,FC2030,Green Bowl,Kolkata,2026-06-06,Cafe,238.69,11.59,95.91,20,Delivered,3.2,154.37,Jun,Saturday,Fast
+O71026,FC2311,Spice Garden,Bengaluru,2026-02-26,Cafe,776.41,64.37,166.45,57,Delivered,2.9,674.33,Feb,Thursday,Slow
+O71027,FC2078,South Kitchen,Kolkata,2026-06-06,Pizza,786.32,45.49,38.59,55,Delivered,4.5,793.22,Jun,Saturday,Slow
+O71028,FC2080,Green Bowl,Delhi,2026-06-03,Fast Food,854.9,34.29,167.07,56,Delivered,2.7,722.12,Jun,Wednesday,Slow
+O71029,FC2441,South Kitchen,Ranchi,2026-02-14,Pizza,1253.63,60.88,5.64,51,Delivered,4.9,1308.87,Feb,Saturday,Slow
+O71030,FC2100,Biryani Hub,Patna,2026-04-14,Fast Food,918.61,58.02,138.46,25,Delivered,4.8,838.17,Apr,Tuesday,Fast
+O71031,FC2247,Pizza Point,Patna,2026-05-15,Indian,1366.25,31.74,165.54,23,Delivered,2.8,1232.45,May,Friday,Fast
+O71032,FC2091,Urban Tadka,Delhi,2026-03-31,Biryani,1235.33,78.81,70.93,59,Cancelled,3.8,1243.21,Mar,Tuesday,Slow
+O71033,FC2056,Wrap Street,Kolkata,2026-05-06,Indian,394.87,55.41,13.15,62,Delivered,5.0,437.13,May,Wednesday,Slow
+O71034,FC2001,Pizza Point,Patna,2026-06-13,Pizza,428.71,52.4,144.84,22,Cancelled,4.6,336.27,Jun,Saturday,Fast
+O71035,FC2008,Spice Garden,Bengaluru,2026-04-23,Healthy,561.31,14.89,151.72,48,Refunded,4.3,424.48,Apr,Thursday,Slow
+O71036,FC2214,Pizza Point,Patna,2026-05-31,Indian,621.14,29.55,60.53,44,Delivered,2.6,590.16,May,Sunday,Standard
+O71037,FC2196,Wrap Street,Bengaluru,2026-05-25,Healthy,827.83,41.29,93.35,36,Delivered,2.7,775.77,May,Monday,Standard
+O71038,FC2018,Pizza Point,Bengaluru,2026-05-27,Pizza,417.62,54.14,145.7,51,Delivered,4.5,326.06,May,Wednesday,Slow
+O71039,FC2158,Wrap Street,Ranchi,2026-06-03,Indian,404.6,45.89,34.57,65,Delivered,3.4,415.92,Jun,Wednesday,Slow
+O71040,FC2123,Green Bowl,Delhi,2026-02-10,Fast Food,608.18,63.41,113.22,60,Refunded,4.2,558.37,Feb,Tuesday,Slow
+O71041,FC2258,Cafe Aroma,Ranchi,2026-01-04,Fast Food,980.19,28.38,77.51,25,Cancelled,4.3,931.06,Jan,Sunday,Fast
+O71042,FC2448,South Kitchen,Kolkata,2026-01-28,Fast Food,1000.8,59.15,31.39,42,Cancelled,3.6,1028.56,Jan,Wednesday,Standard
+O71043,FC2312,Spice Garden,Pune,2026-02-14,Indian,1369.43,67.16,149.66,66,Delivered,2.9,1286.93,Feb,Saturday,Slow
+O71044,FC2414,Biryani Hub,Kolkata,2026-05-05,Healthy,379.09,63.55,58.44,30,Delivered,3.5,384.2,May,Tuesday,Fast
+O71045,FC2087,Green Bowl,Kolkata,2026-04-02,Pizza,622.86,63.96,168.2,62,Delivered,4.7,518.62,Apr,Thursday,Slow
+O71046,FC2097,Urban Tadka,Patna,2026-03-26,Pizza,1354.79,72.2,102.41,43,Cancelled,3.3,1324.58,Mar,Thursday,Standard
+O71047,FC2338,Biryani Hub,Pune,2026-01-02,Healthy,1003.21,15.89,92.61,45,Delivered,2.7,926.49,Jan,Friday,Standard
+O71048,FC2140,Spice Garden,Ranchi,2026-05-04,Biryani,878.12,58.8,76.2,31,Delivered,4.9,860.72,May,Monday,Standard
+O71049,FC2382,South Kitchen,Kolkata,2026-03-07,Healthy,810.75,77.81,72.12,65,Delivered,4.2,816.44,Mar,Saturday,Slow
+O71050,FC2209,Cafe Aroma,Pune,2026-05-17,Pizza,216.65,50.16,147.23,45,Delivered,3.9,119.58,May,Sunday,Standard
+O71051,FC2091,Spice Garden,Pune,2026-01-21,Fast Food,1263.52,25.21,121.95,47,Delivered,4.6,1166.78,Jan,Wednesday,Slow
+O71052,FC2380,Green Bowl,Kolkata,2026-02-23,Fast Food,920.65,79.91,139.26,42,Delivered,3.5,861.3,Feb,Monday,Standard
+O71053,FC2248,South Kitchen,Kolkata,2026-01-10,Pizza,851.73,22.23,75.8,22,Delivered,5.0,798.16,Jan,Saturday,Fast
+O71054,FC2362,Spice Garden,Kolkata,2026-02-21,Pizza,810.56,33.49,47.06,58,Delivered,4.6,796.99,Feb,Saturday,Slow
+O71055,FC2204,Green Bowl,Ranchi,2026-06-16,Biryani,621.65,22.04,15.64,35,Delivered,3.2,628.05,Jun,Tuesday,Standard
+O71056,FC2057,Pizza Point,Ranchi,2026-03-30,Healthy,445.97,42.52,139.8,30,Delivered,3.4,348.69,Mar,Monday,Fast
+O71057,FC2307,Spice Garden,Kolkata,2026-03-21,Fast Food,1086.81,39.32,74.75,58,Delivered,3.2,1051.38,Mar,Saturday,Slow
+O71058,FC2057,Cafe Aroma,Patna,2026-02-19,Healthy,772.25,44.39,91.66,28,Delivered,4.1,724.98,Feb,Thursday,Fast
+O71059,FC2299,Green Bowl,Delhi,2026-02-17,Indian,163.44,74.96,84.48,53,Delivered,4.1,153.92,Feb,Tuesday,Slow
+O71060,FC2188,Cafe Aroma,Ranchi,2026-05-01,Indian,630.84,43.48,77.6,42,Delivered,3.8,596.72,May,Friday,Standard
+O71061,FC2357,Biryani Hub,Bengaluru,2026-06-27,Indian,1308.61,46.02,123.1,59,Delivered,4.9,1231.53,Jun,Saturday,Slow
+O71062,FC2392,Wrap Street,Pune,2026-05-15,Healthy,598.59,72.07,109.57,20,Delivered,3.7,561.09,May,Friday,Fast
+O71063,FC2184,Wrap Street,Kolkata,2026-05-13,Pizza,648.94,67.24,174.97,58,Delivered,4.5,541.21,May,Wednesday,Slow
+O71064,FC2397,Biryani Hub,Bengaluru,2026-03-26,Fast Food,918.67,26.78,25.0,29,Delivered,4.1,920.45,Mar,Thursday,Fast
+O71065,FC2050,Pizza Point,Bengaluru,2026-01-18,Fast Food,1146.14,10.9,103.23,63,Delivered,3.8,1053.81,Jan,Sunday,Slow
+O71066,FC2049,Green Bowl,Bengaluru,2026-05-11,Indian,975.63,54.06,11.38,36,Delivered,2.6,1018.31,May,Monday,Standard
+O71067,FC2448,Cafe Aroma,Delhi,2026-05-26,Fast Food,1208.07,69.14,145.43,18,Delivered,4.1,1131.78,May,Tuesday,Fast
+O71068,FC2259,Green Bowl,Bengaluru,2026-04-02,Biryani,265.88,48.7,110.94,43,Delivered,4.1,203.64,Apr,Thursday,Standard
+O71069,FC2203,Biryani Hub,Kolkata,2026-01-17,Pizza,1303.48,24.78,77.11,20,Delivered,2.8,1251.15,Jan,Saturday,Fast
+O71070,FC2071,Urban Tadka,Patna,2026-05-09,Healthy,1277.02,61.89,144.4,32,Delivered,4.5,1194.51,May,Saturday,Standard
+O71071,FC2131,Wrap Street,Delhi,2026-06-15,Healthy,784.51,56.87,81.9,55,Delivered,3.7,759.48,Jun,Monday,Slow
+O71072,FC2309,South Kitchen,Bengaluru,2026-02-10,Pizza,919.67,49.55,41.0,47,Delivered,3.3,928.22,Feb,Tuesday,Slow
+O71073,FC2370,Pizza Point,Bengaluru,2026-01-29,Fast Food,392.4,70.43,85.05,54,Delivered,4.6,377.78,Jan,Thursday,Slow
+O71074,FC2413,Biryani Hub,Ranchi,2026-05-13,Indian,693.37,64.9,12.75,63,Delivered,3.4,745.52,May,Wednesday,Slow
+O71075,FC2184,Green Bowl,Patna,2026-03-01,Indian,379.46,56.76,161.61,42,Delivered,4.1,274.61,Mar,Sunday,Standard
+O71076,FC2205,Urban Tadka,Bengaluru,2026-05-09,Pizza,148.13,56.53,131.57,46,Delivered,4.0,73.09,May,Saturday,Slow
+O71077,FC2074,Cafe Aroma,Pune,2026-05-07,Indian,1375.56,56.35,136.86,21,Delivered,2.6,1295.05,May,Thursday,Fast
+O71078,FC2038,Wrap Street,Pune,2026-02-17,Indian,451.71,46.76,157.41,32,Delivered,3.6,341.06,Feb,Tuesday,Standard
+O71079,FC2198,Cafe Aroma,Kolkata,2026-01-08,Healthy,879.18,42.47,142.48,55,Delivered,3.1,779.17,Jan,Thursday,Slow
+O71080,FC2261,Pizza Point,Pune,2026-04-11,Healthy,504.32,59.67,77.73,21,Cancelled,3.0,486.26,Apr,Saturday,Fast
+O71081,FC2047,Pizza Point,Bengaluru,2026-03-15,Indian,594.4,52.73,21.35,36,Delivered,4.1,625.78,Mar,Sunday,Standard
+O71082,FC2184,Spice Garden,Patna,2026-06-03,Cafe,629.13,44.3,67.21,25,Delivered,2.5,606.22,Jun,Wednesday,Fast
+O71083,FC2289,South Kitchen,Delhi,2026-03-06,Fast Food,548.86,18.87,168.14,62,Delivered,4.9,399.59,Mar,Friday,Slow
+O71084,FC2365,Pizza Point,Pune,2026-02-14,Cafe,935.87,59.14,170.84,47,Delivered,3.5,824.17,Feb,Saturday,Slow
+O71085,FC2423,Wrap Street,Delhi,2026-06-04,Biryani,1350.0,55.22,138.22,51,Delivered,3.2,1267.0,Jun,Thursday,Slow
+O71086,FC2154,Cafe Aroma,Pune,2026-05-13,Fast Food,668.65,33.96,36.8,53,Delivered,4.8,665.81,May,Wednesday,Slow
+O71087,FC2177,Urban Tadka,Ranchi,2026-04-22,Healthy,1365.86,34.94,35.0,29,Delivered,3.7,1365.8,Apr,Wednesday,Fast
+O71088,FC2394,Wrap Street,Ranchi,2026-06-21,Healthy,974.78,27.27,158.36,20,Cancelled,4.0,843.69,Jun,Sunday,Fast
+O71089,FC2312,Urban Tadka,Patna,2026-05-21,Indian,897.13,77.33,25.54,38,Cancelled,4.2,948.92,May,Thursday,Standard
+O71090,FC2124,Green Bowl,Patna,2026-06-05,Cafe,423.49,70.21,105.14,27,Delivered,4.7,388.56,Jun,Friday,Fast
+O71091,FC2309,Green Bowl,Bengaluru,2026-05-24,Indian,200.54,49.27,68.09,34,Refunded,2.8,181.72,May,Sunday,Standard
+O71092,FC2071,Wrap Street,Bengaluru,2026-03-14,Biryani,1210.48,38.12,54.36,34,Cancelled,2.7,1194.24,Mar,Saturday,Standard
+O71093,FC2203,South Kitchen,Bengaluru,2026-01-12,Cafe,854.7,61.58,121.93,58,Delivered,5.0,794.35,Jan,Monday,Slow
+O71094,FC2138,Wrap Street,Patna,2026-04-20,Pizza,650.45,46.94,172.72,34,Delivered,2.5,524.67,Apr,Monday,Standard
+O71095,FC2447,Biryani Hub,Bengaluru,2026-05-18,Biryani,1159.32,78.31,139.97,25,Delivered,4.3,1097.66,May,Monday,Fast
+O71096,FC2016,Cafe Aroma,Ranchi,2026-06-28,Pizza,517.54,13.86,87.51,67,Delivered,4.0,443.89,Jun,Sunday,Slow
+O71097,FC2386,Cafe Aroma,Delhi,2026-05-03,Healthy,1123.03,12.4,79.33,20,Delivered,3.9,1056.1,May,Sunday,Fast
+O71098,FC2127,Cafe Aroma,Ranchi,2026-04-13,Biryani,539.79,49.8,163.38,28,Delivered,4.5,426.21,Apr,Monday,Fast
+O71099,FC2017,Green Bowl,Ranchi,2026-04-14,Pizza,1298.73,24.23,104.06,36,Delivered,5.0,1218.9,Apr,Tuesday,Standard
+O71100,FC2298,Green Bowl,Ranchi,2026-01-21,Cafe,463.0,52.3,89.4,21,Delivered,2.6,425.9,Jan,Wednesday,Fast
+O71101,FC2306,Wrap Street,Ranchi,2026-01-02,Healthy,296.07,64.7,122.91,64,Delivered,4.0,237.86,Jan,Friday,Slow
+O71102,FC2065,Cafe Aroma,Delhi,2026-01-09,Healthy,1013.56,19.67,42.69,36,Delivered,4.3,990.54,Jan,Friday,Standard
+O71103,FC2018,Wrap Street,Bengaluru,2026-06-12,Cafe,328.44,40.84,11.47,58,Cancelled,3.3,357.81,Jun,Friday,Slow
+O71104,FC2051,Biryani Hub,Bengaluru,2026-05-23,Pizza,1335.18,58.21,153.92,24,Refunded,4.7,1239.47,May,Saturday,Fast
+O71105,FC2184,Wrap Street,Delhi,2026-02-16,Healthy,959.11,68.37,109.31,45,Delivered,3.6,918.17,Feb,Monday,Standard
+O71106,FC2060,South Kitchen,Patna,2026-03-18,Fast Food,415.5,44.74,29.68,24,Delivered,2.9,430.56,Mar,Wednesday,Fast
+O71107,FC2317,South Kitchen,Ranchi,2026-03-29,Healthy,387.29,24.43,53.65,30,Delivered,4.6,358.07,Mar,Sunday,Fast
+O71108,FC2035,Urban Tadka,Pune,2026-02-14,Indian,1302.56,51.01,178.19,39,Delivered,4.9,1175.38,Feb,Saturday,Standard
+O71109,FC2356,Biryani Hub,Kolkata,2026-03-18,Pizza,898.06,41.82,114.2,62,Refunded,2.7,825.68,Mar,Wednesday,Slow
+O71110,FC2394,South Kitchen,Patna,2026-03-04,Fast Food,1263.98,64.03,114.5,33,Delivered,4.4,1213.51,Mar,Wednesday,Standard
+O71111,FC2323,Cafe Aroma,Patna,2026-05-06,Cafe,261.09,48.89,12.99,57,Delivered,3.0,296.99,May,Wednesday,Slow
+O71112,FC2425,Wrap Street,Patna,2026-05-17,Cafe,1304.5,29.56,174.42,22,Delivered,2.5,1159.64,May,Sunday,Fast
+O71113,FC2423,Pizza Point,Patna,2026-01-18,Pizza,785.66,62.81,160.7,31,Delivered,3.2,687.77,Jan,Sunday,Standard
+O71114,FC2021,Pizza Point,Patna,2026-03-25,Fast Food,975.58,46.24,98.6,49,Delivered,4.6,923.22,Mar,Wednesday,Slow
+O71115,FC2154,Wrap Street,Delhi,2026-06-28,Healthy,597.28,22.43,55.69,42,Delivered,2.9,564.02,Jun,Sunday,Standard
+O71116,FC2343,Wrap Street,Pune,2026-06-06,Cafe,195.7,49.42,125.65,44,Delivered,2.8,119.47,Jun,Saturday,Standard
+O71117,FC2153,Urban Tadka,Pune,2026-05-23,Fast Food,1346.2,76.38,150.01,53,Delivered,4.3,1272.57,May,Saturday,Slow
+O71118,FC2332,Green Bowl,Kolkata,2026-05-13,Pizza,1393.09,59.39,141.5,22,Delivered,3.5,1310.98,May,Wednesday,Fast
+O71119,FC2349,Wrap Street,Delhi,2026-01-01,Fast Food,586.62,30.92,175.87,54,Delivered,2.9,441.67,Jan,Thursday,Slow
+O71120,FC2449,Urban Tadka,Delhi,2026-06-25,Biryani,1328.15,59.76,114.63,62,Delivered,3.1,1273.28,Jun,Thursday,Slow
+O71121,FC2149,Cafe Aroma,Delhi,2026-05-13,Cafe,334.69,29.78,57.82,57,Delivered,4.5,306.65,May,Wednesday,Slow
+O71122,FC2157,Spice Garden,Ranchi,2026-06-09,Cafe,318.0,47.99,89.63,32,Delivered,4.1,276.36,Jun,Tuesday,Standard
+O71123,FC2011,Urban Tadka,Delhi,2026-06-13,Pizza,213.58,46.86,146.94,36,Delivered,4.4,113.5,Jun,Saturday,Standard
+O71124,FC2129,Cafe Aroma,Patna,2026-02-15,Cafe,620.82,27.32,47.76,67,Delivered,2.7,600.38,Feb,Sunday,Slow
+O71125,FC2127,Biryani Hub,Delhi,2026-01-03,Pizza,186.95,34.35,41.65,59,Delivered,3.6,179.65,Jan,Saturday,Slow
+O71126,FC2204,Biryani Hub,Ranchi,2026-04-29,Pizza,625.16,75.95,130.47,66,Delivered,4.5,570.64,Apr,Wednesday,Slow
+O71127,FC2190,Cafe Aroma,Pune,2026-03-24,Indian,297.14,27.54,80.0,65,Delivered,3.2,244.68,Mar,Tuesday,Slow
+O71128,FC2386,Pizza Point,Kolkata,2026-01-04,Pizza,1055.08,66.07,146.98,40,Delivered,2.9,974.17,Jan,Sunday,Standard
+O71129,FC2349,Biryani Hub,Kolkata,2026-02-18,Fast Food,1186.7,56.72,25.86,24,Delivered,3.5,1217.56,Feb,Wednesday,Fast
+O71130,FC2328,Biryani Hub,Ranchi,2026-06-28,Pizza,1000.4,47.28,60.43,29,Delivered,3.3,987.25,Jun,Sunday,Fast
+O71131,FC2003,South Kitchen,Ranchi,2026-03-07,Healthy,376.63,19.63,48.26,33,Delivered,3.0,348.0,Mar,Saturday,Standard
+O71132,FC2213,Pizza Point,Kolkata,2026-02-16,Healthy,1101.57,24.32,125.62,61,Delivered,4.9,1000.27,Feb,Monday,Slow
+O71133,FC2329,South Kitchen,Kolkata,2026-04-28,Cafe,439.36,22.53,136.68,32,Delivered,3.7,325.21,Apr,Tuesday,Standard
+O71134,FC2111,Green Bowl,Bengaluru,2026-04-30,Biryani,1092.15,51.08,82.08,36,Delivered,4.0,1061.15,Apr,Thursday,Standard
+O71135,FC2192,Biryani Hub,Patna,2026-03-01,Biryani,846.27,78.14,86.05,62,Delivered,2.8,838.36,Mar,Sunday,Slow
+O71136,FC2328,Cafe Aroma,Bengaluru,2026-06-02,Fast Food,589.39,71.41,23.77,26,Delivered,4.0,637.03,Jun,Tuesday,Fast
+O71137,FC2358,Green Bowl,Bengaluru,2026-04-15,Healthy,226.87,11.77,126.33,52,Delivered,3.9,112.31,Apr,Wednesday,Slow
+O71138,FC2385,South Kitchen,Kolkata,2026-01-29,Cafe,1179.21,29.16,178.62,46,Delivered,4.8,1029.75,Jan,Thursday,Slow
+O71139,FC2194,Wrap Street,Bengaluru,2026-02-28,Fast Food,1322.76,21.01,140.03,69,Delivered,3.5,1203.74,Feb,Saturday,Slow
+O71140,FC2180,Cafe Aroma,Ranchi,2026-06-02,Cafe,972.37,78.3,40.16,43,Delivered,4.5,1010.51,Jun,Tuesday,Standard
+O71141,FC2173,Wrap Street,Pune,2026-01-17,Indian,1354.61,26.49,112.16,45,Delivered,3.3,1268.94,Jan,Saturday,Standard
+O71142,FC2301,Biryani Hub,Pune,2026-01-03,Pizza,1315.66,24.09,53.09,62,Delivered,3.9,1286.66,Jan,Saturday,Slow
+O71143,FC2189,Pizza Point,Patna,2026-04-29,Biryani,369.1,53.46,5.43,69,Delivered,4.8,417.13,Apr,Wednesday,Slow
+O71144,FC2181,Wrap Street,Ranchi,2026-03-21,Healthy,1055.95,48.93,32.37,55,Delivered,4.1,1072.51,Mar,Saturday,Slow
+O71145,FC2076,South Kitchen,Ranchi,2026-02-15,Pizza,567.11,25.81,18.47,54,Delivered,4.3,574.45,Feb,Sunday,Slow
+O71146,FC2216,Urban Tadka,Kolkata,2026-03-26,Healthy,744.02,56.93,35.27,63,Delivered,4.7,765.68,Mar,Thursday,Slow
+O71147,FC2107,Pizza Point,Delhi,2026-02-03,Indian,320.92,16.79,143.21,68,Delivered,4.8,194.5,Feb,Tuesday,Slow
+O71148,FC2237,Pizza Point,Bengaluru,2026-03-09,Pizza,1367.72,11.36,52.71,56,Delivered,3.0,1326.37,Mar,Monday,Slow
+O71149,FC2400,Cafe Aroma,Kolkata,2026-02-12,Cafe,1049.46,15.77,136.27,33,Delivered,3.0,928.96,Feb,Thursday,Standard
+O71150,FC2350,Spice Garden,Ranchi,2026-04-16,Indian,461.64,35.54,170.8,51,Delivered,3.9,326.38,Apr,Thursday,Slow
+O71151,FC2216,South Kitchen,Patna,2026-05-02,Fast Food,595.48,78.25,103.37,30,Delivered,5.0,570.36,May,Saturday,Fast
+O71152,FC2440,Biryani Hub,Pune,2026-06-14,Healthy,660.78,48.31,87.37,44,Delivered,3.7,621.72,Jun,Sunday,Standard
+O71153,FC2442,Spice Garden,Bengaluru,2026-01-13,Cafe,1076.84,62.83,135.02,41,Delivered,3.3,1004.65,Jan,Tuesday,Standard
+O71154,FC2200,Biryani Hub,Ranchi,2026-02-28,Pizza,1304.89,32.5,17.48,69,Refunded,3.8,1319.91,Feb,Saturday,Slow
+O71155,FC2344,Cafe Aroma,Pune,2026-02-17,Cafe,531.44,60.35,77.08,46,Delivered,2.7,514.71,Feb,Tuesday,Slow
+O71156,FC2155,South Kitchen,Ranchi,2026-04-15,Biryani,724.8,77.63,89.79,67,Delivered,2.9,712.64,Apr,Wednesday,Slow
+O71157,FC2396,Biryani Hub,Pune,2026-04-06,Fast Food,879.31,35.04,149.59,60,Delivered,2.9,764.76,Apr,Monday,Slow
+O71158,FC2169,Pizza Point,Pune,2026-06-07,Indian,623.48,79.93,146.56,62,Delivered,2.6,556.85,Jun,Sunday,Slow
+O71159,FC2117,Urban Tadka,Pune,2026-06-15,Cafe,765.35,54.69,152.69,26,Delivered,4.3,667.35,Jun,Monday,Fast
+O71160,FC2061,Spice Garden,Delhi,2026-05-20,Pizza,255.31,62.4,125.62,58,Delivered,3.3,192.09,May,Wednesday,Slow
+O71161,FC2380,Pizza Point,Patna,2026-02-05,Healthy,334.62,27.65,95.5,31,Delivered,2.9,266.77,Feb,Thursday,Standard
+O71162,FC2134,South Kitchen,Kolkata,2026-01-08,Indian,633.41,55.02,149.02,48,Delivered,3.8,539.41,Jan,Thursday,Slow
+O71163,FC2366,Spice Garden,Bengaluru,2026-06-11,Fast Food,1291.12,45.77,157.19,43,Delivered,3.3,1179.7,Jun,Thursday,Standard
+O71164,FC2039,Wrap Street,Bengaluru,2026-06-19,Biryani,567.18,76.95,86.49,31,Cancelled,3.5,557.64,Jun,Friday,Standard
+O71165,FC2226,Biryani Hub,Ranchi,2026-02-15,Fast Food,439.73,73.33,177.42,69,Delivered,3.3,335.64,Feb,Sunday,Slow
+O71166,FC2193,Pizza Point,Bengaluru,2026-01-09,Biryani,1070.86,37.77,157.47,63,Delivered,2.5,951.16,Jan,Friday,Slow
+O71167,FC2198,Wrap Street,Bengaluru,2026-05-03,Indian,1334.89,76.28,91.88,47,Delivered,4.2,1319.29,May,Sunday,Slow
+O71168,FC2076,Urban Tadka,Patna,2026-04-16,Healthy,707.68,71.94,12.47,18,Delivered,2.8,767.15,Apr,Thursday,Fast
+O71169,FC2034,Wrap Street,Pune,2026-06-09,Healthy,131.01,51.33,40.41,27,Delivered,3.0,141.93,Jun,Tuesday,Fast
+O71170,FC2156,Pizza Point,Ranchi,2026-04-14,Indian,1000.83,15.75,139.75,29,Delivered,3.0,876.83,Apr,Tuesday,Fast
+O71171,FC2212,Green Bowl,Pune,2026-05-17,Fast Food,651.28,21.26,20.01,68,Cancelled,3.3,652.53,May,Sunday,Slow
+O71172,FC2358,Green Bowl,Kolkata,2026-05-22,Fast Food,982.27,15.38,84.56,38,Delivered,2.9,913.09,May,Friday,Standard
+O71173,FC2209,Wrap Street,Bengaluru,2026-01-02,Biryani,475.48,17.56,108.87,20,Delivered,3.4,384.17,Jan,Friday,Fast
+O71174,FC2111,Pizza Point,Ranchi,2026-01-27,Biryani,123.08,78.39,158.1,48,Delivered,3.1,43.37,Jan,Tuesday,Slow
+O71175,FC2119,Wrap Street,Bengaluru,2026-05-21,Cafe,560.96,24.85,152.48,67,Delivered,2.7,433.33,May,Thursday,Slow
+O71176,FC2276,Pizza Point,Bengaluru,2026-02-02,Cafe,1022.13,58.36,137.57,47,Delivered,4.7,942.92,Feb,Monday,Slow
+O71177,FC2197,Pizza Point,Bengaluru,2026-02-07,Indian,623.19,54.56,73.38,41,Delivered,3.3,604.37,Feb,Saturday,Standard
+O71178,FC2406,South Kitchen,Patna,2026-05-16,Biryani,400.54,54.18,25.6,27,Delivered,2.7,429.12,May,Saturday,Fast
+O71179,FC2198,South Kitchen,Bengaluru,2026-02-06,Cafe,713.93,24.47,120.54,63,Cancelled,3.8,617.86,Feb,Friday,Slow
+O71180,FC2256,Pizza Point,Patna,2026-01-27,Cafe,1083.01,50.55,32.63,23,Delivered,2.8,1100.93,Jan,Tuesday,Fast
+O71181,FC2029,Urban Tadka,Bengaluru,2026-01-03,Biryani,272.87,53.79,101.04,66,Delivered,4.4,225.62,Jan,Saturday,Slow
+O71182,FC2088,Green Bowl,Bengaluru,2026-03-26,Fast Food,1005.44,49.93,176.52,29,Delivered,2.7,878.85,Mar,Thursday,Fast
+O71183,FC2383,Biryani Hub,Bengaluru,2026-04-25,Biryani,974.2,23.03,99.06,25,Delivered,3.7,898.17,Apr,Saturday,Fast
+O71184,FC2156,Spice Garden,Pune,2026-05-12,Healthy,594.54,60.61,116.2,36,Delivered,4.9,538.95,May,Tuesday,Standard
+O71185,FC2190,Spice Garden,Kolkata,2026-06-13,Healthy,1362.03,15.13,121.96,18,Delivered,2.9,1255.2,Jun,Saturday,Fast
+O71186,FC2266,Wrap Street,Pune,2026-04-28,Cafe,1265.22,51.38,149.47,18,Delivered,3.0,1167.13,Apr,Tuesday,Fast
+O71187,FC2027,Spice Garden,Pune,2026-05-17,Fast Food,524.69,40.54,78.3,27,Delivered,4.0,486.93,May,Sunday,Fast
+O71188,FC2228,Green Bowl,Kolkata,2026-02-07,Pizza,159.8,27.52,89.55,54,Delivered,4.9,97.77,Feb,Saturday,Slow
+O71189,FC2156,Cafe Aroma,Patna,2026-03-03,Pizza,514.63,66.52,31.67,60,Delivered,3.5,549.48,Mar,Tuesday,Slow
+O71190,FC2067,Pizza Point,Patna,2026-02-24,Biryani,382.04,22.31,110.64,30,Delivered,4.1,293.71,Feb,Tuesday,Fast
+O71191,FC2189,Green Bowl,Bengaluru,2026-01-12,Cafe,820.48,75.31,53.24,51,Delivered,2.9,842.55,Jan,Monday,Slow
+O71192,FC2202,Spice Garden,Delhi,2026-06-24,Healthy,1295.99,71.92,91.37,36,Delivered,4.1,1276.54,Jun,Wednesday,Standard
+O71193,FC2084,Cafe Aroma,Pune,2026-02-13,Biryani,1234.03,35.24,137.98,40,Delivered,3.1,1131.29,Feb,Friday,Standard
+O71194,FC2245,South Kitchen,Ranchi,2026-03-22,Indian,511.46,31.36,3.16,35,Delivered,4.0,539.66,Mar,Sunday,Standard
+O71195,FC2336,Cafe Aroma,Ranchi,2026-03-06,Pizza,668.6,19.62,101.5,64,Delivered,2.7,586.72,Mar,Friday,Slow
+O71196,FC2121,Cafe Aroma,Pune,2026-01-09,Fast Food,166.77,74.14,31.22,44,Delivered,3.8,209.69,Jan,Friday,Standard
+O71197,FC2435,Pizza Point,Pune,2026-06-12,Biryani,816.53,53.93,50.29,44,Delivered,3.1,820.17,Jun,Friday,Standard
+O71198,FC2276,Spice Garden,Patna,2026-02-09,Fast Food,201.11,12.22,6.25,62,Cancelled,4.2,207.08,Feb,Monday,Slow
+O71199,FC2348,Pizza Point,Patna,2026-01-19,Pizza,1321.42,45.77,30.5,52,Delivered,4.4,1336.69,Jan,Monday,Slow
+O71200,FC2032,Urban Tadka,Bengaluru,2026-03-03,Pizza,1229.68,16.01,177.59,25,Delivered,4.6,1068.1,Mar,Tuesday,Fast

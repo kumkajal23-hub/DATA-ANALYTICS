@@ -1,0 +1,37 @@
+POWER BI BUILD CHECKLIST — KAJAL KUMARI
+
+FINTECH DASHBOARD
+1. Load fintech_loan_data.csv.
+2. Check data types: Loan_Amount, EMI, Total_Payable, Amount_Paid, Outstanding_Amount, Interest_Rate.
+3. KPI cards:
+   - Total Loans
+   - Total Loan Amount
+   - Outstanding Amount
+   - Overdue Rate
+4. Charts:
+   - Loan Amount by Loan Type (bar)
+   - Outstanding Amount by City (bar)
+   - Loan Status distribution (donut)
+   - Credit Risk distribution (column)
+5. Slicers: City, Loan Type, Loan Status, Credit Risk.
+6. Add a table with Loan_ID, Loan_Type, City, Loan_Amount, Outstanding_Amount, Loan_Status.
+
+FOOD DELIVERY DASHBOARD
+1. Load food_delivery_data.csv.
+2. Check data types and Order_Date.
+3. KPI cards:
+   - Total Orders
+   - Net Revenue
+   - Average Order Value
+   - Average Delivery Time
+   - Cancellation Rate
+4. Charts:
+   - Revenue by Restaurant (bar)
+   - Revenue by City (bar)
+   - Orders by Category (column)
+   - Order Status distribution (donut)
+   - Delivery time vs Rating (scatter)
+5. Slicers: City, Restaurant, Category, Order Status, Date.
+6. Add a table with Order_ID, Restaurant, City, Order_Value, Delivery_Time_Min, Rating, Order_Status.
+
+Do not put too many visuals on one page. Keep the dashboard clean and readable.
